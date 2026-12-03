@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m1nto1.github.io/m1nto-model/sitemap.xml
