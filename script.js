@@ -4,8 +4,9 @@ const rom=n=>{const r=[[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];let o='';for(
 const row=(a,k,n)=>`<a class="row" href="${a.id}.html" style="--i:${Math.min(k,9)}" data-s="${(a.t+' '+a.i+' '+a.cat).toLowerCase()}" data-c="${a.cat}"><span class="n">${n}</span><span class="th">${IL[a.il]}</span><div><span class="c">${a.cat}</span><span class="t">${a.t}</span><small>${a.i}</small></div><span class="ar">→</span></a>`;
 const li=(n,il,t,d)=>`<div class="row static"><span class="n">${n}</span><span class="th">${IL[il]}</span><div><span class="t">${t}</span><small>${d}</small></div><span class="ar"></span></div>`;
 function draw(el){if(RM||!el)return;el.querySelectorAll('path,circle,rect').forEach((p,i)=>{const L=p.getTotalLength?p.getTotalLength():0;if(!L)return;p.style.transition='none';p.style.strokeDasharray=L;p.style.strokeDashoffset=L;p.getBoundingClientRect();p.style.transition=`stroke-dashoffset 1.1s ease ${i*70}ms`;p.style.strokeDashoffset=0;setTimeout(()=>{p.style.strokeDasharray='none'},1300+i*70)})}
-const q=Q[Math.floor(Math.random()*Q.length)];$('#q').innerHTML='«'+q[0]+'»';
-$('#count').textContent='Журнал о мышлении · '+A.length+' заметок';$('#heroArt').innerHTML=IL.socrates;
+const dayIdx=(()=>{const d=new Date(),start=new Date(d.getFullYear(),0,0),diff=d-start,doy=Math.floor(diff/864e5);return doy%Q.length})();
+const q=Q[dayIdx];$('#q').innerHTML='«'+q[0]+'»';$('#qa').textContent='— '+q[1];
+$('#count').textContent='Журнал о мышлении · '+A.length+' материалов';$('#heroArt').innerHTML=IL.socrates;
 $('#start').innerHTML=['feelings','control','pause'].map((id,i)=>{const a=A.find(x=>x.id==id);return `<li><a href="${id}.html"><b>${rom(i+1)}</b><span>${a.t}<small>${a.i}</small></span></a></li>`}).join('');
 $('#all').innerHTML=A.map((a,k)=>row(a,k,num(a))).join('');
 const P={psychology:['Психология','Ошибки мышления, эмоции и поведение в группе.'],philosophy:['Философия','Стоики, Платон и Аристотель о том, как нам жить.']};
@@ -21,5 +22,14 @@ if(!$('#v-'+v))v='home';document.querySelectorAll('.view').forEach(e=>e.classLis
 document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+(tab||v)));$('#nav').classList.remove('open');scrollTo(0,0);
 if(v=='home')draw($('#heroArt'));if(v=='article')draw($('#artArt'))}
 addEventListener('hashchange',route);route();$('#bg').onclick=()=>$('#nav').classList.toggle('open');
+(function notes(){const np=$('#notepad'),ns=$('#notesave');if(!np)return;const K='m1nto:notepad';
+try{np.value=localStorage.getItem(K)||''}catch(_){ns.textContent='Сохранение недоступно в этом браузере.'}
+let t;np.oninput=()=>{clearTimeout(t);ns.textContent='Сохраняю…';t=setTimeout(()=>{try{localStorage.setItem(K,np.value);ns.textContent='Сохранено в этом браузере.'}catch(_){ns.textContent='Не удалось сохранить.'}},400)}})();
+function pinsGet(){try{return JSON.parse(localStorage.getItem('m1nto:pinned')||'{}')}catch(_){return{}}}
+function pinsSet(p){try{localStorage.setItem('m1nto:pinned',JSON.stringify(p))}catch(_){}}
+function renderPinned(){const el=$('#pinned');if(!el)return;const pins=pinsGet(),keys=Object.keys(pins);
+if(!keys.length){el.innerHTML='<p class="hint">Пока нет закреплённых источников. Откройте материал и нажмите «Закрепить» у нужного источника.</p>';return}
+el.innerHTML='<ul class="src">'+keys.map(k=>{const p=pins[k];return `<li><span>${p.text}</span> <a class="sl" href="${p.href}" target="_blank" rel="noopener">Открыть ↗</a> <span class="from">— ${p.article}</span> <button type="button" class="pin" data-unpin="${k}">✕ Убрать</button></li>`}).join('')+'</ul>'}
+renderPinned();document.addEventListener('click',e=>{const b=e.target.closest('[data-unpin]');if(!b)return;const p=pinsGet();delete p[b.dataset.unpin];pinsSet(p);renderPinned()});
 $('#f').onsubmit=async e=>{e.preventDefault();const m=$('#fmsg');if(!FORM_ENDPOINT){m.textContent='Форма не подключена.';return}
 try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{Accept:'application/json'},body:new FormData(e.target)});if(!r.ok)throw 0;m.textContent='Спасибо, идея отправлена.';e.target.reset()}catch(_){m.textContent='Не удалось отправить. Попробуй позже.'}};

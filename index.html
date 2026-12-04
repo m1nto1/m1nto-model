@@ -9,22 +9,25 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"></head><body>
 <header><div class="wrap bar"><a class="logo" href="#home">m<i>1</i>nto</a><button class="burger" id="bg">Меню</button>
-<nav id="nav"><a href="#home">Главная</a><a href="#psychology">Психология</a><a href="#philosophy">Философия</a><a href="#practice">Практика</a><a href="#library">Библиотека</a><a href="#suggest">Предложить идею</a></nav></div></header>
+<nav id="nav"><a href="#home">Главная</a><a href="#psychology">Психология</a><a href="#philosophy">Философия</a><a href="#practice">Практика</a><a href="#library">Библиотека</a><a href="#notes">Мои заметки</a><a href="#suggest">Предложить идею</a></nav></div></header>
 <main class="wrap">
 <section class="view" id="v-home">
-<div class="hero"><div class="hl"><div class="kick" id="count"></div><h1>Знай себя — <em>и свой разум</em></h1><p class="lead">Психология и философия в коротких разборах. К каждой заметке есть источники, которые можно проверить самому.</p><a class="cta" href="feelings.html">Начать с первой заметки →</a></div>
+<div class="hero"><div class="hl"><div class="kick" id="count"></div><h1>Знай себя — <em>и свой разум</em></h1><p class="lead">Психология и философия в коротких разборах. К каждому материалу есть источники, которые можно проверить самому.</p><a class="cta" href="feelings.html">Начать с первой заметки →</a></div>
 <figure class="fig"><div class="frame" id="heroArt"></div><figcaption>Рис. I. Сократ. Тема: мышление</figcaption></figure></div>
-<blockquote class="quote"><span>Мысль дня</span><p id="q"></p></blockquote>
-<div class="sec"><h2>С чего начать</h2><span class="kick">Три заметки</span></div><ol class="start" id="start"></ol>
-<div class="sec"><h2>Все заметки</h2><span class="kick" id="shown"></span></div>
-<div class="tools"><input id="s" type="search" placeholder="Поиск по заметкам" aria-label="Поиск"><span id="chips" style="display:contents"></span></div>
+<blockquote class="quote"><span>Цитата дня</span><p id="q"></p><cite id="qa"></cite></blockquote>
+<div class="sec"><h2>С чего начать</h2><span class="kick">Три материала</span></div><ol class="start" id="start"></ol>
+<div class="sec"><h2>Все материалы</h2><span class="kick" id="shown"></span></div>
+<div class="tools"><input id="s" type="search" placeholder="Поиск по каталогу" aria-label="Поиск по каталогу"><span id="chips" style="display:contents"></span></div>
 <div id="all"></div><p class="empty" id="none">Ничего не нашлось. Попробуй другое слово.</p>
 </section>
 <section class="view" id="v-psychology"></section><section class="view" id="v-philosophy"></section>
 <section class="view" id="v-practice"><div class="ph"><h1>Практика</h1><p>Короткие упражнения. Делай их на реальных ситуациях, а не в голове.</p></div><div id="pl"></div></section>
-<section class="view" id="v-library"><div class="ph"><h1>Библиотека</h1><p>Книги и тексты, на которые мы опираемся.</p></div><div id="lib"></div></section>
+<section class="view" id="v-library"><div class="ph"><h1>Библиотека</h1><p>Книги и тексты, на которые мы опираемся.</p></div><div id="lib"></div>
+<div class="sec"><h2 style="font-size:28px">Закреплённые источники</h2></div><div id="pinned"></div></section>
 <section class="view" id="v-suggest"><div class="ph"><h1>Предложить идею</h1><p>Тема, вопрос или книга, которую стоит разобрать. Или напиши в Telegram: <a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">@qurryk</a></p></div>
 <form id="f"><div><label>Тема</label><input name="topic" required></div><div><label>Чем она интересна</label><textarea name="why" rows="2"></textarea></div><div><label>Вопрос, который хочется разобрать</label><textarea name="question" rows="2"></textarea></div><div><label>Книга или исследование</label><input name="source"></div><button class="btn">Отправить</button><div id="fmsg" role="status"></div></form></section>
+<section class="view" id="v-notes"><div class="ph"><h1>Мои заметки</h1><p>Личный блокнот. Текст сохраняется только в этом браузере, никуда не отправляется.</p></div>
+<textarea id="notepad" rows="14" placeholder="Пишите здесь что угодно — мысли, план, цитату для себя..." aria-label="Мои заметки"></textarea><div id="notesave" class="hint" style="margin-top:8px"></div></section>
 <section class="view" id="v-article"><div class="art" id="ap"></div></section>
 </main>
 <footer><div class="wrap"><span>m1nto © 2026 · не заменяет консультацию специалиста</span><span>Связь: <a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">@qurryk</a></span></div></footer>
