@@ -7,11 +7,12 @@
 <script>try{const theme=localStorage.getItem("m1nto:theme");if(theme==="dark"||theme==="light")document.documentElement.dataset.theme=theme}catch(_){}</script>
 <link rel="stylesheet" href="base.css?v=6b7349fb07">
 <link rel="stylesheet" href="design.css?v=5d02c96f37">
+<link rel="stylesheet" href="library.css?v=9253f152b1">
 </head><body>
 <a class="skip" href="#content">Перейти к содержанию</a>
 <header><div class="wrap bar">
   <a class="logo" href="#home" aria-label="m1nto">m1nto</a>
-  <div class="primary"><a href="#catalog">Материалы</a><a href="#practice">Практика</a><a href="#about">О проекте</a></div>
+  <div class="primary"><a href="#catalog">Материалы</a><a class="lib-menu" href="#library">Библиотека</a><a href="#practice">Практика</a><a href="#about">О проекте</a></div>
   <div class="hdr-right">
     <button class="themebtn" id="themeBtn" type="button" aria-label="Переключить тему">◐</button>
     <button class="themebtn" id="langBtn" type="button">EN</button>
@@ -42,8 +43,11 @@
 </section>
 <section class="view" id="v-psychology"></section><section class="view" id="v-philosophy"></section>
 <section class="view" id="v-practice"><div class="ph"><h1>Практика</h1><p>Короткие упражнения. Делай их на реальных ситуациях, а не в голове.</p></div><div id="pl"></div></section>
-<section class="view" id="v-library"><div class="ph"><h1>Библиотека</h1><p>Книги и тексты, на которые мы опираемся.</p></div><div id="lib"></div>
-<div class="sec"><h2 style="font-size:28px">Закреплённые источники</h2></div><div id="pinned"></div></section>
+<section class="view" id="v-library">
+<div id="lib"></div>
+<section class="lib-pins"><h2>Закреплённые источники</h2><div id="pinned"></div></section>
+</section>
+<section class="view" id="v-book"></section>
 <section class="view" id="v-glossary"><div class="ph"><h1>Словарь терминов</h1><p>Все понятия сайта в одном месте, по алфавиту.</p></div>
 <div class="tools"><input id="gs" type="search" placeholder="Поиск по словарю" aria-label="Поиск по словарю"></div>
 <div id="glossList"></div><p><a class="back" href="#archive-dictionary">Архив словаря</a></p>
@@ -66,5 +70,6 @@
 </div></section><section class="view" id="v-archive"></section></main>
 <footer><div class="wrap"><span>m1nto © 2026 · не заменяет консультацию специалиста</span><a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a><span>Telegram-канал — <a class="tg" href="https://t.me/m1nto2" target="_blank" rel="noopener">@m1nto2</a></span></div></footer>
 <script src="archive.js?v=128f3ba66f"></script>
-<script src="app.js?v=59545756df"></script>
+<script src="library.js?v=d18fff0bc4"></script>
+<script src="app.js?v=0f6363cd6e"></script>
 </body></html>

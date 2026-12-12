@@ -1869,7 +1869,12 @@ $('#all').innerHTML = ordered.map(card).join('');
 const P={psychology:['Психология','Ошибки мышления, эмоции и поведение в группе.'],philosophy:['Философия','Стоики, Платон и Аристотель о том, как нам жить.']};
 for(const k in P)$('#v-'+k).innerHTML=`<div class="ph"><h1>${P[k][0]}</h1><p>${P[k][1]}</p></div>`+'<div class="catalog-grid">'+tabList({tab:k}).map(card).join('')+'</div>';
 $('#pl').innerHTML=[['I','socrates','Факты и версии','Выпиши тревожную мысль в три колонки: что известно, что я предполагаю, что ещё возможно.'],['II','mean','Дихотомия контроля','Раздели ситуацию на «зависит от меня» и «не зависит». Выбери один шаг из первой колонки.'],['III','note','Вечерний обзор','Три вопроса на ночь: что получилось, где ошибся, что сделаю иначе.']].map(x=>li(...x)).join('')+A.filter(a=>a.tab=='practice').map((a,k)=>row(a,k+3)).join('');
-$('#lib').innerHTML=[['I','brain','Даниэль Канеман','«Думай медленно… решай быстро». Две системы мышления и эвристики.'],['II','stoic','Марк Аврелий','«Размышления». Дневник императора-стоика.'],['III','plato','Эпиктет','«Энхиридион». Краткое руководство по различению подвластного и неподвластного.'],['IV','cave','Платон','«Апология Сократа» и «Государство» (образы Солнца, Линии и Пещеры).'],['V','mean','Аристотель','«Никомахова этика». Эвдемония, добродетели и учение о середине.'],['VI','rings','Роберт Чалдини','«Психология влияния». Социальное влияние и конформность.']].map(x=>{const[n,il,t,d]=x;return `<a class="row static" href="#t-${({'Даниэль Канеман':'kahneman','Марк Аврелий':'marcus','Эпиктет':'epictetus','Платон':'platon','Аристотель':'aristotle','Роберт Чалдини':'cialdini'})[t]||''}"><span class="n">${n}</span><span class="th">${IL[il]}</span><div><span class="t">${t}</span><small>${d}</small></div><span class="ar">→</span></a>`}).join('');
+const library = typeof createLibrary === 'function'
+  ? createLibrary({pick, authors:THINKERS, articles:A, reduced:RM})
+  : null;
+if (!library) {
+  $('#lib').innerHTML = '<h1>' + tr('Библиотека') + '</h1><p>' + pick('Не удалось загрузить каталог. Обнови страницу.', 'Could not load the catalogue. Reload the page.') + '</p>';
+}
 
 /* ---------- словарь ---------- */
 function glossItems(){const extra=GLOSS.map(g=>({term:g.term,def:g.def,link:g.link}));
@@ -1959,7 +1964,8 @@ function draw(el){if(RM||!el)return;el.querySelectorAll('path,circle,rect').forE
 
 /* ---------- роутер ---------- */
 function route(){stopLessonVideo();const h=location.hash.slice(1)||'home';let v=h==='catalog'?'home':h,tab='';
-if(h.startsWith('archive-') && Object.hasOwn(archivePages,h.slice(8))){
+if(h.startsWith('book-') && library?.showBook(h.slice(5))){v='book';tab='library'}
+else if(h.startsWith('archive-') && Object.hasOwn(archivePages,h.slice(8))){
   v='archive';
   const id=h.slice(8), article=A.find(a=>a.id===id);
   const destination=article?'#a-'+id:'#glossary';
@@ -1990,6 +1996,7 @@ $('#tp').innerHTML=`<div class="am"><a class="back" href="#glossary">← Сло�
 <article class="ab"><h1>${t.name}</h1><p class="lead">${t.dates}</p><p class="think-bio">${t.bio}</p>
 <div class="think-rel"><small>${t.relNote?t.relNote:'Заметки на сайте, где разобраны его идеи:'}</small>${rel||'<p class="hint">Прямого разбора пока нет.</p>'}</div></article>`;
 draw($('#thinkArt'))}else v='home'}
+if(v==='book'&&!tab)v='library';
 if(!$('#v-'+v))v='home';document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id=='v-'+v));
 if(EN)translateInterface(document.body);
 for (const link of document.querySelectorAll('header a[href^="#"]')) {
@@ -2000,6 +2007,7 @@ setMenu(false);
 if (v === 'library' || v === 'glossary') renderPinned();
 const heading = document.querySelector('.view.on h1');
 document.title = v === 'home' ? pick('m1nto — психология и философия','m1nto — psychology and philosophy') : heading.textContent + ' — m1nto';
+if (v === 'library' && library?.restore()) return;
 if (h === 'catalog') focusCatalog();
 else {
   window.scrollTo({top:0,behavior:'instant'});
