@@ -321,253 +321,80 @@ const rom=n=>{const r=[[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];let o='';for(
 const LESSONS = {
   "halo": [
     "Halo effect",
-    "A general impression can skew judgments of individual traits. Thorndike found that officers’ ratings of different traits were unusually correlated. In a later experiment, students rated the same instructor’s accent and manner differently depending on how warmly he behaved. Rate each trait against separate criteria before forming an overall judgment.",
-    "Ученик уверенно выступил. Что было бы эффектом ореола?",
-    "A student speaks confidently. What would be a halo effect?",
-    "Считать его работу точной только из-за уверенной речи.",
-    "Assuming the work is accurate just because the delivery is confident.",
-    "Проверить факты работы отдельно от выступления.",
-    "Checking the facts separately from the delivery.",
-    "Сделать вывод только о манере речи.",
-    "Judging the delivery alone."
+    "A general impression can skew judgments of individual traits. Thorndike found that officers’ ratings of different traits were unusually correlated. In a later experiment, students rated the same instructor’s accent and manner differently depending on how warmly he behaved. Rate each trait against separate criteria before forming an overall judgment."
   ],
   "catastrophe": [
     "Catastrophizing",
-    "Catastrophizing means treating a feared outcome as a disaster or as inevitable. Researchers measure this style of thinking with questionnaires, and an association does not establish cause. To examine a worry, separate the event, your prediction and other plausible outcomes.",
-    "Тебе долго не отвечают. Какая мысль похожа на катастрофизацию?",
-    "A reply is taking a while. Which thought resembles catastrophizing?",
-    "«Мне никогда больше не ответят, всё испорчено».",
-    "“They’ll never answer me again. Everything is ruined.”",
-    "«Пока ответа нет».",
-    "“There’s no reply yet.”",
-    "«У человека могут быть другие дела».",
-    "“They might be busy.”"
+    "Catastrophizing means treating a feared outcome as a disaster or as inevitable. Researchers measure this style of thinking with questionnaires, and an association does not establish cause. To examine a worry, separate the event, your prediction and other plausible outcomes."
   ],
   "feelings": [
     "Feelings are not facts",
-    "A feeling is real, while an explanation for it is a hypothesis. Research examines how people use mood as information and how naming an emotion affects responses. Some findings have mixed support. Try naming the feeling, separating observations from interpretations and looking for other explanations.",
-    "Тебе тревожно после разговора. Что известно точно?",
-    "You feel anxious after a conversation. What do you know for sure?",
-    "Я испытываю тревогу.",
-    "I feel anxious.",
-    "Собеседник осуждает меня.",
-    "The other person is judging me.",
-    "Разговор наверняка прошёл плохо.",
-    "The conversation must have gone badly."
+    "A feeling is real, while an explanation for it is a hypothesis. Research examines how people use mood as information and how naming an emotion affects responses. Some findings have mixed support. Try naming the feeling, separating observations from interpretations and looking for other explanations."
   ],
   "conformity": [
     "Why do we conform?",
-    "In Asch’s line-judgment experiments, some participants agreed with a group giving an obviously wrong answer. Unanimity mattered, and an ally could reduce conformity. Results can vary with culture, time and the situation. Form an independent judgment before hearing the group.",
-    "Что в опытах Аша помогало меньше соглашаться с ошибочным большинством?",
-    "What helped people agree less often with an incorrect majority in Asch’s studies?",
-    "Хотя бы один человек давал другой ответ.",
-    "At least one person gave a different answer.",
-    "Все повторяли один и тот же ответ.",
-    "Everyone repeated the same answer.",
-    "Участник слышал только мнение большинства.",
-    "The participant heard only the majority’s view."
+    "In Asch’s line-judgment experiments, some participants agreed with a group giving an obviously wrong answer. Unanimity mattered, and an ally could reduce conformity. Results can vary with culture, time and the situation. Form an independent judgment before hearing the group."
   ],
   "pluralistic": [
     "Pluralistic ignorance",
-    "Group members can privately disagree with a norm while mistakenly assuming others support it. Prentice and Miller found this pattern in students’ perceptions of drinking norms. Asking people individually or anonymously can reveal what they actually think.",
-    "Все молчат, хотя каждый сомневается в решении. Какая ошибка создаёт видимость согласия?",
-    "Everyone stays quiet despite having doubts. What creates the appearance of agreement?",
-    "Каждый считает, что остальные поддерживают решение.",
-    "Each person assumes the others support the decision.",
-    "Каждый открыто объяснил свои сомнения.",
-    "Everyone openly explained their doubts.",
-    "Анонимный опрос уже подтвердил разногласия.",
-    "An anonymous poll has already revealed disagreement."
+    "Group members can privately disagree with a norm while mistakenly assuming others support it. Prentice and Miller found this pattern in students’ perceptions of drinking norms. Asking people individually or anonymously can reveal what they actually think."
   ],
   "blindspot": [
     "Bias blind spot",
-    "People often see bias more readily in others than in themselves. Looking inward can miss automatic influences, while other people’s behavior is easier to inspect from outside. Being good at reasoning does not make someone immune. Apply the same standards to your own decisions and to others’.",
-    "Как проверить собственное слепое пятно предвзятости?",
-    "How can you check your own bias blind spot?",
-    "Применить к себе те же критерии, что и к другим.",
-    "Apply the same criteria to yourself and others.",
-    "Проверять только решения других людей.",
-    "Review only other people’s decisions.",
-    "Положиться на уверенность в своей объективности.",
-    "Rely on how objective you feel."
+    "People often see bias more readily in others than in themselves. Looking inward can miss automatic influences, while other people’s behavior is easier to inspect from outside. Being good at reasoning does not make someone immune. Apply the same standards to your own decisions and to others’."
   ],
   "spotlight": [
     "Spotlight effect",
-    "In experiments, participants overestimated how often others noticed their appearance or behavior. Our own experiences occupy more of our attention than they occupy in other people’s lives. To test a prediction, compare how many people you expect to notice with what you can actually observe.",
-    "Ты считаешь, что почти все заметили твою неловкую оговорку. О каком эффекте стоит вспомнить?",
-    "You assume almost everyone noticed your awkward slip. Which effect is relevant?",
-    "Об эффекте прожектора.",
-    "The spotlight effect.",
-    "Об ошибке планирования.",
-    "The planning fallacy.",
-    "О предвзятости подтверждения.",
-    "Confirmation bias."
+    "In experiments, participants overestimated how often others noticed their appearance or behavior. Our own experiences occupy more of our attention than they occupy in other people’s lives. To test a prediction, compare how many people you expect to notice with what you can actually observe."
   ],
   "motivated": [
     "Motivated reasoning",
-    "Our goals can steer what evidence we seek and how critically we examine it. Accuracy goals can also encourage careful reasoning. Researchers still debate how these patterns compare across political groups. Decide in advance what evidence would make you change your mind.",
-    "Как проверить вывод, в который тебе хочется верить?",
-    "How can you test a conclusion you want to believe?",
-    "Заранее решить, какие данные заставят изменить мнение.",
-    "Decide in advance what evidence would change your mind.",
-    "Искать только подтверждения.",
-    "Look only for supporting evidence.",
-    "Менять критерии всякий раз, когда вывод не нравится.",
-    "Change the criteria whenever you dislike the conclusion."
+    "Our goals can steer what evidence we seek and how critically we examine it. Accuracy goals can also encourage careful reasoning. Researchers still debate how these patterns compare across political groups. Decide in advance what evidence would make you change your mind."
   ],
   "affective": [
     "Errors in affective forecasting",
-    "The impact bias is a tendency to overestimate the intensity or duration of future feelings. Focusing on a single event can make us overlook ordinary life and our ability to adapt. When making a prediction, consider a typical day after the event and your experience of similar events.",
-    "Что поможет сделать прогноз чувств реалистичнее?",
-    "What can make a prediction about future feelings more realistic?",
-    "Представить обычный день после события с другими делами.",
-    "Picture an ordinary day after the event, including your other activities.",
-    "Представлять только самый яркий момент события.",
-    "Picture only the most dramatic moment of the event.",
-    "Считать, что самочувствие уже никогда не изменится.",
-    "Assume your feelings will never change."
+    "The impact bias is a tendency to overestimate the intensity or duration of future feelings. Focusing on a single event can make us overlook ordinary life and our ability to adapt. When making a prediction, consider a typical day after the event and your experience of similar events."
   ],
   "rumination": [
     "Rumination and repetitive thinking",
-    "Repetitive thinking can reinforce low mood when it remains abstract and self-critical. Reviews distinguish this pattern from concrete reflection that leads to understanding or action. If you feel stuck, ask what happened and identify one small step you can take.",
-    "Как перейти от мыслей по кругу к более конкретному размышлению?",
-    "How can you move from rumination toward concrete reflection?",
-    "Спросить, что произошло и какой шаг можно сделать сейчас.",
-    "Ask what happened and what step you can take now.",
-    "Раз за разом спрашивать себя «Почему я всегда такой?».",
-    "Keep asking yourself, “Why am I always like this?”",
-    "Продолжать повторять одну и ту же оценку.",
-    "Keep repeating the same judgment."
+    "Repetitive thinking can reinforce low mood when it remains abstract and self-critical. Reviews distinguish this pattern from concrete reflection that leads to understanding or action. If you feel stuck, ask what happened and identify one small step you can take."
   ],
   "confirmation": [
     "Confirmation bias",
-    "People often prefer evidence that supports an existing belief. In Wason’s rule-discovery task, many tested examples that fitted their guess and missed alternatives. Testing a case that could distinguish competing explanations is often more informative.",
-    "Что проверит гипотезу лучше, если подтверждающих примеров уже много?",
-    "If many examples already fit your hypothesis, what is a better next test?",
-    "Случай, где разные объяснения дают разные прогнозы.",
-    "A case where competing explanations make different predictions.",
-    "Ещё один пример, который подходит всем объяснениям.",
-    "Another case that fits every explanation.",
-    "Повторение первоначального предположения.",
-    "Repeating the original assumption."
+    "People often prefer evidence that supports an existing belief. In Wason’s rule-discovery task, many tested examples that fitted their guess and missed alternatives. Testing a case that could distinguish competing explanations is often more informative."
   ],
   "planning": [
     "The planning fallacy",
-    "People often underestimate how long their own tasks will take. An imagined plan can leave out delays and draw too little on past experience. Estimate using actual times from similar tasks and allow for interruptions.",
-    "Как оценить срок похожего проекта?",
-    "How should you estimate the time for a similar project?",
-    "Посмотреть, сколько заняли прошлые проекты, и учесть запас.",
-    "Check how long past projects took and allow some extra time.",
-    "Сложить только время идеального выполнения шагов.",
-    "Count only the time each step takes in the ideal case.",
-    "Считать новый срок по своему желанию закончить быстрее.",
-    "Base the estimate on how quickly you want to finish."
+    "People often underestimate how long their own tasks will take. An imagined plan can leave out delays and draw too little on past experience. Estimate using actual times from similar tasks and allow for interruptions."
   ],
   "marshmallow": [
     "Revisiting the marshmallow test",
-    "Classic studies linked waiting for a treat in childhood to later outcomes. A larger reassessment found weaker links after accounting for factors such as family background and early abilities. A single waiting task gives limited information about a child’s future.",
-    "Как уточнилась связь после учёта семейных обстоятельств?",
-    "What happened to the link after family circumstances were taken into account?",
-    "Связь с более поздними результатами стала слабее.",
-    "The link with later outcomes became weaker.",
-    "Ожидание стало безошибочным прогнозом будущего.",
-    "Waiting became a flawless predictor of the future.",
-    "Окружение оказалось совершенно неважным.",
-    "A child’s environment proved entirely irrelevant."
+    "Classic studies linked waiting for a treat in childhood to later outcomes. A larger reassessment found weaker links after accounting for factors such as family background and early abilities. A single waiting task gives limited information about a child’s future."
   ],
   "pause": [
     "Pausing before responding",
-    "A short pause can give you time to notice an impulse and choose how to answer. The popular quotation about a space between stimulus and response has uncertain attribution. Research on emotion regulation helps explain the practice, though it does not directly validate the quotation. Try pausing before replying to a message that upsets you.",
-    "Тебе пришло резкое сообщение. Как применить паузу?",
-    "You receive a harsh message. How can you practice pausing?",
-    "Отложить ответ на минуту и подумать, чего хочется добиться.",
-    "Wait a minute and think about what you want the reply to achieve.",
-    "Сразу отправить первую реакцию.",
-    "Send your first reaction immediately.",
-    "Притвориться, что эмоции нет.",
-    "Pretend you feel nothing."
+    "A short pause can give you time to notice an impulse and choose how to answer. The popular quotation about a space between stimulus and response has uncertain attribution. Research on emotion regulation helps explain the practice, though it does not directly validate the quotation. Try pausing before replying to a message that upsets you."
   ],
   "ifthen": [
     "If–then plans",
-    "An implementation intention pairs a specific cue with a specific action. A meta-analysis found that these plans can help people follow through. Choose a cue you can recognize and an action you can take, especially when you already want to pursue the goal.",
-    "Какой вариант задаёт конкретный сигнал и действие?",
-    "Which plan gives a specific cue and action?",
-    "Если я закончу ужин, то открою конспект и повторю один термин.",
-    "If I finish dinner, I will open my notes and review one term.",
-    "Я буду учиться усерднее.",
-    "I will study harder.",
-    "Я повторю что-нибудь, когда найду время.",
-    "I will review something when I find the time."
+    "An implementation intention pairs a specific cue with a specific action. A meta-analysis found that these plans can help people follow through. Choose a cue you can recognize and an action you can take, especially when you already want to pursue the goal."
   ],
   "music": [
     "Music and the brain’s reward system",
-    "Experiments link pleasurable music with dopamine release and suggest a role for the opioid system. Reward responses help explain why favorite music feels good. Activation of the reward system by itself says little about whether someone has a clinical addiction.",
-    "Какой вывод следует из активации системы вознаграждения при прослушивании музыки?",
-    "What does reward-system activation while listening to music suggest?",
-    "Музыка может вызывать удовольствие.",
-    "Music can feel rewarding.",
-    "У любого слушателя развивается клиническая зависимость.",
-    "Every listener develops a clinical addiction.",
-    "У всех людей должна быть одна любимая мелодия.",
-    "Everyone must favor the same melody."
+    "Experiments link pleasurable music with dopamine release and suggest a role for the opioid system. Reward responses help explain why favorite music feels good. Activation of the reward system by itself says little about whether someone has a clinical addiction."
   ],
   "cave": [
     "Plato’s allegory of the cave",
-    "Prisoners chained in a cave take shadows for reality. A freed prisoner gradually adjusts to the world outside, then struggles to persuade those still in the cave. In the Republic, the story explores education, appearances and the difficulty of changing what we take to be true.",
-    "Что узники сперва принимают за реальность?",
-    "What do the prisoners initially take for reality?",
-    "Тени на стене.",
-    "Shadows on the wall.",
-    "Мир снаружи.",
-    "The world outside.",
-    "Рассказ вернувшегося узника.",
-    "The returning prisoner’s account."
+    "Prisoners chained in a cave take shadows for reality. A freed prisoner gradually adjusts to the world outside, then struggles to persuade those still in the cave. In the Republic, the story explores education, appearances and the difficulty of changing what we take to be true."
   ],
   "mean": [
     "Aristotle’s golden mean",
-    "Aristotle connects flourishing with activity in accordance with virtue. Many virtues lie between excess and deficiency, as courage lies between recklessness and cowardice. The fitting response depends on the person and situation. Some actions, Aristotle says, have no virtuous moderate form.",
-    "Как Аристотель понимает смелость?",
-    "How does Aristotle understand courage?",
-    "Как уместную меру между трусостью и безрассудством.",
-    "As a fitting response between cowardice and recklessness.",
-    "Как отсутствие любых опасений во всех ситуациях.",
-    "As a complete absence of fear in every situation.",
-    "Как среднее арифметическое двух поступков.",
-    "As the arithmetic average of two actions."
+    "Aristotle connects flourishing with activity in accordance with virtue. Many virtues lie between excess and deficiency, as courage lies between recklessness and cowardice. The fitting response depends on the person and situation. Some actions, Aristotle says, have no virtuous moderate form."
   ],
   "control": [
     "What is up to me?",
-    "Epictetus opens the Enchiridion by distinguishing our judgments and choices from external outcomes. The distinction can help us decide where to direct our effort. It allows us to act on a problem even when we cannot secure the result. List what you can do and choose one concrete step.",
-    "После собеседования какой шаг зависит от тебя?",
-    "After an interview, which step is up to you?",
-    "Проанализировать свой ответ и подготовиться к следующему разговору.",
-    "Review your own answer and prepare for the next conversation.",
-    "Гарантировать решение работодателя.",
-    "Guarantee the employer’s decision.",
-    "Заставить другого кандидата отказаться.",
-    "Make another candidate withdraw."
+    "Epictetus opens the Enchiridion by distinguishing our judgments and choices from external outcomes. The distinction can help us decide where to direct our effort. It allows us to act on a problem even when we cannot secure the result. List what you can do and choose one concrete step."
   ]
-};
-const RECAPS = {
-  "halo": "Первое впечатление может повлиять на оценку отдельных качеств. Оценивай каждое качество по своим критериям.",
-  "catastrophe": "Отдели то, что случилось, от того, чего ты боишься. Назови ещё один возможный исход.",
-  "feelings": "Назови эмоцию, опиши наблюдаемые факты и подумай, какие ещё объяснения возможны.",
-  "conformity": "В опытах Аша участники слышали ответы группы перед своим ответом. Иногда они повторяли очевидную ошибку большинства.",
-  "pluralistic": "Молчание группы легко принять за согласие. Анонимный опрос помогает выяснить мнения участников.",
-  "blindspot": "Собственные искажения трудно заметить по ощущениям. Проверяй свои решения по тем же правилам, что и чужие.",
-  "spotlight": "Мы уделяем своим промахам больше внимания, чем другие люди. Проверь, что окружающие действительно заметили.",
-  "motivated": "Желаемый вывод может влиять на то, какие данные мы ищем и насколько строго их оцениваем.",
-  "affective": "Мы склонны уделять будущему событию слишком много внимания и забывать, что жизнь будет идти дальше.",
-  "rumination": "Конкретный разбор ситуации может привести к действию. Абстрактные самообвинения обычно возвращают к тому же вопросу.",
-  "confirmation": "Когда две версии объясняют одни и те же факты, ищи пример, на котором их прогнозы расходятся.",
-  "planning": "В воображаемом плане легко пропустить задержки. Вспомни, сколько времени подобные задачи занимали на деле.",
-  "marshmallow": "На способность ждать и на будущие результаты могут влиять одни и те же обстоятельства. Один тест даёт ограниченный прогноз.",
-  "pause": "Короткая пауза даёт время заметить импульс и выбрать ответ, который подходит ситуации.",
-  "ifthen": "Свяжи узнаваемый момент с выполнимым действием. Такой сигнал помогает вспомнить о плане вовремя.",
-  "music": "Эксперименты связывают удовольствие от любимой музыки с дофамином. Есть данные об участии опиоидной системы.",
-  "cave": "Освободившийся узник постепенно привыкает к миру вне пещеры. Вернувшись, он сталкивается с недоверием других.",
-  "mean": "Для Аристотеля мера зависит от обстоятельств. Для некоторых поступков добродетельной меры вообще нет.",
-  "control": "Эпиктет предлагает различать свои суждения и действия и результаты, которые зависят от обстоятельств."
 };
 const UI = {
   "Небольшие экспериментальные выборки; применимость результатов ограничена": "Small experimental samples with limited generalizability",
@@ -903,286 +730,400 @@ const EDITORIAL_EN = {
     "halo": {
       "starts": [
         0,
-        5.705,
-        20.26,
-        27.415
+        6.022,
+        13.256,
+        22.588
       ],
-      "duration": 33.883,
+      "duration": 29.971,
       "scenes": [
-        "Эффект ореола. Одна заметная черта может окрашивать общее впечатление о человеке.",
-        "Эдвард Торндайк в 1920 году разбирал оценки офицеров: те оценивали подчинённых по отдельным качествам, но оценки оказались слишком связаны между собой. В одной из выборок физическая форма коррелировала с интеллектом (около 0,31), лидерством (0,39) и характером (0,28).",
-        "Ученик уверенно выступил. Что было бы эффектом ореола? Считать его работу точной только из-за уверенной речи.",
-        "Первое впечатление может повлиять на оценку отдельных качеств. Оценивай каждое качество по своим критериям."
+        "Представь, ты слушаешь уверенного оратора. Уже хочется ему верить, правда?",
+        "Одно яркое качество иногда меняет всю оценку человека. Психологи называют это эффектом ореола.",
+        "Человек прекрасно держится на сцене. А потом ты открываешь его расчёты и находишь ошибку, которую со сцены было трудно заметить.",
+        "В следующий раз попробуй разделить два вопроса. Как он выступил? И чем он подтвердил свои слова?"
+      ],
+      "titles": [
+        "Сила первого впечатления",
+        "Эффект ореола",
+        "Ошибка в расчётах",
+        "Где доказательства?"
       ]
     },
     "catastrophe": {
       "starts": [
         0,
-        4.418,
-        13.335,
-        20.628
+        6.735,
+        15.367,
+        24.625
       ],
-      "duration": 26.582,
+      "duration": 31.547,
       "scenes": [
-        "Катастрофизация. Склонность мысленно раздувать угрозу до катастрофы.",
-        "Чаще всего катастрофизацию изучают на примере боли. Майкл Салливан и коллеги в 1995 году создали Шкалу катастрофизации боли (13 пунктов, ответы от 0 до 4).",
-        "Тебе долго не отвечают. Какая мысль похожа на катастрофизацию? «Мне никогда больше не ответят, всё испорчено».",
-        "Отдели то, что случилось, от того, чего ты боишься. Назови ещё один возможный исход."
+        "Ты отправил сообщение. Прошло два часа. Тишина. Какая мысль приходит первой?",
+        "Иногда за пару секунд мы успеваем пройти весь путь от короткой задержки до конца дружбы. Так может выглядеть катастрофизация.",
+        "Заметь, где случился скачок. Сначала тебе просто не ответили. А через миг ты уже представляешь, как вы больше никогда не заговорите.",
+        "Попробуй назвать ещё две причины молчания. Сколько из этих версий ты можешь проверить прямо сейчас?"
+      ],
+      "titles": [
+        "Два часа тишины",
+        "Худший сценарий",
+        "От паузы до ссоры",
+        "Что ещё возможно?"
       ]
     },
     "feelings": {
       "starts": [
         0,
-        5.755,
-        25.835,
-        31.453
+        7.705,
+        17.275,
+        25.045
       ],
-      "duration": 37.095,
+      "duration": 32.017,
       "scenes": [
-        "Чувства — не факты. Эмоция реальна, но объяснение её причины может быть ошибочным.",
-        "Шварц и Клор (1983) в первом эксперименте просили 61 студента вспомнить счастливое или грустное событие, во втором опрашивали 84 человека по телефону в солнечные или дождливые дни. По их данным, погода влияла на оценку удовлетворённости жизнью, но не когда вниманию людей указывали на погоду: тогда они переставали «читать» плохое настроение как оценку жизни.",
-        "Тебе тревожно после разговора. Что известно точно? Я испытываю тревогу.",
-        "Назови эмоцию, опиши наблюдаемые факты и подумай, какие ещё объяснения возможны."
+        "Бывало, что после разговора вдруг становится неловко? И сразу кажется, что ты сказал что-то лишнее.",
+        "В этом месте легко перепутать чувство и объяснение. Свою неловкость ты ощущаешь. А что подумал собеседник, ещё предстоит узнать.",
+        "Допустим, он посмотрел на часы. Может, ему стало скучно. А может, через минуту у него автобус.",
+        "Попробуй закончить две фразы. Я сейчас чувствую... И я точно знаю... Что изменилось?"
+      ],
+      "titles": [
+        "После разговора",
+        "Чувство и догадка",
+        "Взгляд на часы",
+        "Что я точно знаю?"
       ]
     },
     "conformity": {
       "starts": [
         0,
-        6.043,
-        16.323,
-        22.865
+        6.598,
+        15.643,
+        24.363
       ],
-      "duration": 29.883,
+      "duration": 31.383,
       "scenes": [
-        "Почему мы подстраиваемся? Группа влияет на мнение и поведение, даже когда мы сомневаемся.",
-        "В 1950-х Соломон Аш показывал участникам линии и просил выбрать ту, что равна эталону. В группе были подставные участники: в 12 из 18 проб они единогласно называли неправильный ответ.",
-        "Что в опытах Аша помогало меньше соглашаться с ошибочным большинством? Хотя бы один человек давал другой ответ.",
-        "В опытах Аша участники слышали ответы группы перед своим ответом. Иногда они повторяли очевидную ошибку большинства."
+        "Ты видишь правильный ответ. Но пять человек перед тобой выбрали другой. Скажешь свой вслух?",
+        "В опытах Соломона Аша люди сравнивали длину линий. Иногда участники соглашались с группой даже тогда, когда она явно ошибалась.",
+        "Была любопытная деталь. Когда хотя бы один человек нарушал единодушие группы, остальным становилось легче возразить.",
+        "Попробуй записать свой ответ до обсуждения. А потом посмотри, что именно заставило тебя передумать."
+      ],
+      "titles": [
+        "Один против всех",
+        "Длина линий",
+        "Один союзник",
+        "Что меня убедило?"
       ]
     },
     "pluralistic": {
       "starts": [
         0,
-        6.305,
-        19.323,
-        28.54
+        6.67,
+        14.602,
+        23.51
       ],
-      "duration": 34.633,
+      "duration": 31.47,
       "scenes": [
-        "Плюралистическое невежество. Все думают иначе, но молчат, считая себя единственными.",
-        "Плюралистическое невежество — ситуация, когда многие частным образом не согласны с нормой, но считают, что остальные её искренне разделяют. Поэтому никто не высказывается, и молчание выглядит как согласие.",
-        "Все молчат, хотя каждый сомневается в решении. Какая ошибка создаёт видимость согласия? Каждый считает, что остальные поддерживают решение.",
-        "Молчание группы легко принять за согласие. Анонимный опрос помогает выяснить мнения участников."
+        "Все кивают. Тебе одному непонятно? А если остальные тоже стесняются спросить?",
+        "Молчание легко принять за согласие. И каждый, глядя на других, может решить, что сомневается в одиночку.",
+        "Представь, что кто-то наконец просит объяснить ещё раз. И вдруг с разных концов комнаты слышно, что ещё трое потеряли нить.",
+        "Вместо того чтобы угадывать мнение группы, попробуй начать с короткого вопроса. Как вы поняли последнюю часть?"
+      ],
+      "titles": [
+        "Все всё поняли?",
+        "Общее молчание",
+        "Первый вопрос",
+        "Как поняли другие?"
       ]
     },
     "blindspot": {
       "starts": [
         0,
-        5.067,
-        20.71,
-        26.552
+        6.082,
+        15.115,
+        24.723
       ],
-      "duration": 32.858,
+      "duration": 29.657,
       "scenes": [
-        "Слепое пятно предвзятости. Мы замечаем предвзятость у других, но не у себя.",
-        "Эмили Пронин, Дэниел Лин и Ли Росс (2002) показали, что люди склонны видеть предвзятость в суждениях других сильнее, чем в собственных. В одном из исследований участники считали самообслуживающие объяснения собственного результата в тесте у других предвзятыми, а такие же свои — нет.",
-        "Как проверить собственное слепое пятно предвзятости? Применить к себе те же критерии, что и к другим.",
-        "Собственные искажения трудно заметить по ощущениям. Проверяй свои решения по тем же правилам, что и чужие."
+        "Как быстро ты замечаешь, что друг подгоняет факты под свой ответ? А у себя?",
+        "Чужое решение мы видим со стороны. В своём случае нам ещё доступны все наши доводы. И они могут казаться очень убедительными.",
+        "Допустим, друг хвалит работу знакомого. Ты подозреваешь симпатию. А когда хвалишь своего друга, вспоминаешь, как он старался.",
+        "Мысленно поменяй имена местами. Оставил бы ты ту же оценку?"
+      ],
+      "titles": [
+        "А у меня?",
+        "Слепое пятно",
+        "Работа друга",
+        "Поменяй имена"
       ]
     },
     "spotlight": {
       "starts": [
         0,
-        6.518,
-        17.135,
-        24.852
+        7.16,
+        15.643,
+        24.313
       ],
-      "duration": 31.595,
+      "duration": 31.136,
       "scenes": [
-        "Эффект прожектора. Нам кажется, что окружающие замечают нас больше, чем это есть на самом деле.",
-        "Гилович, Медвек и Савицки (2000) провели пять исследований. В первых двух участники надевали футболку с изображением, лестным или потенциально неловким, и заходили в комнату к другим людям.",
-        "Ты считаешь, что почти все заметили твою неловкую оговорку. О каком эффекте стоит вспомнить? Об эффекте прожектора.",
-        "Мы уделяем своим промахам больше внимания, чем другие люди. Проверь, что окружающие действительно заметили."
+        "Ты оговорился у доски. Прошло полдня, а ты всё ещё помнишь каждую секунду. А остальные?",
+        "Наши промахи занимают много места в собственном внимании. Поэтому легко переоценить, сколько людей их вообще заметили.",
+        "В одном эксперименте участники в неловкой для них футболке думали, что рисунок запомнит куда больше людей, чем оказалось на деле.",
+        "Попробуй вспомнить, кто вчера запнулся на середине фразы. Насколько подробно ты это помнишь?"
+      ],
+      "titles": [
+        "Оговорка у доски",
+        "Эффект прожектора",
+        "Рисунок на футболке",
+        "Кто это запомнил?"
       ]
     },
     "motivated": {
       "starts": [
         0,
-        6.143,
-        18.547,
-        25.115
+        6.97,
+        14.49,
+        22.698
       ],
-      "duration": 30.72,
+      "duration": 29.395,
       "scenes": [
-        "Мотивированное мышление. Иногда мы сначала выбираем, во что верить, а доказательства ищем потом.",
-        "Зива Кунда (1990) показала, что мотивы влияют на рассуждение: мы склонны приходить к желаемым выводам, но ограничены способностью построить для них правдоподобное обоснование. Это не произвольное «верю, во что хочу».",
-        "Как проверить вывод, в который тебе хочется верить? Заранее решить, какие данные заставят изменить мнение.",
-        "Желаемый вывод может влиять на то, какие данные мы ищем и насколько строго их оцениваем."
+        "Какую новость ты скорее перепроверишь? Приятную или ту, с которой очень хочется поспорить?",
+        "Когда нам важен определённый вывод, мы порой меняем требования к доказательствам. И сами этого не замечаем.",
+        "Любимую команду похвалили, и одного обзора хватило. А в критическом разборе ты уже проверяешь каждую цифру.",
+        "Представь, что автор пришёл к противоположному выводу. Какие вопросы ты задал бы ему тогда?"
+      ],
+      "titles": [
+        "Приятная новость",
+        "Удобный вывод",
+        "Любимая команда",
+        "А если наоборот?"
       ]
     },
     "affective": {
       "starts": [
         0,
-        6.305,
-        27.41,
-        33.553
+        5.522,
+        13.092,
+        22.863
       ],
-      "duration": 39.345,
+      "duration": 30.414,
       "scenes": [
-        "Ошибка прогноза чувств. Мы переоцениваем, насколько сильно и надолго нас изменит будущее событие.",
-        "Многие решения мы принимаем, предсказывая свои будущие чувства: «как я буду себя чувствовать после победы, повышения или неудачи». В обзоре 2005 года Тимоти Уилсон и Дэниел Гилберт описывают ошибку воздействия (impact bias): люди переоценивают и силу, и длительность своих эмоциональных реакций на будущие события, даже когда в целом представляют, каким будет событие.",
-        "Что поможет сделать прогноз чувств реалистичнее? Представить обычный день после события с другими делами.",
-        "Мы склонны уделять будущему событию слишком много внимания и забывать, что жизнь будет идти дальше."
+        "Вспомни событие, которого ты очень ждал. Как долго ты потом о нём думал?",
+        "Представляя будущее, мы часто видим только одно событие. Остальная жизнь словно исчезает из кадра.",
+        "Вот ты выиграл конкурс. А на следующий день нужно встать пораньше, найти ключи и успеть на автобус. В прогнозе этих мелочей не было.",
+        "Попробуй представить обычный вторник через неделю после события. Что ещё повлияет на твоё настроение?"
+      ],
+      "titles": [
+        "Важный день",
+        "Жизнь за кадром",
+        "Утро после победы",
+        "Обычный вторник"
       ]
     },
     "rumination": {
       "starts": [
         0,
-        8.467,
-        21.31,
-        28.515
+        6.61,
+        16.503,
+        24.398
       ],
-      "duration": 35.52,
+      "duration": 30.68,
       "scenes": [
-        "Руминация: мысли по кругу. Повторяющиеся размышления о своих проблемах чаще усиливают плохое настроение, чем решают их.",
-        "Руминация — это способ реагировать на подавленность: повторно и пассивно возвращаться к своим симптомам, их причинам и последствиям. Теорию, связывающую её с депрессией, предложила Сьюзан Нолен-Хоксема в 1991 году.",
-        "Как перейти от мыслей по кругу к более конкретному размышлению? Спросить, что произошло и какой шаг можно сделать сейчас.",
-        "Конкретный разбор ситуации может привести к действию. Абстрактные самообвинения обычно возвращают к тому же вопросу."
+        "Ты уже десятый раз прокручиваешь один разговор. Что нового удалось заметить за последний круг?",
+        "Иногда размышление возвращается к одному и тому же вопросу. Почему я всегда всё порчу? От такого вопроса трудно перейти к действию.",
+        "Попробуй сузить задачу. Какую именно фразу ты хотел бы изменить? Как она могла бы прозвучать сейчас?",
+        "Если появился конкретный шаг, запиши его. К остальному можно вернуться позже."
+      ],
+      "titles": [
+        "Снова по кругу",
+        "Вопрос без конца",
+        "Одна фраза",
+        "Какой шаг дальше?"
       ]
     },
     "confirmation": {
       "starts": [
         0,
-        6.455,
-        24.185,
-        31.953
+        6.122,
+        13.83,
+        22.925
       ],
-      "duration": 37.833,
+      "duration": 29.77,
       "scenes": [
-        "Предвзятость подтверждения. Мы охотнее ищем и замечаем то, что подтверждает уже имеющееся мнение.",
-        "Предвзятость подтверждения — склонность искать, толковать или запоминать свидетельства так, чтобы они поддерживали уже существующую гипотезу или убеждение. В обзоре 1998 года Рэймонд Никерсон собрал экспериментальные данные и примеры из практики, а также различил осознанную избирательность и бессознательную подгонку фактов.",
-        "Что проверит гипотезу лучше, если подтверждающих примеров уже много? Случай, где разные объяснения дают разные прогнозы.",
-        "Когда две версии объясняют одни и те же факты, ищи пример, на котором их прогнозы расходятся."
+        "Ты решил, что человек тебя избегает. Какие моменты теперь будут бросаться в глаза?",
+        "Когда у нас есть версия, мы охотнее замечаем совпадения с ней. Это называют предвзятостью подтверждения.",
+        "Вчера он прошёл мимо. Это ты запомнил. А вот то, что утром он сам предложил встретиться, почему-то не вошло в общую картину.",
+        "Спроси себя, какое наблюдение могло бы изменить твоё мнение. А потом поищи именно его."
+      ],
+      "titles": [
+        "Меня избегают?",
+        "Поиск совпадений",
+        "Забытый аргумент",
+        "Что изменит мнение?"
       ]
     },
     "planning": {
       "starts": [
         0,
-        5.23,
-        17.523,
-        23.89
+        6.245,
+        14.99,
+        23.935
       ],
-      "duration": 30.532,
+      "duration": 30.405,
       "scenes": [
-        "Ошибка планирования. Мы стабильно недооцениваем, сколько времени займут наши дела.",
-        "В исследовании Бюлер, Гриффин и Росс (1994) 37 студентов-психологов, писавших выпускную работу, попросили предсказать, когда они её сдадут. В анализ вошли 33 человека, закончившие работу к моменту сбора данных.",
-        "Как оценить срок похожего проекта? Посмотреть, сколько заняли прошлые проекты, и учесть запас.",
-        "В воображаемом плане легко пропустить задержки. Вспомни, сколько времени подобные задачи занимали на деле."
+        "Сколько времени займёт следующая презентация? А сколько заняла предыдущая?",
+        "Когда мы планируем, в голове часто складывается идеальная последовательность действий. Мелкие задержки туда просто не попадают.",
+        "Написать текст, собрать слайды, готово. А в прошлый раз ты ещё целый вечер искал одну фотографию и переделывал начало.",
+        "Посмотри, сколько заняли три похожие задачи. От этой цифры и попробуй оттолкнуться."
+      ],
+      "titles": [
+        "Успею за вечер?",
+        "Идеальный план",
+        "Куда ушло время?",
+        "Вспомни три проекта"
       ]
     },
     "marshmallow": {
       "starts": [
         0,
-        7.593,
-        20.185,
-        26.703
+        7.445,
+        16.328,
+        24.573
       ],
-      "duration": 34.145,
+      "duration": 32.38,
       "scenes": [
-        "Зефирный тест: что от него осталось. Умение ждать в четыре года оказалось связано с будущим слабее, чем считали.",
-        "Ребёнку предлагают одно угощение сразу или большее, если он подождёт. Ранние работы (в том числе Шода, Мишел и Пик, 1990) нашли связь между временем ожидания в дошкольном возрасте и результатами в подростковом.",
-        "Как уточнилась связь после учёта семейных обстоятельств? Связь с более поздними результатами стала слабее.",
-        "На способность ждать и на будущие результаты могут влиять одни и те же обстоятельства. Один тест даёт ограниченный прогноз."
+        "Один кусочек зефира сейчас или два чуть позже? От чего зависит, согласится ли ребёнок ждать?",
+        "В ранних исследованиях время ожидания было связано с некоторыми успехами много лет спустя. Но у этой истории есть продолжение.",
+        "Когда в более поздней работе учли семейные обстоятельства и другие различия между детьми, связь стала заметно слабее.",
+        "По одному такому выбору трудно предсказать будущее ребёнка. Слишком многое остаётся за пределами эксперимента."
+      ],
+      "titles": [
+        "Сейчас или позже?",
+        "Умение ждать",
+        "Роль обстоятельств",
+        "Что осталось за кадром?"
       ]
     },
     "pause": {
       "starts": [
         0,
-        5.192,
-        20.547,
-        27.753
+        5.685,
+        13.28,
+        21.797
       ],
-      "duration": 33.208,
+      "duration": 29.48,
       "scenes": [
-        "Пауза перед ответом. Промежуток между стимулом и реакцией — пространство выбора.",
-        "Фразу «между стимулом и реакцией есть пространство» часто приписывают Виктору Франклу, но Институт Виктора Франкла называет её «предполагаемой цитатой», а исследователи не нашли её в его трудах. Её популяризовал Стивен Кови, который признавал, что не помнит автора.",
-        "Тебе пришло резкое сообщение. Как применить паузу? Отложить ответ на минуту и подумать, чего хочется добиться.",
-        "Короткая пауза даёт время заметить импульс и выбрать ответ, который подходит ситуации."
+        "Приходит резкое сообщение. Пальцы уже набирают ответ. Знакомо?",
+        "Иногда полезно отложить отправку хотя бы на минуту. За это время можно заметить, чего ты хочешь от разговора.",
+        "Первая фраза звучит так. Тебе вообще всё равно? А на самом деле ты хочешь узнать, почему встреча сорвалась.",
+        "Оставь первый вариант в черновике. Прочитай его ещё раз и реши, какой вопрос тебе действительно важно задать."
+      ],
+      "titles": [
+        "Резкий ответ",
+        "Минута тишины",
+        "Сорванная встреча",
+        "Оставь в черновике"
       ]
     },
     "ifthen": {
       "starts": [
         0,
-        6.305,
-        19.66,
-        27.052
+        5.473,
+        12.703,
+        20.335
       ],
-      "duration": 32.895,
+      "duration": 28.695,
       "scenes": [
-        "План «если — то». Заранее заданное «когда случится X, я сделаю Y» помогает довести дело до конца.",
-        "Питер Гольвитцер назвал такие планы намерениями реализации: «если наступит ситуация X, то я сделаю Y». Они связывают заметный сигнал (время, место, событие) с конкретным действием, чтобы не принимать решение заново в нужный момент.",
-        "Какой вариант задаёт конкретный сигнал и действие? Если я закончу ужин, то открою конспект и повторю один термин.",
-        "Свяжи узнаваемый момент с выполнимым действием. Такой сигнал помогает вспомнить о плане вовремя."
+        "Ты решил больше читать. А в какой именно момент сегодня откроешь книгу?",
+        "У намерения появляется опора, когда ты заранее связываешь конкретную ситуацию с небольшим действием.",
+        "Например, если я поставлю чашку после завтрака в раковину, то открою книгу и прочитаю одну страницу.",
+        "Выбери событие, которое и так происходит каждый день. Какое маленькое действие удобно поставить сразу после него?"
+      ],
+      "titles": [
+        "Больше читать",
+        "Если… то…",
+        "После завтрака",
+        "С чего начать?"
       ]
     },
     "music": {
       "starts": [
         0,
-        7.742,
-        26.148,
-        33.252
+        5.505,
+        18.6,
+        25.92
       ],
-      "duration": 40.032,
+      "duration": 35.015,
       "scenes": [
-        "Музыка и мозг: почти как наркотик, но не диагноз. Любимая музыка активирует систему вознаграждения мозга.",
-        "В 2011 году Валори Салимпур, Роберт Затор и коллеги из Университета Макгилла провели эксперимент: из 217 добровольцев отобрали 8 человек, которые надёжно испытывали «мурашки» (chills) от своей любимой музыки. Их сканировали с помощью позитронно-эмиссионной томографии (ПЭТ) и функциональной МРТ, пока они слушали любимые и нейтральные записи.",
-        "Какой вывод следует из активации системы вознаграждения при прослушивании музыки? Музыка может вызывать удовольствие.",
-        "Эксперименты связывают удовольствие от любимой музыки с дофамином. Есть данные об участии опиоидной системы."
+        "Знакомое чувство? Припев ещё не начался, а у тебя уже мурашки.",
+        "В одном эксперименте слушали любимую музыку. Исследователи заметили интересную деталь. Выделение дофамина было связано и с ожиданием любимого момента, и с самим пиком удовольствия.",
+        "Вспомни паузу перед последним припевом. В комнате тихо, но ты уже слышишь в голове следующую ноту.",
+        "Попробуй сегодня поймать этот момент. Когда тебе становится хорошо? Когда музыка возвращается, или на секунду раньше?"
+      ],
+      "titles": [
+        "До припева",
+        "Ожидание и удовольствие",
+        "Пауза перед припевом",
+        "Когда бегут мурашки?"
       ]
     },
     "cave": {
       "starts": [
         0,
-        6.867,
-        19.51,
-        23.44
+        7.235,
+        16.105,
+        25.312
       ],
-      "duration": 30.195,
+      "duration": 33.572,
       "scenes": [
-        "Миф о пещере. Платон сравнивает нашу природу — просвещённую и непросвещённую — с узниками подземелья.",
-        "В седьмой книге «Государства» (514a–517b) Сократ просит Главкона сравнить нашу природу с точки зрения воспитания и его отсутствия с такой картиной. Люди с детства сидят в пещере скованными так, что могут смотреть только на стену перед собой.",
-        "Что узники сперва принимают за реальность? Тени на стене.",
-        "Освободившийся узник постепенно привыкает к миру вне пещеры. Вернувшись, он сталкивается с недоверием других."
+        "Представь, что всю жизнь ты видел только тени на стене. Как бы ты понял, что за спиной есть целый мир?",
+        "В пещере Платона узники не могут обернуться. За ними горит огонь, мимо проносят предметы. А люди видят лишь их тени.",
+        "Когда один узник выходит наружу, свет сначала причиняет ему боль. Знакомые тени кажутся понятнее того, что он видит теперь.",
+        "Вот вопрос, который остаётся после этой истории. Что мы сами принимаем за полную картину, видя лишь её часть?"
+      ],
+      "titles": [
+        "Тени на стене",
+        "Пещера Платона",
+        "Первый свет",
+        "Что мы не видим?"
       ]
     },
     "mean": {
       "starts": [
         0,
-        7.867,
-        17.398,
-        22.602
+        6.317,
+        15.238,
+        24.608
       ],
-      "duration": 28.633,
+      "duration": 31.365,
       "scenes": [
-        "Золотая середина Аристотеля. Добродетель — не крайность и не среднее арифметическое, а верная мера для конкретного человека.",
-        "В «Никомаховой этике» Аристотель начинает с высшей цели, ради которой мы выбираем остальное. Её называют эвдемонией («процветание», «жизнь, прожитая хорошо»).",
-        "Как Аристотель понимает смелость? Как уместную меру между трусостью и безрассудством.",
-        "Для Аристотеля мера зависит от обстоятельств. Для некоторых поступков добродетельной меры вообще нет."
+        "Можно ли быть слишком смелым? Аристотель предложил бы сначала разобраться в ситуации.",
+        "Для него мужество лежит между трусостью и безрассудством. Но верную меру нельзя вычислить, просто разделив расстояние пополам.",
+        "Представь двух людей, которые решились выступить перед залом. У одного за плечами сотня выступлений. Другой впервые поднял руку.",
+        "Чтобы понять поступок, стоит спросить, что человек знал, чем рисковал и ради чего действовал."
+      ],
+      "titles": [
+        "Слишком смелый?",
+        "Две крайности",
+        "Перед залом",
+        "Ради чего?"
       ]
     },
     "control": {
       "starts": [
         0,
-        5.143,
-        16.135,
-        22.615
+        8.823,
+        17.256,
+        25.426
       ],
-      "duration": 28.657,
+      "duration": 34.498,
       "scenes": [
-        "Что в моей власти? Стоическое различение своих решений и внешних обстоятельств.",
-        "Эпиктет сам ничего не писал: его беседы записал ученик Арриан, составивший краткое «Руководство». Оно начинается с мысли, что одни вещи зависят от нас, а другие нет.",
-        "После собеседования какой шаг зависит от тебя? Проанализировать свой ответ и подготовиться к следующему разговору.",
-        "Эпиктет предлагает различать свои суждения и действия и результаты, которые зависят от обстоятельств."
+        "Ты готовился к важному разговору. Всё сказал как хотел. А ответ оказался совсем другим. Что здесь зависело от тебя?",
+        "Эпиктет предлагает различать наши собственные решения и то, что складывается из множества чужих решений и обстоятельств.",
+        "После собеседования можно поблагодарить собеседника и уточнить сроки. А вот принять решение за него уже не получится.",
+        "Возьми одну ситуацию, которая тебя занимает. Какой следующий шаг ты можешь сделать сам, даже если исход пока неизвестен?"
+      ],
+      "titles": [
+        "Неожиданный ответ",
+        "Что в моей власти?",
+        "Собеседование",
+        "Что зависит от меня?"
       ]
     }
   },
@@ -1190,286 +1131,400 @@ const EDITORIAL_EN = {
     "halo": {
       "starts": [
         0,
-        5.518,
-        17.547,
-        26.015
+        4.935,
+        11.03,
+        16.863
       ],
-      "duration": 30.582,
+      "duration": 22.595,
       "scenes": [
-        "Halo effect. A general impression can skew judgments of individual traits.",
-        "Thorndike found that officers’ ratings of different traits were unusually correlated. In a later experiment, students rated the same instructor’s accent and manner differently depending on how warmly he behaved.",
-        "A student speaks confidently. What would be a halo effect? Assuming the work is accurate just because the delivery is confident.",
-        "Rate each trait against separate criteria before forming an overall judgment."
+        "A speaker sounds completely sure of herself. Does that make her argument more convincing?",
+        "One striking quality can shape our judgment of unrelated traits. Psychologists call this the halo effect.",
+        "Imagine a brilliant presentation. Later you open the spreadsheet and spot an error you missed during the talk.",
+        "Try making two separate judgments. How good was the delivery? And how strong was the evidence?"
+      ],
+      "titles": [
+        "First impressions",
+        "The halo effect",
+        "A hidden error",
+        "Where is the evidence?"
       ]
     },
     "catastrophe": {
       "starts": [
         0,
-        6.293,
-        12.585,
-        21.503
+        4.822,
+        10.818,
+        16.078
       ],
-      "duration": 26.907,
+      "duration": 20.825,
       "scenes": [
-        "Catastrophizing. Catastrophizing means treating a feared outcome as a disaster or as inevitable.",
-        "Researchers measure this style of thinking with questionnaires, and an association does not establish cause.",
-        "A reply is taking a while. Which thought resembles catastrophizing? “They’ll never answer me again. Everything is ruined.”",
-        "To examine a worry, separate the event, your prediction and other plausible outcomes."
+        "Two hours since you sent that message. Still no reply. What comes to mind?",
+        "Sometimes we jump from a small delay to the worst ending we can imagine. That leap is called catastrophizing.",
+        "Notice the gap between a silent phone and the thought that your friendship is over. What filled it in?",
+        "Think of two other reasons for the silence. Which of your guesses could you actually check?"
+      ],
+      "titles": [
+        "Two silent hours",
+        "The worst case",
+        "A friendship over?",
+        "What else could it be?"
       ]
     },
     "feelings": {
       "starts": [
         0,
-        6.143,
-        14.61,
-        21.615
+        5.367,
+        11.825,
+        16.733
       ],
-      "duration": 27.782,
+      "duration": 25.968,
       "scenes": [
-        "Feelings are not facts. A feeling is real, while an explanation for it is a hypothesis.",
-        "Research examines how people use mood as information and how naming an emotion affects responses. Some findings have mixed support.",
-        "You feel anxious after a conversation. What do you know for sure? I feel anxious.",
-        "Try naming the feeling, separating observations from interpretations and looking for other explanations."
+        "Ever left a conversation feeling awkward? Suddenly you wonder if you said something wrong.",
+        "A feeling can be real even when your explanation for it is mistaken. You know how you feel. Their thoughts are still a mystery.",
+        "Maybe your friend checked the time because they were bored. Maybe their bus was due in a minute.",
+        "Try finishing two sentences. Right now I feel... And what I know for sure is... How different are your answers?"
+      ],
+      "titles": [
+        "After a conversation",
+        "Feeling or guess?",
+        "A glance at the time",
+        "What do I know?"
       ]
     },
     "conformity": {
       "starts": [
         0,
-        7.718,
-        14.723,
-        22.465
+        4.535,
+        11.143,
+        16.788
       ],
-      "duration": 25.545,
+      "duration": 21.973,
       "scenes": [
-        "Why do we conform. In Asch’s line-judgment experiments, some participants agreed with a group giving an obviously wrong answer.",
-        "Unanimity mattered, and an ally could reduce conformity. Results can vary with culture, time and the situation.",
-        "What helped people agree less often with an incorrect majority in Asch’s studies? At least one person gave a different answer.",
-        "Form an independent judgment before hearing the group."
+        "Five people have picked the same answer. You think they are wrong. Will you say so?",
+        "In classic experiments people compared the lengths of lines. Some went along with a group even when the answer was clearly wrong.",
+        "One detail mattered. When just one person broke the agreement, it became easier for others to speak up.",
+        "Write down your answer before a group discussion. If you change your mind, what persuaded you?"
+      ],
+      "titles": [
+        "Outnumbered",
+        "Comparing lines",
+        "One ally",
+        "What changed my mind?"
       ]
     },
     "pluralistic": {
       "starts": [
         0,
-        7.255,
-        11.922,
-        21.44
+        3.848,
+        9.992,
+        14.863
       ],
-      "duration": 25.983,
+      "duration": 20.045,
       "scenes": [
-        "Pluralistic ignorance. Group members can privately disagree with a norm while mistakenly assuming others support it.",
-        "Prentice and Miller found this pattern in students’ perceptions of drinking norms.",
-        "Everyone stays quiet despite having doubts. What creates the appearance of agreement? Each person assumes the others support the decision.",
-        "Asking people individually or anonymously can reveal what they actually think."
+        "Everyone is nodding. Are you really the only one who got lost?",
+        "We can mistake silence for agreement. Each person looks around and quietly assumes everyone else understands.",
+        "Then someone asks for the last point again. Three people suddenly admit they missed it too.",
+        "Next time try asking how others understood that last point. Their answers might surprise you."
+      ],
+      "titles": [
+        "All clear?",
+        "Shared silence",
+        "The first question",
+        "What did others hear?"
       ]
     },
     "blindspot": {
       "starts": [
         0,
-        6.218,
-        16.098,
-        22.89
+        4.52,
+        10.502,
+        17.297
       ],
-      "duration": 26.445,
+      "duration": 20.82,
       "scenes": [
-        "Bias blind spot. People often see bias more readily in others than in themselves.",
-        "Looking inward can miss automatic influences, while other people’s behavior is easier to inspect from outside. Being good at reasoning does not make someone immune.",
-        "How can you check your own bias blind spot? Apply the same criteria to yourself and others.",
-        "Apply the same standards to your own decisions and to others’."
+        "How quickly can you spot bias in a friend? What about in yourself?",
+        "We see other people from the outside. With our own choices we also hear all the reasons that made them seem fair.",
+        "Your friend praises someone they know. You suspect favoritism. When you praise someone close to you, you remember their hard work.",
+        "Try swapping the names. Would you give the work the same score?"
+      ],
+      "titles": [
+        "What about me?",
+        "A blind spot",
+        "A friend’s work",
+        "Swap the names"
       ]
     },
     "spotlight": {
       "starts": [
         0,
-        7.117,
-        12.273,
-        20.253
+        5.235,
+        10.255,
+        16.65
       ],
-      "duration": 25.845,
+      "duration": 21.06,
       "scenes": [
-        "Spotlight effect. In experiments, participants overestimated how often others noticed their appearance or behavior.",
-        "Our own experiences occupy more of our attention than they occupy in other people’s lives.",
-        "You assume almost everyone noticed your awkward slip. Which effect is relevant? The spotlight effect.",
-        "To test a prediction, compare how many people you expect to notice with what you can actually observe."
+        "You stumbled over a word in class. Hours later you still remember it. Does anyone else?",
+        "Our mistakes fill so much of our own attention that we can overestimate how many people noticed.",
+        "In one experiment people wore shirts they found embarrassing. Fewer people remembered the design than the wearers expected.",
+        "Think back to yesterday. Can you remember anyone else stumbling over a word?"
+      ],
+      "titles": [
+        "A slip in class",
+        "The spotlight effect",
+        "An awkward shirt",
+        "Who remembers?"
       ]
     },
     "motivated": {
       "starts": [
         0,
-        5.955,
-        14.148,
-        21.065
+        5.232,
+        9.777,
+        15.598
       ],
-      "duration": 24.883,
+      "duration": 20.183,
       "scenes": [
-        "Motivated reasoning. Our goals can steer what evidence we seek and how critically we examine it.",
-        "Accuracy goals can also encourage careful reasoning. Researchers still debate how these patterns compare across political groups.",
-        "How can you test a conclusion you want to believe? Decide in advance what evidence would change your mind.",
-        "Decide in advance what evidence would make you change your mind."
+        "Which story would you check first? Great news or something you really want to argue with?",
+        "Sometimes the conclusion we want quietly changes how much evidence we demand.",
+        "One glowing review of your favorite team feels convincing. A critical one sends you looking up every number.",
+        "Imagine the writer had reached the opposite conclusion. What would you ask them then?"
+      ],
+      "titles": [
+        "Good news",
+        "A tempting answer",
+        "Your favorite team",
+        "What if it went the other way?"
       ]
     },
     "affective": {
       "starts": [
         0,
-        8.38,
-        13.697,
-        22.715
+        4.897,
+        9.755,
+        14.637
       ],
-      "duration": 28.657,
+      "duration": 19.023,
       "scenes": [
-        "Errors in affective forecasting. The impact bias is a tendency to overestimate the intensity or duration of future feelings.",
-        "Focusing on a single event can make us overlook ordinary life and our ability to adapt.",
-        "What can make a prediction about future feelings more realistic? Picture an ordinary day after the event, including your other activities.",
-        "When making a prediction, consider a typical day after the event and your experience of similar events."
+        "Think of something you really looked forward to. How long did it stay on your mind afterward?",
+        "When we picture a big event, it can fill the whole frame. We forget about the rest of the day.",
+        "You win a competition. The next morning you still have to find your keys and catch the bus.",
+        "Picture an ordinary Tuesday a week later. What else might shape how you feel?"
+      ],
+      "titles": [
+        "The big day",
+        "Outside the frame",
+        "After the win",
+        "An ordinary Tuesday"
       ]
     },
     "rumination": {
       "starts": [
         0,
-        7.867,
-        13.248,
-        20.115
+        5.06,
+        11.727,
+        16.985
       ],
-      "duration": 25.17,
+      "duration": 21.13,
       "scenes": [
-        "Rumination and repetitive thinking. Repetitive thinking can reinforce low mood when it remains abstract and self-critical.",
-        "Reviews distinguish this pattern from concrete reflection that leads to understanding or action.",
-        "How can you move from rumination toward concrete reflection? Ask what happened and what step you can take now.",
-        "If you feel stuck, ask what happened and identify one small step you can take."
+        "You have replayed that conversation ten times. Did the last replay tell you anything new?",
+        "Thinking can get stuck on a question like this. Why do I always mess up? It is hard to find a next step from there.",
+        "Try narrowing the question. Which sentence would you change? What could you say instead?",
+        "If a useful step comes to mind, write it down. The rest can wait."
+      ],
+      "titles": [
+        "On repeat",
+        "An endless question",
+        "One sentence",
+        "A next step"
       ]
     },
     "confirmation": {
       "starts": [
         0,
-        5.73,
-        11.985,
-        21.465
+        3.81,
+        9.78,
+        15.838
       ],
-      "duration": 26.532,
+      "duration": 20.008,
       "scenes": [
-        "Confirmation bias. People often prefer evidence that supports an existing belief.",
-        "In Wason’s rule-discovery task, many tested examples that fitted their guess and missed alternatives.",
-        "If many examples already fit your hypothesis, what is a better next test? A case where competing explanations make different predictions.",
-        "Testing a case that could distinguish competing explanations is often more informative."
+        "You suspect someone is avoiding you. What do you notice next?",
+        "Once we have a theory, evidence that fits it tends to stand out. This is called confirmation bias.",
+        "You remember them walking past you yesterday. Somehow their invitation to lunch this morning slips out of the picture.",
+        "Ask what could change your mind. Then look for that evidence on purpose."
+      ],
+      "titles": [
+        "Avoiding me?",
+        "Looking for a match",
+        "A missed clue",
+        "What could change my mind?"
       ]
     },
     "planning": {
       "starts": [
         0,
-        5.28,
-        10.26,
-        18.102
+        5.308,
+        10.39,
+        15.947
       ],
-      "duration": 22.945,
+      "duration": 20.968,
       "scenes": [
-        "The planning fallacy. People often underestimate how long their own tasks will take.",
-        "An imagined plan can leave out delays and draw too little on past experience.",
-        "How should you estimate the time for a similar project? Check how long past projects took and allow some extra time.",
-        "Estimate using actual times from similar tasks and allow for interruptions."
+        "How long will your next presentation take to prepare? How long did the last one take?",
+        "When planning, we often picture the smoothest path. Small delays disappear from the story.",
+        "Write the script, build the slides, done. Last time you also spent an evening hunting for one photo.",
+        "Look at the time you spent on three similar projects. Try using that as your starting point."
+      ],
+      "titles": [
+        "One evening?",
+        "The perfect plan",
+        "Where did time go?",
+        "Three past projects"
       ]
     },
     "marshmallow": {
       "starts": [
         0,
-        7.043,
-        13.81,
-        21.852
+        4.332,
+        9.428,
+        16.348
       ],
-      "duration": 26.195,
+      "duration": 21.742,
       "scenes": [
-        "Revisiting the marshmallow test. Classic studies linked waiting for a treat in childhood to later outcomes.",
-        "A larger reassessment found weaker links after accounting for factors such as family background and early abilities.",
-        "What happened to the link after family circumstances were taken into account? The link with later outcomes became weaker.",
-        "A single waiting task gives limited information about a child’s future."
+        "One treat now or two later? What makes a child willing to wait?",
+        "Early studies linked waiting time with some outcomes years later. But the story kept changing.",
+        "In a later study researchers accounted for family circumstances and other differences between children. The link grew much weaker.",
+        "One choice gives us a limited view of a child's future. A lot of life happens outside that room."
+      ],
+      "titles": [
+        "Now or later?",
+        "Learning to wait",
+        "Family context",
+        "Beyond the room"
       ]
     },
     "pause": {
       "starts": [
         0,
-        6.242,
-        18.135,
-        26.09
+        4.497,
+        9.268,
+        15.46
       ],
-      "duration": 29.532,
+      "duration": 20.593,
       "scenes": [
-        "Pausing before responding. A short pause can give you time to notice an impulse and choose how to answer.",
-        "The popular quotation about a space between stimulus and response has uncertain attribution. Research on emotion regulation helps explain the practice, though it does not directly validate the quotation.",
-        "You receive a harsh message. How can you practice pausing? Wait a minute and think about what you want the reply to achieve.",
-        "Try pausing before replying to a message that upsets you."
+        "A sharp message arrives. Your fingers are already typing. Sound familiar?",
+        "A minute before you press send can give you time to notice what you want from the conversation.",
+        "Your first reply might be a question. Do you even care? What you really want to know is why the plans fell through.",
+        "Leave that first reply in drafts. Read it again and decide which question matters most."
+      ],
+      "titles": [
+        "A sharp reply",
+        "One quiet minute",
+        "A change of plans",
+        "Leave it in drafts"
       ]
     },
     "ifthen": {
       "starts": [
         0,
-        5.567,
-        9.585,
-        16.89
+        3.61,
+        8.068,
+        13.25
       ],
-      "duration": 22.82,
+      "duration": 17.723,
       "scenes": [
-        "If–then plans. An implementation intention pairs a specific cue with a specific action.",
-        "A meta-analysis found that these plans can help people follow through.",
-        "Which plan gives a specific cue and action? If I finish dinner, I will open my notes and review one term.",
-        "Choose a cue you can recognize and an action you can take, especially when you already want to pursue the goal."
+        "You want to read more. When exactly will you open a book today?",
+        "A plan can be easier to follow when you connect a specific moment to a small action.",
+        "For instance, when I put my breakfast cup in the sink, I will open my book and read one page.",
+        "Choose something that already happens every day. What small action could follow it?"
+      ],
+      "titles": [
+        "Read more",
+        "If… then…",
+        "After breakfast",
+        "Where to start?"
       ]
     },
     "music": {
       "starts": [
         0,
-        8.58,
-        12.598,
-        19.527
+        3.123,
+        10.655,
+        16.938
       ],
-      "duration": 25.082,
+      "duration": 23.37,
       "scenes": [
-        "Music and the brain’s reward system. Experiments link pleasurable music with dopamine release and suggest a role for the opioid system.",
-        "Reward responses help explain why favorite music feels good.",
-        "What does reward-system activation while listening to music suggest? Music can feel rewarding.",
-        "Activation of the reward system by itself says little about whether someone has a clinical addiction."
+        "Ever get chills before the chorus even starts?",
+        "In one study, people listened to music they loved. The researchers linked dopamine release both to anticipation and to the moment of peak pleasure.",
+        "Think of the silence before the final chorus. The room goes quiet, but you can already hear the next note in your head.",
+        "Try listening for that moment today. When does the thrill begin? When the music comes back, or a second earlier?"
+      ],
+      "titles": [
+        "Before the chorus",
+        "Anticipation and pleasure",
+        "A moment of silence",
+        "When do the chills start?"
       ]
     },
     "cave": {
       "starts": [
         0,
-        5.78,
-        12.123,
-        17.003
+        5.122,
+        12.18,
+        18.038
       ],
-      "duration": 23.82,
+      "duration": 22.085,
       "scenes": [
-        "Plato’s allegory of the cave. Prisoners chained in a cave take shadows for reality.",
-        "A freed prisoner gradually adjusts to the world outside, then struggles to persuade those still in the cave.",
-        "What do the prisoners initially take for reality? Shadows on the wall.",
-        "In the Republic, the story explores education, appearances and the difficulty of changing what we take to be true."
+        "Imagine seeing nothing but shadows your whole life. How would you discover the world behind you?",
+        "In Plato's cave the prisoners cannot turn around. A fire burns behind them. Objects pass by, casting shadows on the wall.",
+        "When one prisoner steps outside, daylight hurts. The familiar shadows make more sense to him at first.",
+        "What might we be taking for the whole picture when we can only see a part of it?"
+      ],
+      "titles": [
+        "Shadows on a wall",
+        "Plato’s cave",
+        "First light",
+        "What are we missing?"
       ]
     },
     "mean": {
       "starts": [
         0,
-        6.155,
-        15.96,
-        22.128
+        4.855,
+        10.662,
+        17.22
       ],
-      "duration": 26.52,
+      "duration": 22.688,
       "scenes": [
-        "Aristotle’s golden mean. Aristotle connects flourishing with activity in accordance with virtue.",
-        "Many virtues lie between excess and deficiency, as courage lies between recklessness and cowardice. The fitting response depends on the person and situation.",
-        "How does Aristotle understand courage? As a fitting response between cowardice and recklessness.",
-        "Some actions, Aristotle says, have no virtuous moderate form."
+        "Can someone be too brave? Aristotle might first ask about the situation.",
+        "For Aristotle, courage lies between cowardice and recklessness. Finding the right measure takes judgment.",
+        "Imagine two people speaking to a crowd. One has given a hundred talks. The other has just raised a hand for the first time.",
+        "What did each person know? What was at stake? And what made speaking up worth it?"
+      ],
+      "titles": [
+        "Too brave?",
+        "Two extremes",
+        "Facing a crowd",
+        "What is at stake?"
       ]
     },
     "control": {
       "starts": [
         0,
-        7.68,
-        15.71,
-        22.59
+        6.785,
+        13.793,
+        19.8
       ],
-      "duration": 25.52,
+      "duration": 24.872,
       "scenes": [
-        "What is up to me. Epictetus opens the Enchiridion by distinguishing our judgments and choices from external outcomes.",
-        "The distinction can help us decide where to direct our effort. It allows us to act on a problem even when we cannot secure the result.",
-        "After an interview, which step is up to you? Review your own answer and prepare for the next conversation.",
-        "List what you can do and choose one concrete step."
+        "You prepared for a difficult conversation. You said exactly what you meant. The answer still surprised you. What was up to you?",
+        "The philosopher Epictetus draws a distinction between our own choices and outcomes that depend on other people and circumstances.",
+        "After an interview you can send a thank you note and ask about timing. The final decision belongs to someone else.",
+        "Think of a situation on your mind. What step can you take while the outcome is still uncertain?"
+      ],
+      "titles": [
+        "A surprise reply",
+        "What is up to me?",
+        "An interview",
+        "What can I do?"
       ]
     }
   }
@@ -1490,7 +1545,7 @@ const EDITORIAL_EN = {
     </div>
     <div id="lessonText">${article.x}</div>
     <section id="lessonVideo" hidden aria-label="${pick('Видеоурок', 'Video lesson')}">
-      <canvas width="960" height="540" aria-hidden="true"></canvas>
+      <canvas width="1920" height="1080" aria-hidden="true"></canvas>
       <audio preload="metadata"></audio>
       <div class="lesson-controls video-chapters" role="group" aria-label="${pick('Главы видео','Video chapters')}">
         ${chapterNames.map((name,index) => `<button class="lesson-control" data-chapter="${index}" type="button" aria-pressed="${index===0}">${name}</button>`).join('')}
@@ -1506,76 +1561,10 @@ const EDITORIAL_EN = {
       <details><summary>${pick('Расшифровка видео','Video transcript')}</summary>
         ${videoLesson.scenes.map((part,index) => `<p><b>${chapterNames[index]}</b> · ${part}</p>`).join('')}
       </details>
-    </section>
-    ${quizMarkup(article)}`;
-  }
-
-  const QUIZ_LINKS = {
-    halo: ['confirmation','spotlight'], catastrophe: ['feelings','planning'],
-    feelings: ['halo','spotlight'], conformity: ['pluralistic','blindspot'],
-    pluralistic: ['conformity','spotlight'], blindspot: ['motivated','halo'],
-    spotlight: ['halo','pluralistic'], motivated: ['confirmation','blindspot'],
-    affective: ['planning','rumination'], rumination: ['catastrophe','pause'],
-    confirmation: ['motivated','planning'], planning: ['ifthen','affective'],
-    marshmallow: ['planning','ifthen'], pause: ['feelings','control'],
-    ifthen: ['planning','pause'], music: ['affective','marshmallow'],
-    cave: ['control','mean'], mean: ['cave','control'], control: ['mean','pause']
-  };
-  function quizMarkup(article) {
-    const lesson = LESSONS[article.id];
-    const langOffset = EN ? 1 : 0;
-    const takeaway = id => pick(RECAPS[id], sentences(LESSONS[id][1]).slice(-1)[0]);
-    const questions = [
-      { prompt: lesson[2 + langOffset], options: [4, 6, 8].map(i => lesson[i + langOffset]) },
-      { prompt: pick('Какой вывод относится к этой теме?', 'Which takeaway belongs to this lesson?'),
-        options: [article.id, ...QUIZ_LINKS[article.id]].map(takeaway) }
-    ];
-    const fields = questions.map(({prompt, options}, index) => {
-      const offset = (A.indexOf(article) + index + 1) % options.length;
-      const ordered = options.map((_, slot) => (slot + offset) % options.length);
-      return `<fieldset><legend>${index + 1}. ${prompt}</legend>
-        ${ordered.map(i => `<label><input type="radio" name="q${index}" value="${i}" required> ${options[i]}</label>`).join('')}
-        <p class="feedback" aria-live="polite" hidden data-feedback="${index}"></p></fieldset>`;
-    });
-    return `<section id="lessonQuiz" aria-labelledby="quizTitle">
-      <h3 id="quizTitle">${pick('Мини-тест','Quick quiz')}</h3>
-      <form>${fields.join('')}<div class="quiz-action">
-        <button class="btn" type="submit">${pick('Проверить ответы','Check answers')}</button>
-        <button class="lesson-control" type="reset" hidden>${pick('Попробовать заново','Try again')}</button>
-      </div><p role="status"></p></form></section>`;
+    </section>`;
   }
 
   function mountLesson(article) {
-    const form = $('#lessonQuiz form');
-    const reset = form.querySelector('[type=reset]');
-    const status = form.querySelector('[role=status]');
-    const feedback = [...form.querySelectorAll('[data-feedback]')];
-    form.onsubmit = event => {
-      event.preventDefault();
-      const answers = new FormData(form);
-      let score = 0;
-      feedback.forEach((element, index) => {
-        const correct = answers.get('q' + index) === '0';
-        if (correct) score++;
-        const answer = form.querySelector(`[name=q${index}][value="0"]`).parentElement.textContent.trim();
-        element.textContent = correct ? pick('Верно.', 'Correct.') :
-          pick('Правильный ответ — ', 'Correct answer — ') + answer;
-        element.hidden = false;
-      });
-      status.textContent = pick(`Результат ${score} из ${feedback.length}`, `Score: ${score} out of ${feedback.length}`);
-      reset.hidden = false;
-    };
-    form.onreset = () => {
-      for (const element of feedback) element.hidden = true;
-      status.textContent = '';
-      reset.hidden = true;
-      requestAnimationFrame(() => form.querySelector('input').focus());
-    };
-    form.onchange = () => {
-      for (const element of feedback) element.hidden = true;
-      status.textContent = '';
-    };
-
     const textButton = $('#lessonTextBtn');
     const videoButton = $('#lessonVideoBtn');
     const videoPanel = $('#lessonVideo');
@@ -1609,128 +1598,119 @@ const EDITORIAL_EN = {
     const ctx = canvas.getContext('2d');
     const lesson = VIDEO_LESSONS[LANG][article.id];
     const { starts, scenes } = lesson;
-    const palettes = [
-      ['#251d2c','#f8c785','#b592ce'],
-      ['#152b36','#a7e7e5','#5ba8bf'],
-      ['#322321','#f8be9f','#e58266'],
-      ['#202b20','#d6e99f','#83ab70']
-    ];
     const artwork = new Image();
-    const svg = IL[article.il].replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')
-      .replace('</svg>', '<style>.s{stroke:#fff0d6;stroke-width:2.4;fill:none;stroke-linejoin:round;stroke-linecap:round}.f{fill:none}.t{fill:#f1ab81}.o{fill:#fff0d6;opacity:.2}</style></svg>');
-    artwork.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-    let frame = 0;
-    let activeChapter = -1;
-    let disposed = false;
-  
-    function wrap(text, x, y, maxWidth, lineHeight) {
-      let line = '';
-      for (const word of text.split(/\s+/)) {
-        const proposed = line ? line + ' ' + word : word;
-        if (line && ctx.measureText(proposed).width > maxWidth) {
-          ctx.fillText(line, x, y, maxWidth);
-          line = word;
-          y += lineHeight;
-        } else line = proposed;
-      }
-      ctx.fillText(line, x, y, maxWidth);
+    artwork.src = 'assets/' + article.id + '.webp';
+    let frame = 0, activeChapter = -1, disposed = false;
+    const totalTime = () => Number.isFinite(audio.duration) ? audio.duration : lesson.duration;
+    const ink = '#171718', paper = '#ebe8e5', blue = '#142dcc', yellow = '#ede822';
+    const tau = Math.PI * 2;
+    ctx.scale(2, 2);
+    ctx.imageSmoothingQuality = 'high';
+    function dot(x,y,r,color) {
+      ctx.fillStyle = color;
+      ctx.beginPath(); ctx.arc(x,y,r,0,tau); ctx.fill();
     }
-  
-    function circle(x, y, radius, color, filled = false) {
-      ctx.beginPath();
-      ctx.arc(x, y, radius, 0, Math.PI * 2);
-      if (filled) { ctx.fillStyle = color; ctx.fill(); }
-      else { ctx.strokeStyle = color; ctx.stroke(); }
+    function rule(x,y,w,h,color) {
+      ctx.fillStyle = color; ctx.fillRect(x,y,w,h);
     }
-  
-    function drawStage(index, localTime, accent, secondary) {
-      const wave = RM ? 0 : Math.sin(localTime * 2.4);
-      const motion = RM ? 1 : Math.min(1, localTime / 0.9);
+    function title(text, x, y, width, color) {
+      let size = 72, lines;
+      do {
+        ctx.font = '800 ' + size + 'px Manrope,Arial,sans-serif';
+        lines = [''];
+        for (const word of text.split(' ')) {
+          const line = (lines.at(-1) + ' ' + word).trim();
+          if (lines.at(-1) && ctx.measureText(line).width > width) lines.push(word);
+          else lines[lines.length-1] = line;
+        }
+        if (lines.length <= 3 && lines.every(l => ctx.measureText(l).width <= width)) break;
+        size -= 2;
+      } while (size > 32);
+      ctx.fillStyle = color;
+      lines.forEach((line,i) => ctx.fillText(line,x,y + (i-(lines.length-1)/2)*size*1.08+size*.33));
+    }
+    function diagram(t,progress) {
       ctx.save();
-      ctx.translate(738, 265);
-      ctx.lineWidth = 2;
-      ctx.globalAlpha = .38;
-      circle(0, 0, 143, secondary);
-      circle(0, 0, 108 + wave * 10, accent);
-      ctx.globalAlpha = 1;
-      if (index === 0) {
-        for (let i = 0; i < 3; i++) {
-          const angle = i * Math.PI * 2 / 3 + (RM ? 0 : localTime * .4);
-          circle(Math.cos(angle) * 143, Math.sin(angle) * 143, 5 + i * 2, accent, true);
+      ctx.translate(705,269);
+      const id = article.id;
+      if (id === 'music') {
+        for(let i=-13;i<=13;i++) {
+          const h=12+Math.pow(Math.cos(i*.32+t*2),2)*(125-Math.abs(i)*6);
+          rule(i*14-4,-h,8,h*2,i<26*progress-13?blue:ink);
         }
-      } else if (index === 1) {
-        for (let i = 0; i < 4; i++) {
-          const x = -126 + i * 84;
-          const height = 28 + i * 24;
-          ctx.fillStyle = i % 2 ? accent : secondary;
-          ctx.globalAlpha = .38;
-          ctx.fillRect(x - 15, 135 - height * motion + wave * i * 2, 30, height * motion);
+        dot(364*progress-182,150,10,blue);
+      } else if (['mean','planning','marshmallow','conformity'].includes(id)) {
+        const bars={mean:[70,150,238],planning:[84,160,262],marshmallow:[112,224],conformity:[175,260,175,95]}[id];
+        rule(-178,131,356,3,ink);
+        bars.forEach((v,i)=>{
+          const height=v*Math.min(1,progress*6+0.25);
+          const x=(i-(bars.length-1)/2)*87;
+          rule(x-19,130-height,38,height,i===1?blue:ink);
+          if(i===1)dot(x,106-height,14,yellow);
+        });
+      } else if (['pluralistic','spotlight','blindspot','confirmation','motivated'].includes(id)) {
+        const x=116*Math.sin(t*.85),y=100*Math.cos(t);
+        dot(x,y,79,yellow);
+        for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++){
+          const lit=Math.hypot(i*66-x,j*65-y)<80;
+          dot(i*66,j*65,lit?21:15,lit?blue:ink);
         }
-        ctx.globalAlpha = 1;
-      } else if (index === 2) {
-        ctx.setLineDash([6, 8]);
-        ctx.strokeStyle = secondary;
-        ctx.beginPath();
-        ctx.moveTo(-145, 90);
-        ctx.quadraticCurveTo(10, 160, 143, -34);
-        ctx.stroke();
-        ctx.setLineDash([]);
-        circle(-145 + motion * 288, 90 - motion ** 3 * 124, 9 + wave * 2, accent, true);
       } else {
-        ctx.strokeStyle = accent;
-        ctx.lineWidth = 5;
-        ctx.lineCap = 'round';
-        ctx.beginPath();
-        ctx.moveTo(-24, 126);
-        ctx.lineTo(-7, 139);
-        ctx.lineTo(-7 + 37 * motion, 139 - 40 * motion);
-        ctx.stroke();
-      }
-      if (artwork.complete && artwork.naturalWidth) {
-        const size = 194 + wave * 9;
-        ctx.drawImage(artwork, -size / 2, -size / 2 - 8, size, size);
+        for(let i=0;i<4;i++){
+          ctx.beginPath();ctx.ellipse(0,0,55+i*40,35+i*33,-.55,0,tau);
+          ctx.strokeStyle=ink;ctx.lineWidth=2;ctx.stroke();
+        }
+        dot(0,0,38,blue);ctx.rotate(-.55);
+        dot(175*Math.cos(t),134*Math.sin(t),25,yellow);
       }
       ctx.restore();
     }
-  
-    const totalTime = () => Number.isFinite(audio.duration) ? audio.duration : lesson.duration;
     function paint() {
-      const time = audio.currentTime;
-      const index = Math.max(0, starts.findLastIndex(start => start <= time));
-      const localTime = time - starts[index];
-      const [background, accent, secondary] = palettes[index];
-      const fade = index === 0 || RM ? 1 : .45 + .55 * Math.min(1, localTime * 3);
-      const gradient = ctx.createLinearGradient(0, 0, 960, 540);
-      gradient.addColorStop(0, '#15131a');
-      gradient.addColorStop(1, background);
-      ctx.fillStyle = gradient;
-      ctx.fillRect(0, 0, 960, 540);
-      ctx.fillStyle = accent;
-      ctx.font = 'bold 22px system-ui';
-      ctx.fillText('m1nto  /  ' + chapterNames[index].toUpperCase(), 56, 76);
-      ctx.globalAlpha = fade;
-      ctx.fillStyle = '#fff6e8';
-      const title = [
-        article.t,
-        !EN ? article.x.match(/<h3>([^<]+)<\/h3>/)?.[1] || chapterNames[1] : article.i,
-        LESSONS[article.id][EN ? 3 : 2],
-        scenes[3]
-      ][index];
-      const fontSize = [55, 37, 39, 35][index];
-      ctx.font = 'bold ' + fontSize + 'px Georgia';
-      wrap(title, 56, 170, 494, fontSize + 8);
-      ctx.globalAlpha = 1;
-      drawStage(index, localTime, accent, secondary);
-      for (let i = 0; i < starts.length; i++) {
-        const length = (960 - 112 - (starts.length - 1) * 10) / starts.length;
-        const x = 56 + i * (length + 10);
-        const end = starts[i + 1] ?? totalTime();
-        const progress = Math.max(0, Math.min(1, (time - starts[i]) / (end - starts[i])));
-        ctx.fillStyle = '#6f6068';
-        ctx.fillRect(x, 476, length, 5);
-        ctx.fillStyle = accent;
-        ctx.fillRect(x, 476, length * progress, 5);
+      if(disposed) return;
+      const time=audio.currentTime;
+      const index=Math.max(0, starts.findLastIndex(s=>s<=time+.001));
+      const elapsed=Math.max(0,time-starts[index]);
+      const p=RM?1:elapsed/((starts[index+1]??totalTime())-starts[index]);
+      const t=RM?1:elapsed;
+      const fg=index===3?paper:ink;
+      rule(0,0,960,540,index===3?blue:paper);
+      ctx.font='800 37px Manrope,Arial,sans-serif';
+      ctx.fillStyle=fg;ctx.fillText('m1nto',42,57);
+      rule(48+ctx.measureText('m1nto').width,46,11,11,yellow);
+      ctx.fillStyle=index===3?yellow:blue;
+      ctx.font='700 29px Manrope,Arial,sans-serif';
+      ctx.textAlign='right';ctx.fillText('0'+(index+1)+'   /   '+chapterNames[index],916,55);ctx.textAlign='left';
+      rule(42,80,876,1,fg);
+      ctx.save();
+      if(index===1)diagram(t,p);
+      else {
+        ctx.translate(709,274);
+        const radius=index===3?145:174;
+        dot(-40,16,radius,index===3?yellow:blue);
+        ctx.save();ctx.beginPath();
+        if(index===2)ctx.rect(-192,-151,396,302);
+        else ctx.arc(0,0,radius,0,tau);
+        ctx.clip();
+        if(artwork.naturalWidth){
+          const h=360+12*p,w=h*artwork.naturalWidth/artwork.naturalHeight;
+          ctx.drawImage(artwork,-w/2,-h/2,w,h);
+        }
+        ctx.restore();
+        ctx.rotate(-.42);
+        ctx.beginPath();ctx.ellipse(0,0,239,75,0,0,tau);
+        ctx.strokeStyle=index===3?paper:blue;ctx.lineWidth=3;ctx.stroke();
+        dot(239*Math.cos(t*.8),75*Math.sin(t*.8),14,yellow);
       }
+      ctx.restore();
+      const entry=RM?1:Math.min(1,elapsed*2.7);
+      title(lesson.titles[index],42,263+18*(1-entry)**3,430,fg);
+      for(let i=0;i<4;i++){
+        const x=42+i*222;
+        rule(x,487,210,7,index===3?'#6476dc':'#c3c0bc');
+        const ratio=Math.max(0,Math.min(1,(time-starts[i])/((starts[i+1]??totalTime())-starts[i])));
+        rule(x,487,210*ratio,7,index===3?yellow:blue);
+      }
+
       if (index !== activeChapter) {
         activeChapter = index;
         caption.textContent = scenes[index];
@@ -1781,7 +1761,8 @@ const EDITORIAL_EN = {
     chapters.forEach((button, i) => {
       button.onclick = () => { audio.currentTime = starts[i]; paint(); };
     });
-    artwork.onload = () => { if (!disposed) paint(); };
+    artwork.onload = paint;
+    document.fonts.ready.then(paint);
     disposeVideo = () => {
       disposed = true;
       audio.pause();
@@ -1789,7 +1770,7 @@ const EDITORIAL_EN = {
       audio.removeAttribute('src');
       audio.load();
     };
-    audio.src = 'lesson-audio/' + article.id + '-' + LANG + '.mp3';
+    audio.src = 'lesson-audio/' + article.id + '-' + LANG + '.mp3?v=reading2';
     paint();
     return { pause: () => audio.pause() };
   }
