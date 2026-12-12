@@ -571,9 +571,6 @@ const RECAPS = {
 };
 const UI = {
   "Небольшие экспериментальные выборки; применимость результатов ограничена": "Small experimental samples with limited generalizability",
-  "Статистика": "Statistics",
-  "Открыть статистику →": "Open statistics →",
-  "Просмотры и результаты в этом браузере.": "Activity and quiz results in this browser.",
   "Психология": "Psychology",
   "Философия": "Philosophy",
   "Практика": "Practice",
@@ -581,7 +578,6 @@ const UI = {
   "Библиотека": "Library",
   "Словарь": "Glossary",
   "Мои заметки": "My notes",
-  "Предложить идею": "Suggest a topic",
   "Меню": "Menu",
   "Когнитивные искажения": "Cognitive biases",
   "Мышление": "Thinking",
@@ -594,8 +590,6 @@ const UI = {
   "Начать с первой заметки →": "Start the first lesson →",
   "Рис. I. Сократ. Тема: мышление": "Fig. I. Socrates. Topic: thinking",
   "Цитата дня": "Quote of the day",
-  "С чего начать": "Where to start",
-  "Три материала": "Three lessons",
   "Все материалы": "All lessons",
   "Поиск по каталогу": "Search lessons",
   "Ничего не нашлось. Попробуй другое слово.": "No results. Try a different word.",
@@ -610,12 +604,6 @@ const UI = {
   "Личный блокнот. Текст сохраняется только в этом браузере, никуда не отправляется.": "A personal notebook. Your text stays in this browser.",
   "Пишите здесь что угодно — мысли, план, цитату для себя...": "Write down a thought, a plan or a quotation…",
   "Очистить": "Clear",
-  "Тема, вопрос или книга, которую стоит разобрать. Открытый канал в Telegram —": "Suggest a topic, question or book. You can also reach out on Telegram:",
-  "Тема": "Topic",
-  "Чем она интересна": "Why it interests you",
-  "Вопрос, который хочется разобрать": "Question to explore",
-  "Книга или исследование": "Book or study",
-  "Отправить": "Send",
   "m1nto © 2026 · не заменяет консультацию специалиста": "m1nto © 2026 · educational content",
   "Связь:": "Contact:",
   "Ошибки мышления, эмоции и поведение в группе.": "Thinking errors, emotions and group behavior.",
@@ -657,9 +645,6 @@ const UI = {
   "Мыслитель": "Thinker",
   "Заметки на сайте, где разобраны его идеи:": "Lessons about these ideas:",
   "Прямого разбора пока нет.": "There are no related lessons yet.",
-  "Форма не подключена.": "The form is unavailable.",
-  "Спасибо, идея отправлена.": "Thanks, your suggestion was sent.",
-  "Не удалось отправить. Попробуй позже.": "Could not send. Please try again later.",
   "Классический результат (1920, 1977); эксперименты на студентах": "Classic findings (1920, 1977), including experiments with students",
   "Измеряется стандартной шкалой; причинность не установлена": "Measured with a standard scale. Causation is unestablished.",
   "Частично спорно: часть данных не подтвердилась на больших выборках": "Mixed evidence: some findings did not hold in larger samples",
@@ -750,77 +735,16 @@ const THINKER_EN = {
   const LANG = themeLanguage === 'en' || themeLanguage === 'ru' ? themeLanguage : savedLanguage === 'en' ? 'en' : 'ru';
   const EN = LANG === 'en';
   const pick = (ru, en) => EN ? en : ru;
-  const statsKey = 'm1nto:lesson-stats';
-  const languageRouteKey = 'm1nto:language-route';
-  let restoredRoute;
-  let statsStorageFailed = false;
-  try {
-    restoredRoute = sessionStorage.getItem(languageRouteKey);
-    sessionStorage.removeItem(languageRouteKey);
-  } catch (_) {}
-  let lastStatsRoute = restoredRoute;
-
-  function readStats() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(statsKey) || '{}');
-      return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
-    } catch (_) {
-      statsStorageFailed = true;
-      return {};
-    }
-  }
-
-  const count = value => Number.isSafeInteger(value) && value >= 0 ? value : 0;
-  function logLesson(id, field, score) {
-    const stats = readStats();
-    const entry = stats[id] || {};
-    const next = { ...entry, [field]: count(entry[field]) + 1 };
-    if (field === 'quizzes') next.best = Math.max(count(entry.best), score);
-    stats[id] = next;
-    try { localStorage.setItem(statsKey, JSON.stringify(stats)); }
-    catch (_) { statsStorageFailed = true; }
-  }
-
-  function renderStats() {
-    const stats = readStats();
-    const fields = ['views','videos','quizzes'];
-    const labels = pick(['Просмотры уроков','Запуски видео','Попытки тестов'],
-      ['Lesson views','Video starts','Quiz attempts']);
-    const rows = A.map(article => {
-      const entry = stats[article.id] || {};
-      return { article, values: fields.map(field => count(entry[field])), best: Math.min(count(entry.best), 2) };
-    }).filter(row => row.values.some(Boolean))
-      .sort((a,b) => b.values[0] - a.values[0] || a.article.t.localeCompare(b.article.t, LANG));
-    const number = new Intl.NumberFormat(LANG);
-    const totals = fields.map((_, i) => rows.reduce((total,row) => total + row.values[i], 0));
-    $('#stats-content').innerHTML = `
-      <dl class="stats-summary">${labels.map((label,i) => `<div><dt>${label}</dt><dd>${number.format(totals[i])}</dd></div>`).join('')}</dl>
-      ${statsStorageFailed ? `<p>${pick('Браузер не смог прочитать или сохранить часть статистики.', 'The browser could not read or save some statistics.')}</p>` : ''}
-      ${rows.length ? `<div class="stats-scroll" tabindex="0" role="region" aria-label="${pick('Статистика по урокам','Statistics by lesson')}"><table class="stats-table">
-        <caption>${pick('Статистика по урокам','Statistics by lesson')}</caption>
-        <thead><tr><th scope="col">${pick('Урок','Lesson')}</th>${labels.map(label => `<th scope="col">${label}</th>`).join('')}<th scope="col">${pick('Лучший балл','Best score')}</th></tr></thead>
-        <tbody>${rows.map(({article,values,best}) => `<tr><th scope="row"><a href="#a-${article.id}">${article.t}</a></th>
-          ${values.map(value => `<td>${number.format(value)}</td>`).join('')}<td>${values[2] ? best + '/2' : '—'}</td></tr>`).join('')}</tbody>
-      </table></div>` : `<p>${pick('Здесь появится статистика после открытия первого урока.', 'Open a lesson to start tracking activity.')}</p>`}`;
-  }
-  function renderHomeStats() {
-    const stats = readStats();
-    const views = A.reduce((total, article) => total + count(stats[article.id]?.views), 0);
-    $('#stats-home-count').textContent = pick('Просмотры уроков в этом браузере: ', 'Lesson views in this browser: ') +
-      new Intl.NumberFormat(LANG).format(views);
-  }
-  addEventListener('storage', event => {
-    if (event.key !== statsKey && event.key !== null) return;
-    if (location.hash === '#stats') renderStats();
-    renderHomeStats();
-  });
-
   Object.assign(UI,{
   "Почему мы": "Why are we",
   "такие?": "like this?",
   "Выбрать тему": "Choose a topic",
   "Материалы": "Articles",
-  "Психология и философия, чтобы лучше понимать себя": "Psychology and philosophy to better understand yourself",
+  "Привет, я Лев. Здесь я разбираю повседневные ситуации с помощью психологии и философии.": "Hi, I’m Lev. I use psychology and philosophy to explore everyday situations.",
+  "Друг ответил «ок». Он обиделся?": "A friend replied with “OK”. Are they upset?",
+  "Написать автору ↗": "Message the author ↗",
+  "Telegram-канал —": "Telegram channel —",
+  "Канал в Telegram ↗": "Telegram channel ↗",
   "Каталог статей": "Article catalogue",
   "Раздел каталога": "Catalogue section",
   "Категория статьи": "Article category",
@@ -844,7 +768,6 @@ const THINKER_EN = {
   langBtn.onclick = () => {
     const next = pick('en', 'ru');
     const url = new URL(location.href);
-    try { sessionStorage.setItem(languageRouteKey, location.hash.slice(1)); } catch (_) {}
     try {
       localStorage.setItem(languageKey, next);
       url.searchParams.delete('lang');
@@ -1640,7 +1563,6 @@ const EDITORIAL_EN = {
         element.hidden = false;
       });
       status.textContent = pick(`Результат ${score} из ${feedback.length}`, `Score: ${score} out of ${feedback.length}`);
-      logLesson(article.id, 'quizzes', score);
       reset.hidden = false;
     };
     form.onreset = () => {
@@ -1699,7 +1621,6 @@ const EDITORIAL_EN = {
     artwork.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
     let frame = 0;
     let activeChapter = -1;
-    let countedStart = false;
     let disposed = false;
   
     function wrap(text, x, y, maxWidth, lineHeight) {
@@ -1839,10 +1760,6 @@ const EDITORIAL_EN = {
     audio.onloadedmetadata = () => { seek.max = totalTime(); paint(); };
     audio.onplaying = () => {
       error.hidden = true;
-      if (!countedStart) {
-        logLesson(article.id, 'videos');
-        countedStart = true;
-      }
       play.textContent = pick('Пауза','Pause');
       cancelAnimationFrame(frame);
       renderFrame();
@@ -1936,7 +1853,21 @@ const li=(n,il,t,d)=>`<div class="row static"><span class="n">${n}</span><span c
 const dayIdx=(()=>{const d=new Date(),start=new Date(d.getFullYear(),0,0),diff=d-start,doy=Math.floor(diff/864e5);return doy%Q.length})();
 const q=Q[dayIdx];$('#q').innerHTML='«'+q[0]+'»';$('#qa').textContent='— '+q[1];
 
-$('#start').innerHTML=['feelings','control','pause'].map((id,i)=>{const a=A.find(x=>x.id==id);return `<li><a href="#a-${id}"><b>${rom(i+1)}</b><span>${a.t}<small>${a.i}</small></span></a></li>`}).join('');
+const welcomeTopics = [
+  ['feelings', pick('Что ты знаешь о настроении друга, а что додумываешь?', 'What do you know about your friend’s mood, and what are you assuming?')],
+  ['control', pick('Что в этом разговоре зависит от тебя, а что от друга?', 'Which parts of this conversation are up to you, and which are up to your friend?')],
+  ['pause', pick('Как взять паузу, когда хочется ответить резко?', 'How can you pause when you’re tempted to snap back?')]
+];
+$('#start').innerHTML = welcomeTopics.map(([id, question]) => {
+  const article = A.find(item => item.id === id);
+  return `<a href="#a-${id}">
+    <span class="topic-label">${tr(TN[article.tab])}</span>
+    <h3>${article.t}</h3>
+    <span class="topic-question">${question}</span>
+    <span class="topic-arrow" aria-hidden="true">→</span>
+  </a>`;
+}).join('');
+
 // Estimate from the introduction and article body in the active language.
 function readingTime(article) {
   const body = document.createElement('div');
@@ -2047,8 +1978,6 @@ function draw(el){if(RM||!el)return;el.querySelectorAll('path,circle,rect').forE
 
 /* ---------- роутер ---------- */
 function route(){stopLessonVideo();const h=location.hash.slice(1)||'home';let v=h==='catalog'?'home':h,tab='';
-const newStatsRoute=h!==lastStatsRoute;
-lastStatsRoute=h;
 if(h.startsWith('archive-') && Object.hasOwn(archivePages,h.slice(8))){
   v='archive';
   const id=h.slice(8), article=A.find(a=>a.id===id);
@@ -2067,7 +1996,6 @@ if(h.startsWith('archive-') && Object.hasOwn(archivePages,h.slice(8))){
   paintPins();
 }
 else if(h.startsWith('a-')){const a=A.find(x=>x.id==h.slice(2));if(a){v='article';tab=a.tab;const L=tabList(a),i=L.indexOf(a),pv=L[i-1],nx=L[i+1];
-if(newStatsRoute)logLesson(a.id,'views');
 const pn=(pv||nx)?`<div class="pn">${pv?`<a href="#a-${pv.id}"><small>← Предыдущая</small>${pv.t}</a>`:''}${nx?`<a class="nx" href="#a-${nx.id}"><small>Следующая →</small>${nx.t}</a>`:''}</div>`:'';
 const srcLis=a.src.map((z,idx)=>{const href=hrefOf(z),key=`${a.id}-${idx}`;
 return `<li><span>${z}</span> <a class="sl" href="${href}" target="_blank" rel="noopener">${labelOf(z)} ↗</a> <button type="button" class="pin" data-pin="${key}" data-text="${z.replace(/"/g,'&quot;')}" data-href="${href}" data-article="${a.id}" data-articletitle="${a.t.replace(/"/g,'&quot;')}">☆ Закрепить</button></li>`}).join('');
@@ -2088,9 +2016,7 @@ for (const link of document.querySelectorAll('header a[href^="#"]')) {
   if (active) link.setAttribute('aria-current','page'); else link.removeAttribute('aria-current');
 }
 setMenu(false);
-if (v === 'home') renderHomeStats();
 if (v === 'library' || v === 'glossary') renderPinned();
-if (v === 'stats') renderStats();
 const heading = document.querySelector('.view.on h1');
 document.title = v === 'home' ? pick('m1nto — психология и философия','m1nto — psychology and philosophy') : heading.textContent + ' — m1nto';
 if (h === 'catalog') focusCatalog();
@@ -2128,8 +2054,3 @@ route();
 hasRouted = true;
 renderPinned();
 if(EN)new MutationObserver(records=>{for(const r of records){for(const node of r.addedNodes)translateInterface(node);}}).observe(document.body,{subtree:true,childList:true});
-
-/* ---------- форма ---------- */
-const FORM_ENDPOINT='https://formspree.io/f/xdegqnev';
-$('#f').onsubmit=async e=>{e.preventDefault();const m=$('#fmsg');if(!FORM_ENDPOINT){m.textContent='Форма не подключена.';return}
-try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{Accept:'application/json'},body:new FormData(e.target)});if(!r.ok)throw 0;m.textContent='Спасибо, идея отправлена.';e.target.reset()}catch(_){m.textContent='Не удалось отправить. Попробуй позже.'}};

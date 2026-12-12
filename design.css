@@ -64,7 +64,7 @@ header {position: relative; z-index: 3}
 #v-home {padding-top:0}
 .hero {position:relative; isolation:isolate; display:grid; grid-template-columns:46% minmax(0,1fr); align-items:center; gap:0; min-height:clamp(370px,33vw,540px); margin:0}
 .hl {grid-column:1; z-index:1; padding:32px 0 38px}
-.hl h1 {font-size:clamp(65px,7.3vw,119px); line-height:.94; font-weight:800; letter-spacing:-.077em; margin:0 0 .24em}
+.hl h1 {font-size:clamp(65px,7.3vw,119px); line-height:.97; font-weight:800; letter-spacing:-.06em; word-spacing:.04em; margin:0 0 .24em}
 .hl h1 span {display:block}
 .hero .lead {max-width:36ch; text-wrap:balance; margin:0 0 clamp(20px,2vw,32px); color:var(--ink); font-size:clamp(18px,1.65vw,27px); line-height:1.26; letter-spacing:-.025em}
 .bust {position:absolute; right:1.5%; bottom:0; z-index:0; display:block; width:55%; height:calc(100% + 7px); object-fit:contain; object-position:50% bottom; pointer-events:none}
@@ -72,6 +72,17 @@ header {position: relative; z-index: 3}
 .cta [aria-hidden] {font:500 1.4em/1 Arial,sans-serif}
 .cta:hover,.btn:hover {color:var(--button-ink); background:var(--button); box-shadow:0 3px 0 color-mix(in srgb,var(--button) 32%,transparent); transform:translateY(-1px)}
 .cta:active,.btn:active {transform:translateY(1px)}
+.welcome {border-block:1px solid var(--line); padding-block:clamp(22px,2.4vw,36px); margin-bottom:clamp(22px,3vw,48px)}
+.welcome h2 {margin:0 0 .7em; font-size:clamp(26px,3vw,44px); font-weight:800; letter-spacing:-.05em; line-height:1.12; text-wrap:balance}
+#start {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,2.6vw,42px)}
+#start a {display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:start; column-gap:10px; padding-top:12px; border-top:1px solid var(--line)}
+.topic-label {color:var(--acc); font-size:14px; font-weight:800}
+.topic-arrow {grid-area:1/2; color:var(--acc); font:22px/1 Arial,sans-serif; transition:transform .16s}
+#start h3 {grid-column:1/-1; margin:5px 0 7px; font-size:clamp(21px,1.9vw,30px); letter-spacing:-.04em; line-height:1.16; font-weight:800}
+.topic-question {grid-column:1/-1; max-width:42ch; color:var(--mut); font-size:clamp(15px,1.1vw,17px); line-height:1.45}
+#start a:is(:hover,:focus-visible) h3 {color:var(--acc)}
+#start a:is(:hover,:focus-visible) .topic-arrow {transform:translateX(3px)}
+.about-links {display:flex; align-items:baseline; gap:12px 26px; flex-wrap:wrap}
 #catalog {scroll-margin-top:12px}
 .catalog-bar {display:flex; align-items:center; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--line)}
 #subjects,.find-tools {display:flex; gap:clamp(10px,2.4vw,37px); align-items:center; flex-wrap:wrap}
@@ -96,7 +107,6 @@ header {position: relative; z-index: 3}
 .card h2 {margin:0; color:var(--ink); font-size:clamp(22px,2.3vw,38px); font-weight:800; line-height:1.12; letter-spacing:-.05em; overflow-wrap:break-word}
 @media (hover:hover) {.card:hover .cover img {transform:scale(1.025)} .card:hover h2 {color:var(--acc)}}
 .result-count,.hint {font-size:14px; color:var(--mut)}
-.stats-home {margin:36px 0; border-block:1px solid var(--line)}
 .quote {margin:34px 0; padding:28px 0; border-top:0}
 .quote p {font:650 clamp(25px,3.8vw,52px)/1.15 Manrope,Arial,sans-serif; letter-spacing:-.045em}
 .ph {align-items:center}
@@ -124,7 +134,7 @@ header {position: relative; z-index: 3}
 .lesson-control[aria-pressed=true] {background:var(--button); color:var(--button-ink); border-color:var(--button)}
 .pin:focus-visible {outline-offset:1px}
 .pn a {font-weight:750; font-size:clamp(16px,1.7vw,25px)}
-.start span,.row .t,.gloss-row b,.think-card b {font-weight:750; letter-spacing:-.025em}
+.row .t,.gloss-row b,.think-card b {font-weight:750; letter-spacing:-.025em}
 .row .t {font-size:clamp(22px,2.2vw,32px)}
 #notepad,form input,form textarea {background:var(--surface); border:1px solid var(--line); border-radius:3px; padding:10px 12px}
 #lessonQuiz input {padding:0}
@@ -157,6 +167,9 @@ footer {border-top:1px solid var(--line)}
   #category {max-width:160px}
 }
 @media (max-width:800px) {
+  #start {grid-template-columns:1fr; gap:14px}
+  .topic-question {max-width:none}
+  #start h3 {margin:2px 0 4px}
   .ph {display:block}
   .art {display:flex; flex-direction:column; gap:24px}
   .art .am,.art .as,.art .ab {width:100%; margin:0}
@@ -171,12 +184,17 @@ footer {border-top:1px solid var(--line)}
   .bar {min-height:56px; padding-block:4px}
   .primary {display:none}
   .hdr-right {gap:2px}
-  .hero {display:flex; flex-direction:column; align-items:stretch; min-height:0}
-  .hl {padding:28px 0 0}
-  .hl h1 {font-size:clamp(54px,12.5vw,78px); margin-bottom:14px}
-  .hero .lead {font-size:18px; max-width:32ch; margin-bottom:18px}
-  .bust {position:static; width:94%; height:auto; aspect-ratio:1.6; align-self:flex-end; margin-top:4px}
-  .cta {min-height:45px}
+  .hero {grid-template-columns:auto minmax(0,1fr); min-height:0; column-gap:12px; padding-top:22px}
+  .hl {display:contents}
+  .hl h1,.hero .lead {grid-column:1/-1}
+  .hl h1 {font-size:clamp(50px,13.4vw,70px); margin-bottom:14px}
+  .hero .lead {font-size:17px; max-width:38ch; margin-bottom:6px; line-height:1.35}
+  .bust {position:static; width:100%; max-width:250px; height:auto; justify-self:end; align-self:end}
+  .cta {min-height:45px; font-size:15px; padding:9px 16px; gap:10px; margin-block:14px}
+  .welcome {padding-block:18px}
+  .welcome h2 {margin-bottom:14px}
+  #start {gap:10px}
+  #start a {padding-top:9px}
   .catalog-bar {display:block}
   #subjects {justify-content:space-between; gap:4px}
   #subjects button {font-size:14px}
@@ -189,11 +207,8 @@ footer {border-top:1px solid var(--line)}
   .meta {font-size:13px; margin:8px 0 4px}
   .row {grid-template-columns:50px minmax(0,1fr) 18px; gap:4px 10px}
   .row .th {width:50px}
-  .start a {grid-template-columns:40px minmax(0,1fr); gap:10px}
   .art .ab {width:100%}
   .art .am {grid-template-columns:1fr minmax(76px,29%); gap:6px 12px}
-  .stats-summary {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stats-scroll {max-width:100%}
   .gloss-row {flex-wrap:wrap; gap:4px}
 }
 @media (prefers-reduced-motion:reduce) {

@@ -31,9 +31,6 @@ svg .f{fill:none}svg .t{fill:var(--acc);fill-opacity:.9}svg .o{fill:var(--ink);f
 .quote cite{grid-column:4/13;grid-row:2;margin-top:4px;font:600 14px/1.4 Manrope,sans-serif;font-style:normal;color:var(--acc)}
 .sec{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin:84px 0 10px}
 .sec h2{margin:0;font-size:clamp(32px,4vw,46px);font-weight:600;letter-spacing:-.02em;line-height:1}
-.start{list-style:none;margin:0;padding:0}.start a{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
-.start b{font:600 40px/1 Manrope,Arial,sans-serif;color:var(--acc)}.start span{font:600 28px/1.1 Manrope,Arial,sans-serif}.start small{display:block;font:400 15px/1.5 Manrope;color:var(--mut);margin-top:4px}
-.start a:hover span{color:var(--acc)}
 .tools{display:flex;gap:8px 22px;flex-wrap:wrap;align-items:center;margin:12px 0 10px}
 .tools input{width:200px;background:none;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:6px 0;outline:0;font-size:14px}.tools input:focus{border-color:var(--acc)}
 .fb{background:none;border:0;border-bottom:2px solid transparent;padding:2px 0;font-weight:600;font-size:13px;color:var(--mut);cursor:pointer;transition:color .2s}
@@ -73,7 +70,7 @@ nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);
 .hero,.ph,.art,.quote{grid-template-columns:minmax(0,1fr)}.hl,.fig,.ph h1,.ph p,.am,.as,.ab,.quote p,.quote span,.quote cite{grid-column:1}.fig{max-width:260px;margin-top:40px}.hero{margin-bottom:60px}.ph p{margin-top:16px}
 .am{grid-row:1}.ab{grid-row:2;margin-top:30px}.as{grid-row:3}.ab,.as{min-width:0;overflow-wrap:anywhere}.am .frame{max-width:240px}
 .row{grid-template-columns:64px 1fr 24px;grid-template-areas:"th n ar" "th d d";gap:2px 14px}.row .th{grid-area:th;width:64px}.row .n{grid-area:n;font-size:20px}.row>div{grid-area:d}.row .ar{grid-area:ar}
-.li{grid-template-columns:50px 1fr}.li span:last-child{grid-column:2}.start a{grid-template-columns:56px 1fr}.quote{gap:10px}}
+.li{grid-template-columns:50px 1fr}.li span:last-child{grid-column:2}.quote{gap:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .sl{color:var(--acc);font-weight:600;white-space:nowrap}.sl:hover{text-decoration:underline}.as .hint{font-size:12px;color:var(--mut);margin-top:10px;line-height:1.4}
@@ -125,19 +122,6 @@ nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);
 #lessonQuiz .feedback{margin:4px 0 0;color:var(--mut)}
 @media(max-width:800px){.bar nav{top:100%;flex-wrap:nowrap;gap:0;justify-content:flex-start}.bar{flex-wrap:nowrap}}
 @media(max-width:410px){.hdr-right{gap:5px}.tgbtn,.burger{padding-inline:7px}.bar{width:calc(100% - 24px)}}
-.stats-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin:0 0 32px}
-.stats-summary div{border-top:1px solid var(--line);padding-top:12px}
-.stats-summary dt{font-size:14px;color:var(--mut)}
-.stats-summary dd{margin:0;font:700 40px/1.3 Manrope,Arial,sans-serif}
-.stats-scroll{overflow:auto}
-.stats-table{width:100%;border-collapse:collapse;font-size:15px;text-align:left}
-.stats-table caption{text-align:left;font-weight:700;margin-bottom:12px}
-.stats-table th,.stats-table td{border-bottom:1px solid var(--line);padding:10px 12px}
-.stats-table td{text-align:center}.stats-table a{color:var(--acc);text-decoration:underline}
-.stats-home{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-block:1px solid var(--line);padding:16px 0;margin:-48px 0 46px}
-.stats-home a{color:var(--acc);font-weight:700;text-decoration:underline;text-underline-offset:4px}
-.stats-home span{color:var(--mut);font-size:14px}
 #lessonVideo .video-caption{margin-top:12px;min-height:4.5em}
 #lessonVideo .video-chapters{gap:6px;margin-top:12px;margin-bottom:12px}
 #lessonVideo .video-chapters button{padding:4px 10px;font-size:13px}
-@media(max-width:800px){.stats-home{margin-top:-26px}}

@@ -3,11 +3,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="m1nto — короткие разборы по психологии и философии с источниками, которые можно проверить.">
 <title>m1nto — психология и философия</title>
-<link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="icon" href="assets/mark.svg">
 <script>try{const theme=localStorage.getItem("m1nto:theme");if(theme==="dark"||theme==="light")document.documentElement.dataset.theme=theme}catch(_){}</script>
-<link rel="stylesheet" href="base.css?v=079224bc41">
-<link rel="stylesheet" href="design.css?v=295074bac3">
+<link rel="stylesheet" href="base.css?v=c10221ff12">
+<link rel="stylesheet" href="design.css?v=7b15a7ab38">
 </head><body>
 <a class="skip" href="#content">Перейти к содержанию</a>
 <header><div class="wrap bar">
@@ -18,25 +17,28 @@
     <button class="themebtn" id="langBtn" type="button">EN</button>
     <button class="burger" id="bg" type="button" aria-controls="nav" aria-expanded="false" aria-label="Все разделы"><span></span><span></span></button>
   </div>
-  <nav id="nav" aria-label="Все разделы" hidden><a href="#home">Главная</a><a href="#psychology">Психология</a><a href="#philosophy">Философия</a><a href="#practice">Практика</a><a href="#library">Библиотека</a><a href="#glossary">Словарь</a><a href="#notes">Мои заметки</a><a href="#stats">Статистика</a><a href="#suggest">Предложить идею</a><a href="#about">О проекте</a><a href="https://t.me/m1nto2" target="_blank" rel="noopener">Telegram ↗</a></nav>
+  <nav id="nav" aria-label="Все разделы" hidden><a href="#home">Главная</a><a href="#psychology">Психология</a><a href="#philosophy">Философия</a><a href="#practice">Практика</a><a href="#library">Библиотека</a><a href="#glossary">Словарь</a><a href="#notes">Мои заметки</a><a href="#about">О проекте</a><a href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a><a href="https://t.me/m1nto2" target="_blank" rel="noopener">Канал в Telegram ↗</a></nav>
 </div></header>
 <main class="wrap" id="content" tabindex="-1">
 <section class="view" id="v-home">
 <div class="hero">
   <div class="hl"><h1><span>Почему мы</span> <span>такие?</span></h1>
-    <p class="lead">Психология и философия, чтобы лучше понимать себя</p>
+    <p class="lead">Привет, я Лев. Здесь я разбираю повседневные ситуации с помощью психологии и философии.</p>
     <a class="cta" href="#catalog"><span>Выбрать тему</span><span aria-hidden="true">⟶</span></a>
   </div><img class="bust" src="assets/bust.webp" alt="Гипсовый бюст с синей сферой внутри головы" fetchpriority="high" width="900" height="600">
 </div>
+<section class="welcome" aria-labelledby="welcome-title">
+  <h2 id="welcome-title">Друг ответил «ок». Он обиделся?</h2>
+  <div id="start"></div>
+</section>
 <section id="catalog" tabindex="-1" aria-label="Каталог статей">
   <div class="catalog-bar"><div id="subjects" role="group" aria-label="Раздел каталога"></div>
   <div class="find-tools"><label class="search"><span aria-hidden="true"></span><input id="s" type="search" placeholder="Поиск по каталогу" aria-label="Поиск по каталогу"></label>
   <select id="category" aria-label="Категория статьи"></select></div></div>
   <div class="catalog-grid" id="all"></div><p class="empty" id="none">Ничего не нашлось. Попробуй другое слово.</p>
   <div id="shown" class="result-count" role="status"></div>
-</section><div class="stats-home"><a href="#stats">Открыть статистику →</a><span id="stats-home-count"></span></div>
+</section>
 <blockquote class="quote"><span>Цитата дня</span><p id="q"></p><cite id="qa"></cite></blockquote>
-<div class="sec"><h2>С чего начать</h2><span class="kick">Три материала</span></div><ol class="start" id="start"></ol>
 </section>
 <section class="view" id="v-psychology"></section><section class="view" id="v-philosophy"></section>
 <section class="view" id="v-practice"><div class="ph"><h1>Практика</h1><p>Короткие упражнения. Делай их на реальных ситуациях, а не в голове.</p></div><div id="pl"></div></section>
@@ -50,12 +52,7 @@
 <section class="view" id="v-notes"><div class="ph"><h1>Мои заметки</h1><p>Личный блокнот. Текст сохраняется только в этом браузере, никуда не отправляется.</p></div>
 <textarea id="notepad" rows="14" placeholder="Пишите здесь что угодно — мысли, план, цитату для себя..." aria-label="Мои заметки"></textarea>
 <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:8px"><div role="status" id="notesave" class="hint"></div><button class="chip" id="notesclear" type="button">Очистить</button></div></section>
-<section class="view" id="v-suggest"><div class="ph"><h1>Предложить идею</h1><p>Тема, вопрос или книга, которую стоит разобрать. Открытый канал в Telegram — <a class="tg" href="https://t.me/m1nto2" target="_blank" rel="noopener">@m1nto2</a></p></div>
-<form id="f"><div><label for="suggest-topic">Тема</label><input id="suggest-topic" name="topic" required></div><div><label for="suggest-why">Чем она интересна</label><textarea id="suggest-why" name="why" rows="2"></textarea></div><div><label for="suggest-question">Вопрос, который хочется разобрать</label><textarea id="suggest-question" name="question" rows="2"></textarea></div><div><label for="suggest-source">Книга или исследование</label><input id="suggest-source" name="source"></div><button class="btn">Отправить</button><div id="fmsg" role="status"></div></form></section>
 <section class="view" id="v-article"><div class="art" id="ap"></div></section>
-<section class="view" id="v-stats">
-<div class="ph"><h1>Статистика</h1><p>Просмотры и результаты в этом браузере.</p></div>
-<div id="stats-content"></div></section>
 <section class="view" id="v-thinker"><div class="art" id="tp"></div></section>
 <section class="view" id="v-about"><div class="ph"><h1>О проекте</h1></div>
 <div class="intro">
@@ -65,9 +62,9 @@
     <p>На m1nto я собираю вопросы, которые меня зацепили, и делюсь тем, что удалось понять. Я сам ещё учусь, поэтому иногда в конце статьи остаётся вопрос, на который я пока ищу ответ.</p>
   </div>
   <p>В одних материалах я разбираю повседневные ситуации с помощью психологических исследований, в других обращаюсь к философским текстам. У каждой статьи есть ссылки на источники, чтобы ты мог прочитать их и составить своё мнение.</p>
-  <a class="back" href="#catalog">Выбрать тему</a>
+  <div class="about-links"><a class="back" href="#catalog">Выбрать тему</a><a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a></div>
 </div></section><section class="view" id="v-archive"></section></main>
-<footer><div class="wrap"><span>m1nto © 2026 · не заменяет консультацию специалиста</span><span>Telegram-канал — <a class="tg" href="https://t.me/m1nto2" target="_blank" rel="noopener">@m1nto2</a></span></div></footer>
+<footer><div class="wrap"><span>m1nto © 2026 · не заменяет консультацию специалиста</span><a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a><span>Telegram-канал — <a class="tg" href="https://t.me/m1nto2" target="_blank" rel="noopener">@m1nto2</a></span></div></footer>
 <script src="archive.js?v=128f3ba66f"></script>
-<script src="app.js?v=99424794d8"></script>
+<script src="app.js?v=3ca6403f95"></script>
 </body></html>
