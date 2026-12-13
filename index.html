@@ -6,19 +6,19 @@
 <link rel="icon" href="assets/mark.svg">
 <script>try{const theme=localStorage.getItem("m1nto:theme");if(theme==="dark"||theme==="light")document.documentElement.dataset.theme=theme}catch(_){}</script>
 <link rel="stylesheet" href="base.css?v=6b7349fb07">
-<link rel="stylesheet" href="design.css?v=5d02c96f37">
-<link rel="stylesheet" href="library.css?v=9253f152b1">
+<link rel="stylesheet" href="design.css?v=da5c20f64d">
+<link rel="stylesheet" href="library.css?v=4858acc626">
 </head><body>
 <a class="skip" href="#content">Перейти к содержанию</a>
 <header><div class="wrap bar">
   <a class="logo" href="#home" aria-label="m1nto">m1nto</a>
-  <div class="primary"><a href="#catalog">Материалы</a><a class="lib-menu" href="#library">Библиотека</a><a href="#practice">Практика</a><a href="#about">О проекте</a></div>
+  <div class="primary"><a href="#catalog">Материалы</a><a class="lib-menu" href="#library">Библиотека</a><a href="#practice">Практика</a><a href="#about">О проекте</a><a href="#situation">Разобрать ситуацию</a></div>
   <div class="hdr-right">
     <button class="themebtn" id="themeBtn" type="button" aria-label="Переключить тему">◐</button>
     <button class="themebtn" id="langBtn" type="button">EN</button>
     <button class="burger" id="bg" type="button" aria-controls="nav" aria-expanded="false" aria-label="Все разделы"><span></span><span></span></button>
   </div>
-  <nav id="nav" aria-label="Все разделы" hidden><a href="#home">Главная</a><a href="#psychology">Психология</a><a href="#philosophy">Философия</a><a href="#practice">Практика</a><a href="#library">Библиотека</a><a href="#glossary">Словарь</a><a href="#notes">Мои заметки</a><a href="#about">О проекте</a><a href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a><a href="https://t.me/m1nto2" target="_blank" rel="noopener">Канал в Telegram ↗</a></nav>
+  <nav id="nav" aria-label="Все разделы" hidden><a href="#home">Главная</a><a href="#psychology">Психология</a><a href="#philosophy">Философия</a><a href="#practice">Практика</a><a href="#library">Библиотека</a><a href="#glossary">Словарь</a><a href="#notes">Мои заметки</a><a href="#about">О проекте</a><a href="#situation">Разобрать ситуацию</a><a href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a><a href="https://t.me/m1nto2" target="_blank" rel="noopener">Канал в Telegram ↗</a></nav>
 </div></header>
 <main class="wrap" id="content" tabindex="-1">
 <section class="view" id="v-home">
@@ -58,6 +58,26 @@
 <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:8px"><div role="status" id="notesave" class="hint"></div><button class="chip" id="notesclear" type="button">Очистить</button></div></section>
 <section class="view" id="v-article"><div class="art" id="ap"></div></section>
 <section class="view" id="v-thinker"><div class="art" id="tp"></div></section>
+<section class="view" id="v-situation">
+  <div class="talk-start">
+    <h1>Давай разберёмся вместе</h1>
+    <img class="talk-art" src="assets/situation.webp" alt="" width="1536" height="1024" loading="lazy">
+    <div>
+      <p>Ссора, сложный разговор или трудное решение? Обсудим, что произошло, и рассмотрим возможные следующие шаги.</p>
+      <strong>30 минут переписки · 250 ₽</strong>
+      <a class="cta" href="https://t.me/qurryk" target="_blank" rel="noopener"><span>Обсудить в Telegram</span><span aria-hidden="true">↗</span></a>
+      <p class="talk-note">Время и оплату согласуем в личных сообщениях.</p>
+    </div>
+  </div>
+  <div class="talk-info">
+    <div><p>Я Лев, автор m1nto. Изучаю психологию и философию. Предлагаю внимательный разговор, уточняющие вопросы и свой взгляд. У меня нет квалификации психолога.</p><p class="talk-note">Для диагностики, лечения и кризисной помощи нужен квалифицированный специалист.</p></div>
+    <div>
+      <h2>Как всё проходит</h2>
+      <ol><li>Опиши свой запрос в Telegram.</li><li>Согласуем время и оплату.</li><li>Обсудим ситуацию в переписке.</li></ol>
+      <p class="talk-note">30 минут отсчитываются с согласованного начала.</p>
+    </div>
+  </div>
+</section>
 <section class="view" id="v-about"><div class="ph"><h1>О проекте</h1></div>
 <div class="intro">
   <div class="author-note">
@@ -68,8 +88,8 @@
   <p>В одних материалах я разбираю повседневные ситуации с помощью психологических исследований, в других обращаюсь к философским текстам. У каждой статьи есть ссылки на источники, чтобы ты мог прочитать их и составить своё мнение.</p>
   <div class="about-links"><a class="back" href="#catalog">Выбрать тему</a><a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a></div>
 </div></section><section class="view" id="v-archive"></section></main>
-<footer><div class="wrap"><span>m1nto © 2026 · не заменяет консультацию специалиста</span><a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a><span>Telegram-канал — <a class="tg" href="https://t.me/m1nto2" target="_blank" rel="noopener">@m1nto2</a></span></div></footer>
+<footer><div class="wrap"><a class="tg" href="#situation">Разобрать ситуацию</a><span>m1nto © 2026 · не заменяет консультацию специалиста</span><a class="tg" href="https://t.me/qurryk" target="_blank" rel="noopener">Написать автору ↗</a><span>Telegram-канал — <a class="tg" href="https://t.me/m1nto2" target="_blank" rel="noopener">@m1nto2</a></span></div></footer>
 <script src="archive.js?v=128f3ba66f"></script>
-<script src="library.js?v=d18fff0bc4"></script>
-<script src="app.js?v=0f6363cd6e"></script>
+<script src="library.js?v=302ffe7172"></script>
+<script src="app.js?v=4fe3b93d80"></script>
 </body></html>

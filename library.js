@@ -5,49 +5,63 @@ function createLibrary({pick, authors, articles, reduced}) {
   const el = selector => root.querySelector(selector);
   const books = [
     {
-      id:'thinking', author:'kahneman', topic:'psychology', article:'halo',
+      id:'thinking',
+      shop:'https://www.chitai-gorod.ru/product/dumay-medlenno-reshay-bystro-2392784', edition:'Думай медленно… решай быстро',
+      author:'kahneman', topic:'psychology', article:'halo',
       title:['Думай медленно… решай быстро','Thinking, Fast and Slow'],
       subject:['Интуиция и ошибки мышления','Intuition and judgment'],
       question:['Когда ты в последний раз доверился первому впечатлению вопреки фактам?', 'When did a first impression outweigh the evidence?'],
       note:['Канеман предлагает проследить за двумя способами думать. Один даёт ответ почти сразу, другой требует усилия. Попробуй читать с карандашом. Встретив задачу, запиши первую догадку, а уже потом переходи к объяснению.','Kahneman explores two ways of thinking. One gives us an answer almost instantly, the other takes effort. Keep a pencil nearby. When you reach a problem, write down your first guess before reading the explanation.']
     },
     {
-      id:'meditations', author:'marcus', topic:'philosophy', article:'pause',
+      id:'meditations',
+      shop:'https://www.chitai-gorod.ru/product/naedine-s-soboy-razmyshleniya-2454460', edition:'Наедине с собой. Размышления',
+      author:'marcus', topic:'philosophy', article:'pause',
       title:['Размышления','Meditations'],
       subject:['Стоицизм и повседневность','Stoicism in daily life'],
       question:['Что ты напомнил бы себе утром перед трудной встречей?', 'What would you tell yourself on the morning of a difficult meeting?'],
       note:['Марк Аврелий пишет для себя. Он возвращается к одним и тем же трудностям, в том числе к раздражению на других людей. Начни со второй книги и обрати внимание, как он готовится встретить человека, который с ним не согласен.','Marcus Aurelius writes to himself, returning to familiar difficulties, including his irritation with others. Start with Book Two. Notice how he prepares to meet someone who disagrees with him.']
     },
     {
-      id:'handbook', author:'epictetus', topic:'philosophy', article:'control',
+      id:'handbook',
+      shop:'https://www.chitai-gorod.ru/product/pravila-3170332', edition:'Правила',
+      author:'epictetus', topic:'philosophy', article:'control',
       title:['Энхиридион','Enchiridion'],
       subject:['Выбор и границы контроля','Choice and control'],
       question:['Где заканчивается твоя часть работы в разговоре с другим человеком?', 'Where does your part in a conversation end?'],
       note:['В начале «Энхиридиона» Эпиктет разделяет то, что зависит от нас, и то, что нам неподвластно. Вспомни недавний спор. Попробуй найти границу между тем, как ты выразил мысль, и тем, как тебя поняли.','The handbook opens with a distinction between what is up to us and what lies beyond our control. Think back to a disagreement. Where is the boundary between the way you expressed an idea and the way it was understood?']
     },
     {
-      id:'apology', author:'platon', topic:'philosophy', article:'blindspot',
+      id:'apology',
+      shop:'https://www.chitai-gorod.ru/product/dialogi-apologiya-sokrata-2938401', edition:'Диалоги. Апология Сократа',
+      author:'platon', topic:'philosophy', article:'blindspot',
       title:['Апология Сократа','Apology of Socrates'],
       subject:['Сомнение и самопознание','Doubt and self-knowledge'],
       question:['В какой момент уверенность мешает задать ещё один вопрос?', 'When does certainty stop you from asking another question?'],
       note:['Платон передаёт защитную речь Сократа на суде. Присмотрись к эпизоду, в котором Сократ расспрашивает людей, известных своей мудростью. Как он замечает разницу между знанием и уверенностью в собственном знании?','Plato presents Socrates speaking in his own defence at his trial. Look for the passage where he questions people known for their wisdom. How does he spot the gap between knowing something and feeling certain that you do?']
     },
     {
-      id:'republic', author:'platon', topic:'philosophy', article:'cave',
+      id:'republic',
+      shop:'https://www.chitai-gorod.ru/product/gosudarstvo-2829723', edition:'Государство',
+      author:'platon', topic:'philosophy', article:'cave',
       title:['Государство','Republic'],
       subject:['Познание и образ пещеры','Knowledge and the cave'],
       question:['Как объяснить увиденное тому, кто никогда не выходил из пещеры?', 'How would you describe what you saw to someone who never left the cave?'],
       note:['Проследи за тремя образами в шестой и седьмой книгах. Сначала появляются солнце и разделённая линия, затем пещера. При втором чтении задержись на возвращении узника. Почему в темноте он кажется остальным беспомощным?','Follow three images in Books Six and Seven. First come the sun and the divided line, then the cave. On a second reading, pause at the prisoner’s return. Why does he seem so helpless in the dark?']
     },
     {
-      id:'ethics', author:'aristotle', topic:'philosophy', article:'mean',
+      id:'ethics',
+      shop:'https://www.chitai-gorod.ru/product/etika-3136091', edition:'Этика',
+      author:'aristotle', topic:'philosophy', article:'mean',
       title:['Никомахова этика','Nicomachean Ethics'],
       subject:['Добродетель и чувство меры','Virtue and the mean'],
       question:['Можно ли судить о смелости поступка, не зная обстоятельств?', 'Can you judge an act of courage without knowing the circumstances?'],
       note:['Аристотель связывает благую жизнь с тем, как мы поступаем изо дня в день. Во второй книге он разбирает, как найти меру между крайностями. Выбери один пример и попробуй изменить обстоятельства. Осталась ли мера прежней?','Aristotle connects living well with the choices we make day after day. Book Two considers how to find a mean between extremes. Pick one example and change the circumstances. Does the same response still seem fitting?']
     },
     {
-      id:'influence', author:'cialdini', topic:'psychology', article:'conformity',
+      id:'influence',
+      shop:'https://www.chitai-gorod.ru/product/psihologiya-vliyaniya-2898239', edition:'Психология влияния. 7-е расширенное издание',
+      author:'cialdini', topic:'psychology', article:'conformity',
       title:['Психология влияния','Influence'],
       subject:['Социальное влияние и конформность','Social influence and conformity'],
       question:['Каким был бы твой выбор, если бы ты не видел чужих оценок?', 'What would you choose if you could not see anyone else’s ratings?'],
@@ -182,6 +196,11 @@ function createLibrary({pick, authors, articles, reduced}) {
           <p>${pick(...b.note)}</p>
           <div class="lib-actions">${toggleLabel(b,true)}<a class="lib-outline" href="#library" data-open-shelf>${mine} <span data-count>${saved.size}</span></a></div>
           <div class="lib-notice" role="status">${temporary?notice:''}</div>
+          <div class="lib-links lib-buy">
+            <span class="lib-label">${pick('Где купить в России','Buy in Russia')}</span>
+            <a href="${b.shop}" target="_blank" rel="noopener noreferrer" aria-label="${pick('Читай-город, открыть в новой вкладке','Chitai-Gorod, opens in a new tab')} · ${b.edition}">${pick('Читай-город','Chitai-Gorod')} ↗</a>
+            <div>${pick('Печатное издание','Print edition in Russian')} · <span lang="ru">«${b.edition}»</span></div>
+          </div>
           <div class="lib-links"><span class="lib-label">${pick('По теме на m1nto','Related on m1nto')}</span>
             <a href="#a-${related.id}">${related.t} →</a>
           </div>

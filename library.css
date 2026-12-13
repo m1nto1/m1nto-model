@@ -139,3 +139,7 @@
 .lib-front:before {background-size:310% 310%;background-position:50% 99.7%}
 @media(min-width:640px){.lib-front:before {background-size:310% auto;background-position:50% 95%}}
 
+
+.lib-buy a {width:fit-content; color:var(--rust); min-height:44px; text-decoration:underline; text-underline-offset:.18em; text-decoration-thickness:1px}
+#v-book .lib-buy a:hover {color:var(--ink)}
+.lib-buy div {color:var(--mut); font-size:15px; line-height:1.55}

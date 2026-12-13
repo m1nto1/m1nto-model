@@ -24,6 +24,41 @@ brain:S('<path class="s f" d="M56 36Q30 36 30 64Q18 70 22 90Q14 100 24 114Q22 13
 rings:S('<circle class="s f" cx="62" cy="80" r="38"/><circle class="s f" cx="112" cy="80" r="38" style="fill-opacity:.25"/>')};
 const A = [
   {
+  "id": "attachment",
+  "tab": "psychology",
+  "cat": "Отношения",
+  "il": "rings",
+  "ev": "Исследования близких отношений, проверка опросников и наблюдения за изменениями со временем.",
+  "t": "Типы привязанности в отношениях",
+  "i": "После ссоры тебе пишут «Давай завтра, я устал». Хочется сразу спросить «Мы точно в порядке?» или с облегчением отложить телефон? А если и то и другое?",
+  "x": "<p>Представь два продолжения. В первом вы всегда возвращаетесь к разговору на следующий день. Во втором «завтра» уже трижды означало, что тему больше не поднимут. Сообщение то же. Легко ли тебе будет уснуть во втором случае?</p>\n<p>Привязанность проявляется в том, как мы ищем у близкого человека опору, когда нам трудно. Чтобы понять свою реакцию, полезно вспомнить, чего ты обычно ждёшь от этого человека и что между вами уже происходило.</p>\n<h3>Два вопроса о близости</h3>\n<p>В <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/28813288/\" target=\"_blank\" rel=\"noopener\">обзоре исследований о парах и стрессе</a> Джеффри Симпсон и Стивен Роулз описывают две стороны привязанности. Вот как они могут звучать в нашей ситуации.</p>\n<p><strong>Тревога.</strong> Насколько сильно я боюсь, что меня отвергнут? Если этот страх велик, в словах «я устал» легко услышать «я устал от тебя». Хочется поскорее убедиться, что вы всё ещё вместе.</p>\n<p><strong>Избегание.</strong> Насколько мне трудно открыться и положиться на другого? Можно весь вечер ждать сообщения и всё равно ответить «всё нормально». Сказать «мне сейчас нужна твоя поддержка» бывает куда сложнее.</p>\n<p>Обе черты выражены у людей в разной степени. Когда <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/25559192/\" target=\"_blank\" rel=\"noopener\">Крис Фрейли и коллеги</a> сравнили две модели на двух выборках, ответы взрослых лучше описывались плавными шкалами. Чётких границ между группами они не обнаружили.</p>\n<h3>Откуда тогда четыре типа?</h3>\n<p>В 1991 году <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/1920064/\" target=\"_blank\" rel=\"noopener\">Ким Бартоломью и Леонард Хоровиц</a> предложили четыре сочетания представлений о себе и других. На языке тревоги и избегания эти стили можно приблизительно описать так.</p>\n<p><strong>Надёжный.</strong> Обе шкалы низкие. Ссора всё ещё задевает, но попросить о поддержке и дать другому время вполне возможно. «Мне обидно. Давай договоримся, когда завтра созвонимся».</p>\n<p><strong>Тревожный.</strong> Тревога высокая, избегание низкое. Важнее всего прямо сейчас получить подтверждение, что отношения в порядке. «Я понимаю, что ты устал. Скажи только, мы ведь не расстаёмся?»</p>\n<p><strong>Отвергающе-избегающий.</strong> Тревога низкая, избегание высокое. Привычнее справляться в одиночку. «Уже остыл. Зачем вообще рассказывать, как мне было больно?»</p>\n<p><strong>Тревожно-избегающий.</strong> Обе шкалы высокие. Очень хочется близости, и страшно довериться. Пишешь «я скучаю», стираешь и закрываешь чат. А вдруг в ответ будет тишина?</p>\n<h3>С другом спокойно, а в паре тревожно. Какой же я?</h3>\n<p>С разными людьми ответы могут <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/21443364/\" target=\"_blank\" rel=\"noopener\">различаться</a>. В одном <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/24215182/\" target=\"_blank\" rel=\"noopener\">исследовании подростков</a> 1 999 участников от 15 до 18 лет отвечали на вопросы об отношениях с родителями и лучшим другом. В ответах тоже выделялись тревога и избегание. Романтические отношения в этой работе не изучали.</p>\n<p>А как насчёт детства? В исследованиях младенцев специалисты наблюдают, например, как ребёнок встречает близкого взрослого после короткой разлуки. <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/28745146/\" target=\"_blank\" rel=\"noopener\">Дезорганизованная привязанность</a> в таких наблюдениях и тревожно-избегающий стиль в опроснике для взрослых — разные понятия. По тому, как человек ведёт себя в ссоре, нельзя восстановить его детство или сделать вывод о травме.</p>\n<p>Привычки в отношениях могут меняться. В <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/32790474/\" target=\"_blank\" rel=\"noopener\">длительном исследовании взрослых</a> после важных жизненных событий у одних людей изменения сохранялись, у других со временем показатели возвращались к прежней тенденции. Заранее угадать, как будет у конкретного человека, трудно.</p>\n<h3>Что спросить завтра</h3>\n<p>Вернёмся к первым двум историям. Если вы обычно продолжаете разговор, возможно, тебе достаточно услышать «давай в шесть». А если он каждый раз обрывается, есть смысл обсудить именно это.</p>\n<p>«В прошлые три раза мы откладывали разговор и к нему не возвращались. Я из-за этого переживаю. Давай завтра после шести созвонимся? Если не получится, напиши, когда тебе удобно».</p>\n<p>А если пауза нужна тебе, можно самому предложить время и первым выйти на связь. Тогда у слов «давай завтра» появится продолжение.</p>",
+  "src": [
+    "Simpson J. A., Rholes W. S. (2017). Adult attachment, stress, and romantic relationships. Current Opinion in Psychology.",
+    "Fraley R. C. et al. (2015). Are adult attachment styles categorical or dimensional? A taxometric analysis of general and relationship-specific attachment orientations. Journal of Personality and Social Psychology.",
+    "Bartholomew K., Horowitz L. M. (1991). Attachment styles among young adults: A test of a four-category model. Journal of Personality and Social Psychology.",
+    "Fraley R. C. et al. (2011). The Experiences in Close Relationships—Relationship Structures questionnaire: A method for assessing attachment orientations across relationships. Psychological Assessment.",
+    "Donbaek D. F., Elklit A. (2014). A validation of the Experiences in Close Relationships–Relationship Structures scale (ECR-RS) in adolescents. Attachment & Human Development.",
+    "Granqvist P. et al. (2017). Disorganized attachment in infancy: A review of the phenomenon and its implications for clinicians and policy-makers. Attachment & Human Development.",
+    "Fraley R. C., Gillath O., Deboeck P. R. (2021). Do life events lead to enduring changes in adult attachment styles? A naturalistic longitudinal investigation. Journal of Personality and Social Psychology."
+  ]
+},
+  {
+  "id": "standards",
+  "ev": "Международные опросы взрослых, метаанализ и эксперимент на быстрых свиданиях.",
+  "tab": "psychology",
+  "cat": "Отношения",
+  "il": "rings",
+  "t": "Насколько высоки требования девушек к парням?",
+  "i": "«Мне нравятся высокие парни». Если ты ниже девушки, которая это сказала, стоит ли считать, что ты ей уже не понравишься?",
+  "x": "<p>В этой фразе легко услышать ещё одно слово. «Мне нравятся <em>только</em> высокие парни». Теперь это уже условие, при котором все остальные отпадают. Вот только слова «только» в разговоре не было.</p>\n<p><strong>Есть ли у девушек в целом более высокая планка?</strong> Исследования дают разные ответы для разных качеств. По одним женщины в среднем описывают более высокий идеал, по другим — мужчины. А чтобы назвать чьи-то ожидания завышенными, нужно ещё понять, с чем их сравнивают.</p>\n<h3>Что люди хотят видеть в партнёре</h3>\n<p>В <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/32196435/\" target=\"_blank\" rel=\"noopener\">исследовании Кэтрин Уолтер и коллег</a> участвовали 14 399 взрослых из 45 стран. Их попросили представить идеального партнёра и оценить пять его качеств по шкале от 1 до 7. Например, на одном конце шкалы доброты был очень недобрый человек, на другом — очень добрый.</p>\n<table class=\"ideal-scores\"><caption>Идеальный партнёр · средние оценки от 1 до 7</caption><thead><tr><th scope=\"col\">Качество</th><th scope=\"col\">Женщины</th><th scope=\"col\">Мужчины</th></tr></thead><tbody><tr><th scope=\"row\">Доброта</th><td>6,23</td><td>6,12</td></tr><tr><th scope=\"row\">Здоровье</th><td>6,10</td><td>6,00</td></tr><tr><th scope=\"row\">Ум</th><td>6,03</td><td>5,92</td></tr><tr><th scope=\"row\">Внешняя привлекательность</th><td>5,56</td><td>5,85</td></tr><tr><th scope=\"row\">Финансовые перспективы</th><td>5,48</td><td>5,11</td></tr></tbody></table>\n<p>Если посмотреть только на финансовые перспективы, разница заметна. У женщин средняя оценка выше на 0,37 балла. По внешности разница в другую сторону — на 0,29 балла выше у мужчин. А самую высокую оценку в обеих группах получила доброта.</p>\n<p>Можно ли из 5,48 балла вычислить, сколько должен зарабатывать парень? Нет. Вопрос касался перспектив, конкретной суммы в нём не было. Рост тоже не входил в эти пять пунктов. И никто не просил участников провести черту, ниже которой они бы сразу отказались от знакомства.</p>\n<h3>Кто нравится при встрече</h3>\n<p>Представь, что две девушки ценят чувство юмора. Один и тот же парень весь вечер подкалывает друзей. Первой с ним весело, а вторая думает, что шутки обидные. В анкете обе поставили бы юмору семёрку. За столом они увидели в одном и том же поведении разные вещи.</p>\n<p>Пол Иствик и коллеги <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/23586697/\" target=\"_blank\" rel=\"noopener\">обобщили результаты 97 исследований</a>. Когда участники оценивали конкретных людей, физическая привлекательность была довольно тесно связана с романтическим интересом. Связь с перспективами заработка была слабее. И у мужчин, и у женщин картина оказалась похожей. Убедительной разницы между группами по силе этих связей авторы не нашли.</p>\n<p>Значит, про свой идеал можно вообще забыть? В <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/39480282/\" target=\"_blank\" rel=\"noopener\">другой работе с участием 10 358 человек из 43 стран</a> исследователи сопоставили предпочтения людей с тем, как те оценивали партнёров. Совпадение по целому набору качеств имело значение. Если же брать по одному качеству, связь с индивидуальными предпочтениями в среднем была очень слабой.</p>\n<h3>Кто пересаживается за соседний столик?</h3>\n<p>На <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/19754525/\" target=\"_blank\" rel=\"noopener\">15 вечерах быстрых свиданий</a> с участием 350 студентов Эли Финкель и Пол Иствик поменяли простую деталь. На восьми встречах женщины сидели за столиками, а мужчины переходили от одной собеседницы к другой. На семи остальных было наоборот.</p>\n<p>Когда пересаживались мужчины, они в среднем сообщали о более сильной симпатии, чем женщины. Когда пересаживались женщины, исследователи уже не обнаружили статистически убедительной разницы в симпатии между группами.</p>\n<p>Участников ещё спрашивали, хотят ли они снова встретиться. Здесь свидетельства того, что перестановка меняет разницу между ответами мужчин и женщин, были слабее. По одному такому эксперименту рано заключать, что стоит поменяться местами и люди начнут одинаково часто соглашаться на свидания.</p>\n<h3>Что можно понять из одного отказа?</h3>\n<p>Допустим, девушка сказала, что не хочет встречаться. Ты вспомнил тот разговор про рост и решил, что всё дело в нём. Возможно. Но если она сама не назвала причину, ты её пока не знаешь. А вот её решение понятно, и его стоит уважать.</p>\n<p>У этих данных есть границы. В первом опросе участвовали только совершеннолетние, а быстрые свидания проходили среди студентов. По ним нельзя установить, чего ждут от парней школьницы в России, или сказать, что требования девушек за последние годы выросли.</p>\n<p>Попробуй перевернуть вопрос. Когда ты сам говоришь, что тебе нравятся девушки с определённым качеством, всегда ли его отсутствие означает, что ты даже не захочешь познакомиться?</p>",
+  "src": [
+    "Walter K. V. et al. (2020). Sex Differences in Mate Preferences Across 45 Countries: A Large-Scale Replication. Psychological Science.",
+    "Eastwick P. W., Luchies L. B., Finkel E. J., Hunt L. L. (2014). The Predictive Validity of Ideal Partner Preferences: A Review and Meta-Analysis. Psychological Bulletin.",
+    "Eastwick P. W. et al. (2025). A Worldwide Test of the Predictive Validity of Ideal Partner Preference Matching. Journal of Personality and Social Psychology.",
+    "Finkel E. J., Eastwick P. W. (2009). Arbitrary Social Norms Influence Sex Differences in Romantic Selectivity. Psychological Science."
+  ]
+},
+  {
     "id": "halo",
     "ev": "Классический результат (1920, 1977); эксперименты на студентах",
     "tab": "psychology",
@@ -319,6 +354,14 @@ const GLOSS=[
 const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const rom=n=>{const r=[[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];let o='';for(const[v,s]of r)while(n>=v){o+=s;n-=v}return o};
 const LESSONS = {
+  "attachment": [
+  "Attachment styles in relationships",
+  "After an argument you get a text. “Let’s talk tomorrow. I’m tired.” Do you want to ask “Are we okay?” or put your phone down with a sigh of relief? What if you feel both?"
+],
+  "standards": [
+  "How high are girls’ standards for guys?",
+  "“I like tall guys.” If you’re shorter than the girl who said that, can you already tell she won’t like you?"
+],
   "halo": [
     "Halo effect",
     "A general impression can skew judgments of individual traits. Thorndike found that officers’ ratings of different traits were unusually correlated. In a later experiment, students rated the same instructor’s accent and manner differently depending on how warmly he behaved. Rate each trait against separate criteria before forming an overall judgment."
@@ -397,6 +440,23 @@ const LESSONS = {
   ]
 };
 const UI = {
+  "Исследования близких отношений, проверка опросников и наблюдения за изменениями со временем.": "Close relationship studies, questionnaire validation and longitudinal research.",
+  "Разобрать ситуацию": "Talk it through",
+  "Давай разберёмся вместе": "Let’s talk it through",
+  "Ссора, сложный разговор или трудное решение? Обсудим, что произошло, и рассмотрим возможные следующие шаги.": "An argument, a difficult conversation or a tough decision? Let’s talk about what happened and explore possible next steps.",
+  "30 минут переписки · 250 ₽": "30 minutes of text chat · 250 ₽",
+  "Обсудить в Telegram": "Chat on Telegram",
+  "Время и оплату согласуем в личных сообщениях.": "We’ll arrange the time and payment by direct message.",
+  "Я Лев, автор m1nto. Изучаю психологию и философию. Предлагаю внимательный разговор, уточняющие вопросы и свой взгляд. У меня нет квалификации психолога.": "I’m Lev, the author of m1nto. I study psychology and philosophy. I’ll listen carefully, ask questions and share my perspective. I’m not a qualified psychologist.",
+  "Для диагностики, лечения и кризисной помощи нужен квалифицированный специалист.": "Diagnosis, treatment and crisis support require a qualified professional.",
+  "Как всё проходит": "How it works",
+  "Опиши свой запрос в Telegram.": "Tell me what you’d like to discuss on Telegram.",
+  "Согласуем время и оплату.": "We’ll agree on a time and payment.",
+  "Обсудим ситуацию в переписке.": "We’ll talk it through in writing.",
+  "30 минут отсчитываются с согласованного начала.": "The 30 minutes begin at the agreed start time.",
+  "Обсудить свою ситуацию · 30 минут · 250 ₽": "Talk through your situation · 30 minutes · 250 ₽",
+  "Отношения": "Relationships",
+  "Международные опросы взрослых, метаанализ и эксперимент на быстрых свиданиях.": "International surveys of adults, a meta-analysis and a speed-dating experiment.",
   "Небольшие экспериментальные выборки; применимость результатов ограничена": "Small experimental samples with limited generalizability",
   "Психология": "Psychology",
   "Философия": "Philosophy",
@@ -620,6 +680,14 @@ const THINKER_EN = {
   }
 
 const EDITORIAL_EN = {
+  "attachment": {
+  "lead": "After an argument you get a text. “Let’s talk tomorrow. I’m tired.” Do you want to ask “Are we okay?” or put your phone down with a sigh of relief? What if you feel both?",
+  "x": "<p>Imagine two versions of the same evening. In one, you always pick up the conversation the next day. In the other, the last three times someone said “tomorrow,” the subject never came up again. Same message. Would you sleep as easily the second time?</p>\n<p>Attachment shows up in how we turn to someone close for comfort when things get hard. To understand your reaction, it helps to consider what you usually expect from this person and what has happened between you before.</p>\n<h3>Two questions about closeness</h3>\n<p>In their <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/28813288/\" target=\"_blank\" rel=\"noopener\">review of research on couples and stress</a>, Jeffry Simpson and Steven Rholes describe two dimensions of attachment. Here is how they might play out tonight.</p>\n<p><strong>Anxiety.</strong> How much do I worry about rejection? When that fear is strong, “I’m tired” can sound like “I’m tired of you.” You want to know right away that you’re still together.</p>\n<p><strong>Avoidance.</strong> How hard is it to open up and rely on someone? You might spend all evening waiting for a message and still reply “I’m fine.” It can be much harder to say “I could use your support right now.”</p>\n<p>Both vary by degree. When <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/25559192/\" target=\"_blank\" rel=\"noopener\">Chris Fraley and colleagues</a> compared two models in two samples, continuous dimensions described adults’ responses better. They found little evidence for clear boundaries between groups.</p>\n<h3>Where do the four styles come from?</h3>\n<p>In 1991, <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/1920064/\" target=\"_blank\" rel=\"noopener\">Kim Bartholomew and Leonard Horowitz</a> proposed four combinations of beliefs about yourself and others. Here is a rough translation into the language of anxiety and avoidance.</p>\n<p><strong>Secure.</strong> Both are low. The argument still hurts, but you can ask for support and give the other person time. “I’m upset. Can we agree on a time to call tomorrow?”</p>\n<p><strong>Preoccupied.</strong> High anxiety, low avoidance. You want reassurance right now. “I know you’re tired. Just tell me we aren’t breaking up?”</p>\n<p><strong>Dismissing.</strong> Low anxiety, high avoidance. You tend to handle things alone. “I’ve cooled down now. Why even mention how hurt I was?”</p>\n<p><strong>Fearful.</strong> Both are high. You long for closeness and find it hard to trust. You type “I miss you,” delete it and close the chat. What if they never reply?</p>\n<h3>Calm with a friend, anxious with a partner. Which am I?</h3>\n<p>Your answers can <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/21443364/\" target=\"_blank\" rel=\"noopener\">vary across relationships</a>. In <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/24215182/\" target=\"_blank\" rel=\"noopener\">one study of adolescents</a>, 1,999 participants aged 15 to 18 answered questions about their parents and best friend. Anxiety and avoidance emerged here too. This study did not examine dating relationships.</p>\n<p>What about childhood? Researchers might observe how a baby greets a caregiver after a brief separation. <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/28745146/\" target=\"_blank\" rel=\"noopener\">Disorganized attachment</a> in these observations and fearful attachment in adult questionnaires are distinct concepts. You cannot reconstruct someone’s childhood or infer trauma from how they handle an argument.</p>\n<p>Patterns can change. In a <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/32790474/\" target=\"_blank\" rel=\"noopener\">longitudinal study of adults</a>, some people showed lasting changes after major life events. Others gradually returned to their previous trajectory. It’s difficult to predict how this will play out for any one person.</p>\n<h3>What to ask tomorrow</h3>\n<p>Think back to the two evenings. If you usually return to the conversation, “How about six?” might be enough. If the conversation keeps getting dropped, that pattern is worth discussing.</p>\n<p>“The last three times we put off a conversation, we never picked it up again. That worries me. Could we talk after six tomorrow? If that doesn’t work, let me know when you’re free.”</p>\n<p>If you need the break, you can suggest a time and be the one to call. That gives “let’s talk tomorrow” a follow-up.</p>"
+},
+  "standards": {
+  "lead": "“I like tall guys.” If you’re shorter than the girl who said that, can you already tell she won’t like you?",
+  "x": "<p>It’s easy to hear an extra word in that sentence. “I <em>only</em> like tall guys.” Now everyone else is ruled out. But she never said “only.”</p>\n<p><strong>Do women generally set a higher bar?</strong> It depends on the trait. On average, women describe a higher ideal for some qualities and men for others. Calling anyone’s standards too high would also require a benchmark. Too high compared with what?</p>\n<h3>What people want in a partner</h3>\n<p>In <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/32196435/\" target=\"_blank\" rel=\"noopener\">a study by Kathryn Walter and colleagues</a>, 14,399 adults from 45 countries pictured an ideal partner and rated five traits on a scale from 1 to 7. For kindness, the scale ran from very unkind to very kind.</p>\n<table class=\"ideal-scores\"><caption>Ideal partner · mean scores from 1 to 7</caption><thead><tr><th scope=\"col\">Trait</th><th scope=\"col\">Women</th><th scope=\"col\">Men</th></tr></thead><tbody><tr><th scope=\"row\">Kindness</th><td>6.23</td><td>6.12</td></tr><tr><th scope=\"row\">Health</th><td>6.10</td><td>6.00</td></tr><tr><th scope=\"row\">Intelligence</th><td>6.03</td><td>5.92</td></tr><tr><th scope=\"row\">Physical attractiveness</th><td>5.56</td><td>5.85</td></tr><tr><th scope=\"row\">Financial prospects</th><td>5.48</td><td>5.11</td></tr></tbody></table>\n<p>Women’s average for financial prospects was 0.37 points higher. For looks, men’s average was 0.29 points higher. Kindness received the highest rating from both groups.</p>\n<p>Can you turn 5.48 into a minimum salary? The question was about prospects and never mentioned a specific amount. Height wasn’t among the five traits either. Nobody asked participants to draw a line below which they would turn someone down.</p>\n<h3>Who catches your eye in person?</h3>\n<p>Imagine two women who both value humor. A guy spends the evening teasing his friends. One finds him funny, the other thinks his jokes are hurtful. They would both give humor a seven on a survey. At dinner they saw different things in the same behavior.</p>\n<p>Paul Eastwick and colleagues <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/23586697/\" target=\"_blank\" rel=\"noopener\">combined results from 97 studies</a>. When participants evaluated particular people, physical attractiveness was fairly strongly associated with romantic interest. Earning prospects had a weaker link. The pattern looked similar for men and women. The researchers found no statistically clear differences between the groups in the strength of those associations.</p>\n<p>So can we forget about ideals altogether? In <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/39480282/\" target=\"_blank\" rel=\"noopener\">another study of 10,358 people across 43 countries</a>, researchers compared people’s preferences with how they evaluated partners. Matching a person’s ideal across a range of traits mattered. For individual traits, the effect of matching a specific preference was very small on average.</p>\n<h3>Who moves to the next table?</h3>\n<p>Eli Finkel and Paul Eastwick changed one detail at <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/19754525/\" target=\"_blank\" rel=\"noopener\">15 speed-dating events involving 350 university students</a>. At eight events women stayed seated while men moved from one table to the next. At the other seven, women moved.</p>\n<p>When men moved, they reported more attraction than women did on average. When women moved, the researchers found no statistically clear difference in attraction between the groups.</p>\n<p>The students also indicated whether they wanted to meet again. The evidence that switching roles changed the gap in those decisions was weaker. This experiment alone cannot tell us that swapping seats makes men and women equally likely to say yes.</p>\n<h3>What can one rejection tell you?</h3>\n<p>Suppose she says she doesn’t want a date. You remember that conversation about height and decide it must be the reason. Maybe. Unless she told you why, you don’t know. Her decision is clear, and it deserves respect.</p>\n<p>The first survey included adults only. The speed daters were university students. These findings can’t tell us what schoolgirls in Russia expect from guys or whether standards have risen in recent years.</p>\n<p>Turn the question around. When you say you like girls with a certain quality, does its absence always mean you wouldn’t even want to get to know someone?</p>"
+},
   "halo": {
     "lead": "A confident answer can feel convincing before you have checked what was actually said.",
     "x": "<p>Imagine two people giving the same answer. One speaks easily and smiles. The other hesitates. It is tempting to trust the first person sooner.</p><h3>When impressions spread</h3><p>Thorndike described the halo effect while studying ratings of military personnel. Later, Nisbett and Wilson found that students rated an instructor’s appearance, manner and accent differently depending on whether he behaved warmly or coldly.</p><h3>Looking at the reasons</h3><p>These experiments show how an overall impression can influence separate judgments. They cannot tell us exactly what shaped every real-life decision. As a practical check, consider the evidence for each judgment. How strong would the answer seem if someone else delivered it?</p>"
@@ -1125,6 +1193,48 @@ const EDITORIAL_EN = {
         "Собеседование",
         "Что зависит от меня?"
       ]
+    },
+    "standards": {
+      "starts": [
+        0,
+        7.848,
+        24.33,
+        40.785
+      ],
+      "duration": 54.565,
+      "scenes": [
+        "Девушка говорит, что ей нравятся высокие парни. Значит ли это, что она откажет тому, кто ниже неё?",
+        "В исследовании из сорока пяти стран взрослых просили описать идеального партнёра. Женщины в среднем выше оценивали финансовые перспективы, мужчины больше внимания уделяли внешности. А доброту обе группы оценили выше этих двух качеств.",
+        "На быстрых свиданиях учёные меняли одну деталь. Кто пересаживается за следующий столик? Когда переходили мужчины, они сообщали о более сильной симпатии. Когда переходили женщины, убедительной разницы между группами уже не нашли.",
+        "Так насколько высоки требования? Опрос рассказывает, каким люди представляют идеал. Где конкретная девушка проведёт границу и захочет ли она встретиться ещё раз, из этих ответов узнать нельзя."
+      ],
+      "titles": [
+        "Нравится или обязательно?",
+        "Каким видят идеал",
+        "Кто меняет место?",
+        "Где проходит граница?"
+      ]
+    },
+    "attachment": {
+      "starts": [
+        0,
+        13.932,
+        29.56,
+        46.305
+      ],
+      "duration": 63.248,
+      "scenes": [
+        "После ссоры тебе пишут, давай поговорим завтра. Одному хочется сразу спросить, у нас точно всё хорошо? Другой с облегчением откладывает телефон. А если тебе хочется и того и другого?",
+        "Исследователи часто задают два вопроса. Как сильно ты боишься, что близкий человек тебя отвергнет? И насколько трудно тебе попросить его о поддержке, когда тебе плохо? Так описывают тревогу и избегание в отношениях.",
+        "При низкой тревоге и низком избегании говорят о надёжной привязанности. Когда сильнее тревога, бывает трудно дождаться ответа. Когда сильнее избегание, бывает трудно открыться. Иногда и страшно потерять человека, и трудно ему довериться.",
+        "По одной переписке тип привязанности не определить. Может быть, человек правда устал. Если тебе трудно ждать, можно уточнить, когда вы продолжите разговор. Например, давай завтра после шести? Мне спокойнее, когда мы об этом договорились."
+      ],
+      "titles": [
+        "Давай завтра",
+        "Два вопроса",
+        "Четыре стиля",
+        "Когда продолжим?"
+      ]
     }
   },
   "en": {
@@ -1526,6 +1636,48 @@ const EDITORIAL_EN = {
         "An interview",
         "What can I do?"
       ]
+    },
+    "standards": {
+      "starts": [
+        0,
+        4.798,
+        16.605,
+        28.997
+      ],
+      "duration": 37.477,
+      "scenes": [
+        "She says she likes tall guys. Does that mean she would turn down someone shorter than her?",
+        "In a study across forty five countries, adults described their ideal partner. Women gave higher ratings to financial prospects and men to physical attractiveness. Both groups rated kindness above either of those traits.",
+        "At a series of speed dating events, researchers changed one thing. Who moved to the next table? When men moved, they reported more attraction than women did. When women moved, the researchers found no clear difference between the groups.",
+        "So how high are the standards? A survey describes an ideal. It cannot tell us where one person draws the line, or whether she would like another date."
+      ],
+      "titles": [
+        "A preference or a rule?",
+        "The ideal partner",
+        "Who moves?",
+        "Where is the line?"
+      ]
+    },
+    "attachment": {
+      "starts": [
+        0,
+        10.568,
+        23.433,
+        35.678
+      ],
+      "duration": 48.045,
+      "scenes": [
+        "After an argument, you get a message. Can we talk tomorrow? You might want to ask, are we still okay? Or you might feel relieved to put your phone down. What if you feel both at once?",
+        "Researchers often ask two questions. How much do you worry that someone close to you will reject you? And how hard is it to turn to them for support when you are upset? These are two dimensions of attachment, anxiety and avoidance.",
+        "When both are low, researchers call the pattern secure. With more anxiety, waiting for a reply can be difficult. With more avoidance, it can be hard to open up. You can also fear losing someone and struggle to trust them at the same time.",
+        "One message cannot tell you someone's attachment style. They might simply be tired. If waiting feels difficult, you can ask for a time to pick up the conversation. Could we talk after six tomorrow? It helps me to know when we will talk."
+      ],
+      "titles": [
+        "Let’s talk tomorrow",
+        "Two questions",
+        "Four styles",
+        "When can we talk?"
+      ]
     }
   }
 };
@@ -1633,7 +1785,32 @@ const EDITORIAL_EN = {
       ctx.save();
       ctx.translate(705,269);
       const id = article.id;
-      if (id === 'music') {
+      if (id === 'attachment') {
+        const labels = EN ? ['Anxiety','Avoidance'] : ['Тревога','Избегание'];
+        ctx.font='700 29px Manrope,Arial,sans-serif';
+        labels.forEach((label,i)=>{
+          const y=i*131-54;
+          ctx.fillStyle=ink;
+          ctx.fillText(label,-164,y-26);
+          rule(-164,y,328,4,ink);
+          const x=96*Math.sin(progress*Math.PI*(i?3:2)+i*1.6);
+          dot(x,y+2,16,blue);
+          dot(x,y+2,6,yellow);
+        });
+      } else if (id === 'standards') {
+        const labels = EN ? ['Kindness','Looks','Financial outlook'] : ['Доброта','Внешность','Перспективы дохода'];
+        ctx.font='700 25px Manrope,Arial,sans-serif';
+        ctx.fillStyle=blue;ctx.fillText(EN?'Women':'Женщины',-180,-139);
+        ctx.fillStyle=ink;ctx.fillText(EN?'Men':'Мужчины',45,-139);
+        [[6.23,6.12],[5.56,5.85],[5.48,5.11]].forEach((scores,i)=>{
+          const y=i*96-89;
+          ctx.fillStyle=ink;ctx.fillText(labels[i],-180,y);
+          scores.forEach((v,j)=>{
+            rule(-180,y+12+j*23,300*v/7*Math.min(1,progress*5),13,j?ink:blue);
+            ctx.fillStyle=j?ink:blue;ctx.fillText(v.toFixed(2).replace('.',EN?'.':','),106,y+28+j*23);
+          });
+        });
+      } else if (id === 'music') {
         for(let i=-13;i<=13;i++) {
           const h=12+Math.pow(Math.cos(i*.32+t*2),2)*(125-Math.abs(i)*6);
           rule(i*14-4,-h,8,h*2,i<26*progress-13?blue:ink);
@@ -1777,7 +1954,7 @@ const EDITORIAL_EN = {
 
 const TN={psychology:'Психология',philosophy:'Философия',practice:'Практика'},OFF={practice:3};
 const tabList=a=>A.filter(x=>x.tab==a.tab),secNum=a=>rom(tabList(a).indexOf(a)+1+(OFF[a.tab]||0)),num=a=>rom(A.indexOf(a)+1);
-const PM={'Putting feelings into words':'17576282','Individual differences in two emotion regulation processes':'12916575','Emotion regulation: Affective, cognitive, and social consequences':'12212647','Rethinking rumination':'26158958','Constructive and unconstructive repetitive thought':'18298268','Same data set, different conclusions':'31961773'};
+const PM={"Simpson J. A., Rholes W. S. (2017). Adult attachment, stress, and romantic relationships. Current Opinion in Psychology.":"28813288","Fraley R. C. et al. (2015). Are adult attachment styles categorical or dimensional? A taxometric analysis of general and relationship-specific attachment orientations. Journal of Personality and Social Psychology.":"25559192","Bartholomew K., Horowitz L. M. (1991). Attachment styles among young adults: A test of a four-category model. Journal of Personality and Social Psychology.":"1920064","Fraley R. C. et al. (2011). The Experiences in Close Relationships—Relationship Structures questionnaire: A method for assessing attachment orientations across relationships. Psychological Assessment.":"21443364","Donbaek D. F., Elklit A. (2014). A validation of the Experiences in Close Relationships–Relationship Structures scale (ECR-RS) in adolescents. Attachment & Human Development.":"24215182","Granqvist P. et al. (2017). Disorganized attachment in infancy: A review of the phenomenon and its implications for clinicians and policy-makers. Attachment & Human Development.":"28745146","Fraley R. C., Gillath O., Deboeck P. R. (2021). Do life events lead to enduring changes in adult attachment styles? A naturalistic longitudinal investigation. Journal of Personality and Social Psychology.":"32790474","Walter K. V. et al. (2020). Sex Differences in Mate Preferences Across 45 Countries: A Large-Scale Replication. Psychological Science.":"32196435","Eastwick P. W., Luchies L. B., Finkel E. J., Hunt L. L. (2014). The Predictive Validity of Ideal Partner Preferences: A Review and Meta-Analysis. Psychological Bulletin.":"23586697","Eastwick P. W. et al. (2025). A Worldwide Test of the Predictive Validity of Ideal Partner Preference Matching. Journal of Personality and Social Psychology.":"39480282","Finkel E. J., Eastwick P. W. (2009). Arbitrary Social Norms Influence Sex Differences in Romantic Selectivity. Psychological Science.":"19754525",'Putting feelings into words':'17576282','Individual differences in two emotion regulation processes':'12916575','Emotion regulation: Affective, cognitive, and social consequences':'12212647','Rethinking rumination':'26158958','Constructive and unconstructive repetitive thought':'18298268','Same data set, different conclusions':'31961773'};
 const DOI={'Implementation intentions and goal achievement':'10.1016/S0065-2601(06)38002-1','Revisiting the marshmallow test':'10.1177/0956797618761661','On the failure to eliminate hypotheses':'10.1080/17470216008416717','Affective forecasting: Knowing what to want':'10.1111/j.0963-7214.2005.00355.x','DOI 10.1038/nn.2726':'10.1038/nn.2726','DOI 10.1038/srep41952':'10.1038/srep41952'};
 function hrefOf(z){
 const links={
@@ -1863,7 +2040,7 @@ function card(article, index) {
     <div class="meta"><span>${article.cat}</span><span aria-hidden="true">·</span><span>${minutes} ${pick('мин чтения','min read')}</span></div>
     <h2>${article.t}</h2></a>`;
 }
-const featuredIds = ['control', 'conformity', 'blindspot'];
+const featuredIds = ['attachment', 'standards', 'control', 'conformity', 'blindspot'];
 const ordered = [...featuredIds.map(id => A.find(a => a.id === id)), ...A.filter(a => !featuredIds.includes(a.id))];
 $('#all').innerHTML = ordered.map(card).join('');
 const P={psychology:['Психология','Ошибки мышления, эмоции и поведение в группе.'],philosophy:['Философия','Стоики, Платон и Аристотель о том, как нам жить.']};
@@ -1987,8 +2164,8 @@ const pn=(pv||nx)?`<div class="pn">${pv?`<a href="#a-${pv.id}"><small>← Пре
 const srcLis=a.src.map((z,idx)=>{const href=hrefOf(z),key=`${a.id}-${idx}`;
 return `<li><span>${z}</span> <a class="sl" href="${href}" target="_blank" rel="noopener">${labelOf(z)} ↗</a> <button type="button" class="pin" data-pin="${key}" data-text="${z.replace(/"/g,'&quot;')}" data-href="${href}" data-article="${a.id}" data-articletitle="${a.t.replace(/"/g,'&quot;')}">☆ Закрепить</button></li>`}).join('');
 $('#ap').innerHTML=`<div class="am"><a class="back" href="#${a.tab}">← ${TN[a.tab]}</a><span class="n">${secNum(a)}</span><div class="kick">${a.cat}</div><img class="article-cover" src="assets/${a.id}.webp" width="720" height="405" alt=""><p class="ev"><b>Уровень доказательств:</b> ${a.ev}</p></div>
-<article class="ab"><h1>${a.t}</h1><p class="lead">${a.i}</p>${lessonMarkup(a)}<p class="note">Образовательный материал, не замена консультации специалиста. Ключевые факты сверены с первоисточником, страницей издателя или PubMed (8 декабря 2026).</p>${pn}</article>
-<div class="as"><h4>Источники</h4><ul>${srcLis}</ul><p class="hint">Ссылки «Найти» открывают поиск по названию в Google Scholar. Ссылки PubMed, DOI и APA ведут прямо на источник. Кнопка «Закрепить» сохраняет источник в этом браузере — список открывается в «Библиотеке».</p><a class="back" href="#archive-${a.id}">Предыдущая редакция</a></div>`;
+<article class="ab"><h1>${a.t}</h1><p class="lead">${a.i}</p>${lessonMarkup(a)}${a.id==='attachment'?pick('<p class="note">Сцены и реплики вымышлены. По одной ссоре определить стиль привязанности нельзя.</p>','<p class="note">The scenes and dialogue are fictional. A single argument cannot tell you someone’s attachment style.</p>'):a.id==='standards'?`<p class="note">${pick('Примеры вымышлены. Числа в таблице приведены по работе Уолтер и коллег (2020), с. 9 в авторской версии.','Examples are fictional. Table values are from Walter et al. (2020), page 9 of the author manuscript.')} <a class="sl" target="_blank" rel="noopener" href="https://labs.la.utexas.edu/buss/files/2020/03/Sex-Differences-in-Mate-Preferences-Across-45-Nations-2020.pdf#page=9">PDF ↗</a></p>`:`<p class="note">Образовательный материал, не замена консультации специалиста. Ключевые факты сверены с первоисточником, страницей издателя или PubMed (8 декабря 2026).</p>`}<a class="talk-link" href="#situation"><span>Обсудить свою ситуацию · 30 минут · 250 ₽</span><span aria-hidden="true">→</span></a>${pn}</article>
+<div class="as"><h4>Источники</h4><ul>${srcLis}</ul><p class="hint">Ссылки «Найти» открывают поиск по названию в Google Scholar. Ссылки PubMed, DOI и APA ведут прямо на источник. Кнопка «Закрепить» сохраняет источник в этом браузере — список открывается в «Библиотеке».</p>${Object.hasOwn(archivePages,a.id)?`<a class="back" href="#archive-${a.id}">Предыдущая редакция</a>`:''}</div>`;
 mountLesson(a);paintPins()}else v='home'}
 else if(h.startsWith('t-')){const t=THINKERS.find(x=>x.id==h.slice(2));if(t){v='thinker';
 const rel=t.related.map(id=>{const a=A.find(x=>x.id==id);return a?`<a class="row static" href="#a-${a.id}"><span class="th">${IL[a.il]}</span><div><span class="t">${a.t}</span><small>${a.i}</small></div><span class="ar">→</span></a>`:''}).join('');
