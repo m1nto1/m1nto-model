@@ -23,6 +23,7 @@ note:S('<circle class="s f" cx="54" cy="118" r="18"/><circle class="s f" cx="118
 brain:S('<path class="s f" d="M56 36Q30 36 30 64Q18 70 22 90Q14 100 24 114Q22 132 42 136Q50 150 70 142Q80 150 92 140Q112 148 120 130Q138 126 134 108Q146 94 134 80Q138 60 118 54Q114 38 94 40Q84 28 68 34Q60 30 56 36Z"/><path class="s" d="M70 44v96M70 64Q86 64 86 78M70 94Q54 94 54 108M94 70Q108 74 104 90M46 76Q34 82 38 96"/>'),
 rings:S('<circle class="s f" cx="62" cy="80" r="38"/><circle class="s f" cx="112" cy="80" r="38" style="fill-opacity:.25"/>')};
 const A = [
+  {"id":"roles","tab":"psychology","cat":"Социальная психология","il":"masks","t":"Какой ты, когда тебе никому не нужно нравиться?","ev":"Обзор исследований самопрезентации и работа о социальных ролях подростков.","i":"Ты весь вечер смешил друзей. А по дороге домой поймал себя на мысли, что больше всего хотелось помолчать. И чтобы хоть кто-нибудь спросил, как ты на самом деле.","x":"<p>С родителями ты иногда говоришь «всё нормально», потому что боишься их разочаровать. Даже если ещё по дороге домой репетировал, как расскажешь им о том, что случилось.</p>\n<p>Рядом с любимым человеком подбираешь слова. Пишешь «мне было обидно», стираешь и отправляешь «да ладно, проехали». Вдруг скажешь как есть и потеряешь его?</p>\n<p>А среди незнакомых людей вдруг рассказываешь о себе так уверенно и интересно, что самому приятно слушать.</p>\n<p>Потом возвращаешься домой, закрываешь дверь, откладываешь телефон. Остаёшься наедине с собой.</p>\n<p><strong>Кому теперь нужно нравиться?</strong></p>\n<h3>Кто из них настоящий?</h3>\n<p>В психологии есть понятие <strong>самопрезентации</strong>. Так называют наши попытки повлиять на впечатление, которое мы производим на других. <a class=\"sl\" href=\"https://doi.org/10.1037/0033-2909.107.1.34\" target=\"_blank\" rel=\"noopener\">Марк Лири и Робин Ковальски</a> предложили разделить здесь два вопроса. Насколько мне важно, что обо мне подумают? И каким я хочу показаться?</p>\n<p>Допустим, ты впервые в новой компании. Тебе хочется, чтобы тебя позвали ещё раз. Ты решаешь, что лучше всего у тебя получается смешить людей, и рассказываешь историю про то, как однажды сел не в тот поезд. История настоящая. Тебе и самому до сих пор смешно.</p>\n<p>Был ли ты в этот момент собой? А вчера, когда вы с другом полчаса шли рядом и почти не разговаривали?</p>\n<p><a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/9449008/\" target=\"_blank\" rel=\"noopener\">Сьюзен Хартер и её коллеги</a> изучали, как подростки описывают себя в отношениях с разными людьми. Противоречия между ролями вызывали у участников больше внутреннего конфликта, чем противоречия в пределах одной роли. Подростки и сами задавались вопросом, какие их черты настоящие. Из этого исследования нельзя заключить, что одна из твоих версий обязательно притворная.</p>\n<h3>«Да, конечно»</h3>\n<p>Друзья зовут гулять. Ты отвечаешь «да, конечно». Через минуту в чат пишут, что сегодня никто не сможет.</p>\n<p>И ты с облегчением выдыхаешь.</p>\n<p>Может, ты просто устал. А может, ещё до ответа ты успел представить, как в следующий раз они соберутся уже без тебя. Помнишь, о чём ты подумал первым?</p>\n<p>Иногда так же смеёшься над шуткой, которая задела. Извиняешься, хотя не понимаешь, в чём виноват. Уже знаешь, как отреагирует каждый в компании, если ты откажешься. А чтобы понять, хочется ли тебе вообще куда-то идти, нужно время.</p>\n<p>И однажды на вопрос <strong>«Чего от меня хотят?»</strong> ответить оказывается гораздо легче, чем на вопрос <strong>«Чего я хочу?»</strong></p>\n<h3>Попробуй вспомнить один такой вечер</h3>\n<p>Что бы ты изменил в своей жизни, если бы никто тебя не осуждал?</p>\n<p>С кем ты можешь спокойно молчать, не боясь показаться скучным?</p>\n<p>Когда ты в последний раз отказывался от чего-то без чувства вины?</p>\n<p>Чем бы ты продолжал заниматься, даже если бы об этом никто не узнал?</p>\n<p>Есть ли рядом человек, перед которым тебе не приходится постоянно контролировать себя?</p>\n<p>Возможно, тебе и не нужно искать одну-единственную настоящую версию себя. Ты можешь любить шумные компании и сегодня хотеть тишины. Можешь весь вечер шутить и очень надеяться, что кто-нибудь заметит, как тебе тяжело.</p>\n<p>Всё это можешь быть ты.</p>\n<p>Вот только если завтра тебе захочется помолчать, сможешь ли ты прийти к друзьям и просто посидеть рядом?</p>\n<p><strong>И всё-таки… какой ты, когда тебе никому не нужно нравиться?</strong></p>","src":["Leary M. R., Kowalski R. M. (1990). Impression management: A literature review and two-component model. Psychological Bulletin, 107(1), 34–47.","Harter S., Bresnick S., Bouchey H. A., Whitesell N. R. (1997). The development of multiple role-related selves during adolescence. Development and Psychopathology, 9(4), 835–853."]},
   {
   "id": "attachment",
   "tab": "psychology",
@@ -354,6 +355,7 @@ const GLOSS=[
 const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const rom=n=>{const r=[[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];let o='';for(const[v,s]of r)while(n>=v){o+=s;n-=v}return o};
 const LESSONS = {
+  roles:["Who are you when you have no one to impress?","You spent the evening making your friends laugh. On your way home, it hits you. What you wanted most was to sit quietly and have someone ask how you were really doing."],
   "attachment": [
   "Attachment styles in relationships",
   "After an argument you get a text. “Let’s talk tomorrow. I’m tired.” Do you want to ask “Are we okay?” or put your phone down with a sigh of relief? What if you feel both?"
@@ -440,6 +442,7 @@ const LESSONS = {
   ]
 };
 const UI = {
+  "Обзор исследований самопрезентации и работа о социальных ролях подростков.":"A review of self-presentation research and a study of social roles in adolescence.",
   "Исследования близких отношений, проверка опросников и наблюдения за изменениями со временем.": "Close relationship studies, questionnaire validation and longitudinal research.",
   "Разобрать ситуацию": "Talk it through",
   "Давай разберёмся вместе": "Let’s talk it through",
@@ -680,6 +683,7 @@ const THINKER_EN = {
   }
 
 const EDITORIAL_EN = {
+  roles:{"t":"Who are you when you have no one to impress?","lead":"You spent the evening making your friends laugh. On your way home, it hits you. What you wanted most was to sit quietly and have someone ask how you were really doing.","x":"<p>Sometimes you tell your parents “I’m fine” because you’re afraid of disappointing them. Even if you spent the whole walk home rehearsing how you’d tell them what happened.</p>\n<p>With someone you love, you choose your words carefully. You type “That hurt,” erase it and send “Forget it, we’re good.” What if you say how you feel and lose them?</p>\n<p>Around strangers you suddenly tell stories with such confidence and flair that you enjoy listening to yourself.</p>\n<p>Then you get home, shut the door and put down your phone. You’re alone.</p>\n<p><strong>Who’s left to impress?</strong></p>\n<h3>Which one is the real you?</h3>\n<p>Psychologists call our attempts to shape how others see us <strong>self-presentation</strong>. <a class=\"sl\" href=\"https://doi.org/10.1037/0033-2909.107.1.34\" target=\"_blank\" rel=\"noopener\">Mark Leary and Robin Kowalski</a> suggested separating two questions. How much does their opinion matter to me? And how do I want to come across?</p>\n<p>Say you’re meeting a new group. You’d like to get invited back. You know you can make people laugh, so you tell the story of the time you got on the wrong train. It really happened. You still find it funny.</p>\n<p>Were you being yourself then? What about yesterday, when you walked beside a friend for half an hour barely saying a word?</p>\n<p><a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/9449008/\" target=\"_blank\" rel=\"noopener\">Susan Harter and colleagues</a> studied how teenagers described themselves in different relationships. Participants experienced more inner conflict over contradictions between roles than within a single role. They wondered which traits reflected their true selves. The study can’t tell you that one version of you must be fake.</p>\n<h3>“Sure, see you there”</h3>\n<p>Your friends invite you out. You reply “Sure, see you there.” A minute later someone says nobody can make it tonight.</p>\n<p>You breathe a sigh of relief.</p>\n<p>Maybe you’re tired. Or maybe before you even replied, you pictured them getting together without you next time. Can you remember your first thought?</p>\n<p>Sometimes you laugh at a joke that stings. You apologize without knowing what you did wrong. You can already picture how everyone will react if you say no. Figuring out whether you even want to go takes a while.</p>\n<p>One day <strong>“What do they want from me?”</strong> becomes much easier to answer than <strong>“What do I want?”</strong></p>\n<h3>Think back to one of those evenings</h3>\n<p>What would you change about your life if nobody judged you?</p>\n<p>Who can you sit with in silence without worrying you’ll seem boring?</p>\n<p>When did you last turn something down without feeling guilty?</p>\n<p>What would you keep doing even if nobody ever found out?</p>\n<p>Is there someone you can be around without constantly monitoring yourself?</p>\n<p>Maybe you don’t need to find one true version of yourself. You can love a loud crowd and want quiet tonight. You can spend all evening telling jokes and hope someone notices you’re struggling.</p>\n<p>All of that can be you.</p>\n<p>If you feel quiet tomorrow, could you show up and just sit with your friends?</p>\n<p><strong>So… who are you when you have no one to impress?</strong></p>"},
   "attachment": {
   "lead": "After an argument you get a text. “Let’s talk tomorrow. I’m tired.” Do you want to ask “Are we okay?” or put your phone down with a sigh of relief? What if you feel both?",
   "x": "<p>Imagine two versions of the same evening. In one, you always pick up the conversation the next day. In the other, the last three times someone said “tomorrow,” the subject never came up again. Same message. Would you sleep as easily the second time?</p>\n<p>Attachment shows up in how we turn to someone close for comfort when things get hard. To understand your reaction, it helps to consider what you usually expect from this person and what has happened between you before.</p>\n<h3>Two questions about closeness</h3>\n<p>In their <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/28813288/\" target=\"_blank\" rel=\"noopener\">review of research on couples and stress</a>, Jeffry Simpson and Steven Rholes describe two dimensions of attachment. Here is how they might play out tonight.</p>\n<p><strong>Anxiety.</strong> How much do I worry about rejection? When that fear is strong, “I’m tired” can sound like “I’m tired of you.” You want to know right away that you’re still together.</p>\n<p><strong>Avoidance.</strong> How hard is it to open up and rely on someone? You might spend all evening waiting for a message and still reply “I’m fine.” It can be much harder to say “I could use your support right now.”</p>\n<p>Both vary by degree. When <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/25559192/\" target=\"_blank\" rel=\"noopener\">Chris Fraley and colleagues</a> compared two models in two samples, continuous dimensions described adults’ responses better. They found little evidence for clear boundaries between groups.</p>\n<h3>Where do the four styles come from?</h3>\n<p>In 1991, <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/1920064/\" target=\"_blank\" rel=\"noopener\">Kim Bartholomew and Leonard Horowitz</a> proposed four combinations of beliefs about yourself and others. Here is a rough translation into the language of anxiety and avoidance.</p>\n<p><strong>Secure.</strong> Both are low. The argument still hurts, but you can ask for support and give the other person time. “I’m upset. Can we agree on a time to call tomorrow?”</p>\n<p><strong>Preoccupied.</strong> High anxiety, low avoidance. You want reassurance right now. “I know you’re tired. Just tell me we aren’t breaking up?”</p>\n<p><strong>Dismissing.</strong> Low anxiety, high avoidance. You tend to handle things alone. “I’ve cooled down now. Why even mention how hurt I was?”</p>\n<p><strong>Fearful.</strong> Both are high. You long for closeness and find it hard to trust. You type “I miss you,” delete it and close the chat. What if they never reply?</p>\n<h3>Calm with a friend, anxious with a partner. Which am I?</h3>\n<p>Your answers can <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/21443364/\" target=\"_blank\" rel=\"noopener\">vary across relationships</a>. In <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/24215182/\" target=\"_blank\" rel=\"noopener\">one study of adolescents</a>, 1,999 participants aged 15 to 18 answered questions about their parents and best friend. Anxiety and avoidance emerged here too. This study did not examine dating relationships.</p>\n<p>What about childhood? Researchers might observe how a baby greets a caregiver after a brief separation. <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/28745146/\" target=\"_blank\" rel=\"noopener\">Disorganized attachment</a> in these observations and fearful attachment in adult questionnaires are distinct concepts. You cannot reconstruct someone’s childhood or infer trauma from how they handle an argument.</p>\n<p>Patterns can change. In a <a class=\"sl\" href=\"https://pubmed.ncbi.nlm.nih.gov/32790474/\" target=\"_blank\" rel=\"noopener\">longitudinal study of adults</a>, some people showed lasting changes after major life events. Others gradually returned to their previous trajectory. It’s difficult to predict how this will play out for any one person.</p>\n<h3>What to ask tomorrow</h3>\n<p>Think back to the two evenings. If you usually return to the conversation, “How about six?” might be enough. If the conversation keeps getting dropped, that pattern is worth discussing.</p>\n<p>“The last three times we put off a conversation, we never picked it up again. That worries me. Could we talk after six tomorrow? If that doesn’t work, let me know when you’re free.”</p>\n<p>If you need the break, you can suggest a time and be the one to call. That gives “let’s talk tomorrow” a follow-up.</p>"
@@ -1235,6 +1239,27 @@ const EDITORIAL_EN = {
         "Четыре стиля",
         "Когда продолжим?"
       ]
+    },
+    "roles": {
+      "starts": [
+        0,
+        10.871,
+        23.441,
+        38.213
+      ],
+      "duration": 51.308,
+      "scenes": [
+        "Ты весь вечер смешил друзей. А по дороге домой поймал себя на мысли, что больше всего хотел помолчать. И чтобы хоть кто-нибудь спросил, как ты на самом деле.",
+        "Психологи называют самопрезентацией то, как мы стараемся повлиять на впечатление о себе. Можно искренне любить шутить и в то же время бояться, что без твоих шуток тебя перестанут звать.",
+        "Представь, что друзья зовут тебя гулять. Ты уже пишешь, да, конечно. А потом приходит сообщение, что встреча отменяется. И первое, что ты чувствуешь, это облегчение. Чего ты хотел, когда соглашался?",
+        "С кем ты можешь спокойно молчать, не боясь показаться скучным? Можно быть и весёлым, и тихим. Всё это можешь быть ты. И всё-таки, какой ты, когда тебе никому не нужно нравиться?"
+      ],
+      "titles": [
+        "После встречи",
+        "Каким меня видят?",
+        "Планы отменились",
+        "Когда можно молчать"
+      ]
     }
   },
   "en": {
@@ -1678,6 +1703,27 @@ const EDITORIAL_EN = {
         "Four styles",
         "When can we talk?"
       ]
+    },
+    "roles": {
+      "starts": [
+        0,
+        8.057,
+        17.578,
+        27.45
+      ],
+      "duration": 36.333,
+      "scenes": [
+        "You spent the evening making your friends laugh. On the way home, it hits you. What you wanted most was to sit quietly and have someone ask how you were really doing.",
+        "Psychologists call the way we try to shape how others see us self-presentation. You can genuinely enjoy telling jokes and still worry that without them, your friends might stop inviting you.",
+        "Imagine your friends ask you out. You type, sure, see you there. Then a message comes in. The plans are off. The first thing you feel is relief. What did you want when you said yes?",
+        "Who can you sit with in silence without worrying that you seem boring? You can be funny and quiet. Both can be you. So who are you when you have no one to impress?"
+      ],
+      "titles": [
+        "After the evening",
+        "How do I come across?",
+        "Plans fall through",
+        "Room for silence"
+      ]
     }
   }
 };
@@ -1958,6 +2004,7 @@ const PM={"Simpson J. A., Rholes W. S. (2017). Adult attachment, stress, and rom
 const DOI={'Implementation intentions and goal achievement':'10.1016/S0065-2601(06)38002-1','Revisiting the marshmallow test':'10.1177/0956797618761661','On the failure to eliminate hypotheses':'10.1080/17470216008416717','Affective forecasting: Knowing what to want':'10.1111/j.0963-7214.2005.00355.x','DOI 10.1038/nn.2726':'10.1038/nn.2726','DOI 10.1038/srep41952':'10.1038/srep41952'};
 function hrefOf(z){
 const links={
+  "Leary M. R., Kowalski R. M. (1990). Impression management: A literature review and two-component model. Psychological Bulletin, 107(1), 34–47.":"https://doi.org/10.1037/0033-2909.107.1.34","Harter S., Bresnick S., Bouchey H. A., Whitesell N. R. (1997). The development of multiple role-related selves during adolescence. Development and Psychopathology, 9(4), 835–853.":"https://pubmed.ncbi.nlm.nih.gov/9449008/",
 'Lucas R., Lawless':'https://pubmed.ncbi.nlm.nih.gov/23607534/',
 'Schwarz N., Clore':'https://doi.org/10.1037/0022-3514.45.3.513',
 'Sullivan M., Bishop':'https://doi.org/10.1037/1040-3590.7.4.524',
@@ -2040,7 +2087,7 @@ function card(article, index) {
     <div class="meta"><span>${article.cat}</span><span aria-hidden="true">·</span><span>${minutes} ${pick('мин чтения','min read')}</span></div>
     <h2>${article.t}</h2></a>`;
 }
-const featuredIds = ['attachment', 'standards', 'control', 'conformity', 'blindspot'];
+const featuredIds = ['roles', 'attachment', 'standards', 'control', 'conformity', 'blindspot'];
 const ordered = [...featuredIds.map(id => A.find(a => a.id === id)), ...A.filter(a => !featuredIds.includes(a.id))];
 $('#all').innerHTML = ordered.map(card).join('');
 const P={psychology:['Психология','Ошибки мышления, эмоции и поведение в группе.'],philosophy:['Философия','Стоики, Платон и Аристотель о том, как нам жить.']};
@@ -2164,7 +2211,7 @@ const pn=(pv||nx)?`<div class="pn">${pv?`<a href="#a-${pv.id}"><small>← Пре
 const srcLis=a.src.map((z,idx)=>{const href=hrefOf(z),key=`${a.id}-${idx}`;
 return `<li><span>${z}</span> <a class="sl" href="${href}" target="_blank" rel="noopener">${labelOf(z)} ↗</a> <button type="button" class="pin" data-pin="${key}" data-text="${z.replace(/"/g,'&quot;')}" data-href="${href}" data-article="${a.id}" data-articletitle="${a.t.replace(/"/g,'&quot;')}">☆ Закрепить</button></li>`}).join('');
 $('#ap').innerHTML=`<div class="am"><a class="back" href="#${a.tab}">← ${TN[a.tab]}</a><span class="n">${secNum(a)}</span><div class="kick">${a.cat}</div><img class="article-cover" src="assets/${a.id}.webp" width="720" height="405" alt=""><p class="ev"><b>Уровень доказательств:</b> ${a.ev}</p></div>
-<article class="ab"><h1>${a.t}</h1><p class="lead">${a.i}</p>${lessonMarkup(a)}${a.id==='attachment'?pick('<p class="note">Сцены и реплики вымышлены. По одной ссоре определить стиль привязанности нельзя.</p>','<p class="note">The scenes and dialogue are fictional. A single argument cannot tell you someone’s attachment style.</p>'):a.id==='standards'?`<p class="note">${pick('Примеры вымышлены. Числа в таблице приведены по работе Уолтер и коллег (2020), с. 9 в авторской версии.','Examples are fictional. Table values are from Walter et al. (2020), page 9 of the author manuscript.')} <a class="sl" target="_blank" rel="noopener" href="https://labs.la.utexas.edu/buss/files/2020/03/Sex-Differences-in-Mate-Preferences-Across-45-Nations-2020.pdf#page=9">PDF ↗</a></p>`:`<p class="note">Образовательный материал, не замена консультации специалиста. Ключевые факты сверены с первоисточником, страницей издателя или PubMed (8 декабря 2026).</p>`}<a class="talk-link" href="#situation"><span>Обсудить свою ситуацию · 30 минут · 250 ₽</span><span aria-hidden="true">→</span></a>${pn}</article>
+<article class="ab"><h1>${a.t}</h1><p class="lead">${a.i}</p>${lessonMarkup(a)}${a.id==='roles'?pick('<p class="note">Ситуации приведены для примера. Вопросы в конце — авторские, у них нет шкалы или правильных ответов.</p>','<p class="note">The scenes are illustrative. The author’s questions are for reflection and have no scoring system.</p>'):a.id==='attachment'?pick('<p class="note">Сцены и реплики вымышлены. По одной ссоре определить стиль привязанности нельзя.</p>','<p class="note">The scenes and dialogue are fictional. A single argument cannot tell you someone’s attachment style.</p>'):a.id==='standards'?`<p class="note">${pick('Примеры вымышлены. Числа в таблице приведены по работе Уолтер и коллег (2020), с. 9 в авторской версии.','Examples are fictional. Table values are from Walter et al. (2020), page 9 of the author manuscript.')} <a class="sl" target="_blank" rel="noopener" href="https://labs.la.utexas.edu/buss/files/2020/03/Sex-Differences-in-Mate-Preferences-Across-45-Nations-2020.pdf#page=9">PDF ↗</a></p>`:`<p class="note">Образовательный материал, не замена консультации специалиста. Ключевые факты сверены с первоисточником, страницей издателя или PubMed (8 декабря 2026).</p>`}<a class="talk-link" href="#situation"><span>Обсудить свою ситуацию · 30 минут · 250 ₽</span><span aria-hidden="true">→</span></a>${pn}</article>
 <div class="as"><h4>Источники</h4><ul>${srcLis}</ul><p class="hint">Ссылки «Найти» открывают поиск по названию в Google Scholar. Ссылки PubMed, DOI и APA ведут прямо на источник. Кнопка «Закрепить» сохраняет источник в этом браузере — список открывается в «Библиотеке».</p>${Object.hasOwn(archivePages,a.id)?`<a class="back" href="#archive-${a.id}">Предыдущая редакция</a>`:''}</div>`;
 mountLesson(a);paintPins()}else v='home'}
 else if(h.startsWith('t-')){const t=THINKERS.find(x=>x.id==h.slice(2));if(t){v='thinker';
