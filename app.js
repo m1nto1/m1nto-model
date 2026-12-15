@@ -631,7 +631,7 @@ const THINKER_EN = {
   "Выбрать тему": "Choose a topic",
   "Материалы": "Articles",
   "Привет, я Лев. Здесь я разбираю повседневные ситуации с помощью психологии и философии.": "Hi, I’m Lev. I use psychology and philosophy to explore everyday situations.",
-  "Друг ответил «ок». Он обиделся?": "A friend replied with “OK”. Are they upset?",
+  "С чего начать?": "Where to start?",
   "Написать автору ↗": "Message the author ↗",
   "Telegram-канал —": "Telegram channel —",
   "Канал в Telegram ↗": "Telegram channel ↗",
@@ -2059,17 +2059,17 @@ const dayIdx=(()=>{const d=new Date(),start=new Date(d.getFullYear(),0,0),diff=d
 const q=Q[dayIdx];$('#q').innerHTML='«'+q[0]+'»';$('#qa').textContent='— '+q[1];
 
 const welcomeTopics = [
-  ['feelings', pick('Что ты знаешь о настроении друга, а что додумываешь?', 'What do you know about your friend’s mood, and what are you assuming?')],
-  ['control', pick('Что в этом разговоре зависит от тебя, а что от друга?', 'Which parts of this conversation are up to you, and which are up to your friend?')],
-  ['pause', pick('Как взять паузу, когда хочется ответить резко?', 'How can you pause when you’re tempted to snap back?')]
+  ['feelings', pick('Почему мне кажется, что мной недовольны?', 'Why do I feel like people are upset with me?')],
+  ['control', pick('Что в отношениях зависит от меня?', 'What’s up to me in a relationship?')],
+  ['pause', pick('Как не ответить сгоряча?', 'How can I stop myself from snapping back?')]
 ];
 $('#start').innerHTML = welcomeTopics.map(([id, question]) => {
   const article = A.find(item => item.id === id);
   return `<a href="#a-${id}">
-    <span class="topic-label">${tr(TN[article.tab])}</span>
-    <h3>${article.t}</h3>
-    <span class="topic-question">${question}</span>
-    <span class="topic-arrow" aria-hidden="true">→</span>
+    <img src="assets/${id}.webp" width="104" height="62" alt="">
+    <span><span class="topic-label">${tr(TN[article.tab])}</span>
+      <span class="topic-question">${question}</span></span>
+    <svg class="topic-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>
   </a>`;
 }).join('');
 

@@ -72,16 +72,36 @@ header {position: relative; z-index: 3}
 .cta [aria-hidden] {font:500 1.4em/1 Arial,sans-serif}
 .cta:hover,.btn:hover {color:var(--button-ink); background:var(--button); box-shadow:0 3px 0 color-mix(in srgb,var(--button) 32%,transparent); transform:translateY(-1px)}
 .cta:active,.btn:active {transform:translateY(1px)}
-.welcome {border-block:1px solid var(--line); padding-block:clamp(22px,2.4vw,36px); margin-bottom:clamp(22px,3vw,48px)}
-.welcome h2 {margin:0 0 .7em; font-size:clamp(26px,3vw,44px); font-weight:800; letter-spacing:-.05em; line-height:1.12; text-wrap:balance}
-#start {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,2.6vw,42px)}
-#start a {display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:start; column-gap:10px; padding-top:12px; border-top:1px solid var(--line)}
-.topic-label {color:var(--acc); font-size:14px; font-weight:800}
-.topic-arrow {grid-area:1/2; color:var(--acc); font:22px/1 Arial,sans-serif; transition:transform .16s}
-#start h3 {grid-column:1/-1; margin:5px 0 7px; font-size:clamp(21px,1.9vw,30px); letter-spacing:-.04em; line-height:1.16; font-weight:800}
-.topic-question {grid-column:1/-1; max-width:42ch; color:var(--mut); font-size:clamp(15px,1.1vw,17px); line-height:1.45}
-#start a:is(:hover,:focus-visible) h3 {color:var(--acc)}
-#start a:is(:hover,:focus-visible) .topic-arrow {transform:translateX(3px)}
+
+.welcome {
+  display:grid; grid-template-columns:34% minmax(0,1fr); align-items:center;
+  border-block:1px solid var(--line); margin-bottom:clamp(22px,3vw,48px);
+}
+.welcome-heading {width:fit-content; padding:24px 12px 24px 0}
+.welcome h2 {margin:0; font:800 clamp(30px,3.8vw,60px)/1.1 Manrope,Arial,sans-serif; letter-spacing:-.055em}
+.welcome-heading svg {display:block; width:45%; margin:12px 0 0 auto; color:var(--acc)}
+#start a {
+  display:grid; align-items:center; grid-template-columns:clamp(82px,8.5vw,132px) minmax(0,1fr) auto;
+  gap:clamp(14px,1.7vw,28px); padding:clamp(14px,1.2vw,20px) 0;
+  color:var(--ink); text-decoration:none; transition:color .18s;
+}
+#start a + a {border-top:1px solid var(--line)}
+#start img {width:100%; height:auto; aspect-ratio:1.75; object-fit:cover; border-radius:100px}
+.topic-label {display:block; color:var(--acc); font:750 14px/1.35 Manrope,Arial,sans-serif; margin-bottom:4px}
+.topic-question {display:block; font:750 clamp(19px,1.65vw,27px)/1.2 Manrope,Arial,sans-serif; letter-spacing:-.033em; text-wrap:pretty}
+.topic-arrow {width:clamp(22px,2vw,30px); margin-right:6px; transition:transform .18s}
+#start a:is(:hover,:focus-visible) {color:var(--acc)}
+#start a:is(:hover,:focus-visible) .topic-arrow {transform:translateX(5px)}
+@media(max-width:800px) {
+  .welcome {display:block}
+  .welcome-heading {display:flex; align-items:center; gap:18px; padding:22px 0 6px}
+  .welcome-heading svg {width:62px; margin:0; transform:rotate(32deg)}
+  #start a {grid-template-columns:clamp(52px,15vw,86px) minmax(0,1fr) auto; gap:12px; padding:15px 0}
+  #start img {aspect-ratio:1; border-radius:50%}
+  .topic-label {font-size:13px}
+  .topic-question {font-size:clamp(16px,4.6vw,20px)}
+  .topic-arrow {width:20px; margin-right:2px}
+}
 .about-links {display:flex; align-items:baseline; gap:12px 26px; flex-wrap:wrap}
 #catalog {scroll-margin-top:12px}
 .catalog-bar {display:flex; align-items:center; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--line)}
@@ -166,9 +186,6 @@ footer {border-top:1px solid var(--line)}
   #category {max-width:160px}
 }
 @media (max-width:800px) {
-  #start {grid-template-columns:1fr; gap:14px}
-  .topic-question {max-width:none}
-  #start h3 {margin:2px 0 4px}
   .ph {display:block}
   .art {display:flex; flex-direction:column; gap:24px}
   .art .am,.art .as,.art .ab {width:100%; margin:0}
@@ -190,10 +207,6 @@ footer {border-top:1px solid var(--line)}
   .hero .lead {font-size:17px; max-width:38ch; margin-bottom:6px; line-height:1.35}
   .bust {position:static; width:100%; max-width:250px; height:auto; justify-self:end; align-self:end}
   .cta {min-height:45px; font-size:15px; padding:9px 16px; gap:10px; margin-block:14px}
-  .welcome {padding-block:18px}
-  .welcome h2 {margin-bottom:14px}
-  #start {gap:10px}
-  #start a {padding-top:9px}
   .catalog-bar {display:block}
   #subjects {justify-content:space-between; gap:4px}
   #subjects button {font-size:14px}
