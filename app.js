@@ -2093,6 +2093,140 @@ $('#all').innerHTML = ordered.map(card).join('');
 const P={psychology:['Психология','Ошибки мышления, эмоции и поведение в группе.'],philosophy:['Философия','Стоики, Платон и Аристотель о том, как нам жить.']};
 for(const k in P)$('#v-'+k).innerHTML=`<div class="ph"><h1>${P[k][0]}</h1><p>${P[k][1]}</p></div>`+'<div class="catalog-grid">'+tabList({tab:k}).map(card).join('')+'</div>';
 $('#pl').innerHTML=[['I','socrates','Факты и версии','Выпиши тревожную мысль в три колонки: что известно, что я предполагаю, что ещё возможно.'],['II','mean','Дихотомия контроля','Раздели ситуацию на «зависит от меня» и «не зависит». Выбери один шаг из первой колонки.'],['III','note','Вечерний обзор','Три вопроса на ночь: что получилось, где ошибся, что сделаю иначе.']].map(x=>li(...x)).join('')+A.filter(a=>a.tab=='practice').map((a,k)=>row(a,k+3)).join('');
+// One photo, two descriptions. Ratings stay in this view.
+function setupHoodie() {
+  const view = $('#v-hoodie');
+  const title = pick('Ты бы купил это без логотипа?', 'Would you buy it without the logo?');
+  const copy = [
+    pick('Лимитированная коллекция известного бренда. Всего 100 экземпляров', 'Limited collection from a famous brand. Only 100 pieces'),
+    pick('Чёрное худи. Плотный хлопок. Свободный крой', 'Black hoodie. Heavyweight cotton. Relaxed fit')
+  ];
+  const steps = [pick('Описание 1 из 2', 'Description 1 of 2'), pick('Описание 2 из 2', 'Description 2 of 2')];
+  const photo = 'assets/hoodie.webp';
+  $('#pl').insertAdjacentHTML('beforebegin', `
+    <a class="hoodie-entry" href="#hoodie">
+      <img src="${photo}" alt="" width="1254" height="1254" loading="lazy">
+      <span><span class="kick">${pick('Упражнение', 'Exercise')}</span>
+        <span class="hoodie-title">${title}</span></span>
+      <span class="hoodie-open">${pick('Начать', 'Start')} <span aria-hidden="true">⟶</span></span>
+    </a>`);
+
+  view.innerHTML = `
+    <div class="hoodie-top">
+      <a class="back" href="#practice">← ${tr('Практика')}</a>
+      <span class="kick" id="hoodie-step"></span>
+    </div>
+    <div class="hoodie-body">
+      <img class="hoodie-photo" src="${photo}" width="1254" height="1254" loading="lazy"
+        alt="${pick('Чёрное худи с карманом спереди, без видимого логотипа', 'Black hoodie with a front pocket and no visible logo')}">
+      <div class="hoodie-copy">
+        <h1 tabindex="-1">${title}</h1>
+        <p id="hoodie-description" tabindex="-1" aria-describedby="hoodie-step"></p>
+      </div>
+      <form class="hoodie-form" autocomplete="off">
+        <fieldset aria-describedby="hoodie-scale-help">
+          <legend>${pick('Насколько тебе хочется купить это худи?', 'How much do you want to buy this hoodie?')}</legend>
+          <div class="hoodie-scale">
+            ${Array.from({length:10}, (_,i) => `<label>
+              <input type="radio" name="desire" value="${i+1}" required><span>${i+1}</span>
+            </label>`).join('')}
+          </div>
+          <div id="hoodie-scale-help"><span>${pick('1 — совсем не хочется', '1 — not at all')}</span><span>${pick('10 — очень хочется', '10 — very much')}</span></div>
+        </fieldset>
+        <button class="cta" type="submit" disabled><span></span><span aria-hidden="true">⟶</span></button>
+      </form>
+    </div>
+    <div class="hoodie-result" hidden></div>`;
+
+  const body = view.querySelector('.hoodie-body');
+  const form = view.querySelector('form');
+  const submit = form.querySelector('button');
+  const description = $('#hoodie-description');
+  const step = $('#hoodie-step');
+  const result = view.querySelector('.hoodie-result');
+  let first = null;
+
+  function reveal(element) {
+    if (!RM) element.animate([{opacity:0,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:230,easing:'ease-out'});
+  }
+
+  function showRating() {
+    const index = first === null ? 0 : 1;
+    result.hidden = true;
+    result.replaceChildren();
+    body.hidden = false;
+    step.textContent = steps[index];
+    description.textContent = copy[index];
+    form.reset();
+    submit.disabled = true;
+    submit.firstElementChild.textContent = index ? pick('Сравнить оценки','Compare ratings') : pick('Дальше','Continue');
+  }
+
+  function compare(second) {
+    const change = second - first;
+    const summary = change === 0 ? pick('Оценки совпали','Same rating')
+      : change > 0 ? pick('Вторая оценка выше','Second rating higher') : pick('Вторая оценка ниже','Second rating lower');
+    const thought = change === 0
+      ? pick('Обе оценки одинаковые. А причины? Возможно, сначала тебя заинтересовала редкость вещи, а потом понравился крой.', 'Same score, but were your reasons the same? Maybe the limited run caught your eye first and the relaxed fit appealed to you later.')
+      : change > 0
+        ? pick('Во второй раз худи захотелось сильнее. Что ты представил, когда прочитал про плотный хлопок и свободный крой?', 'You wanted the hoodie more the second time. What did you picture when you read about the heavy cotton and relaxed fit?')
+        : pick('Во второй раз худи захотелось меньше. Что тебе было интересно в первом описании — имя бренда, редкость вещи или что-то ещё?', 'You wanted the hoodie less the second time. What caught your interest in the first description — the brand, the limited run or something else?');
+    body.hidden = true;
+    result.hidden = false;
+    step.textContent = pick('Сравнение', 'Comparison');
+    result.innerHTML = `
+      <div class="hoodie-scores">
+        <h1 tabindex="-1">${summary} <span>${change ? (change > 0 ? '+' : '−') + Math.abs(change) : first + ' / 10'}</span></h1>
+        ${[first,second].map((value,i)=>`
+          <div class="hoodie-score">
+            <span>${i ? pick('Ткань и крой','Fabric and fit') : pick('Бренд и тираж','Brand and limited run')}</span>
+            <strong>${value} / 10</strong>
+            <div aria-hidden="true"><div style="width:${value*10}%"></div></div>
+          </div>`).join('')}
+        <p>${thought}</p>
+        <small>${pick('Упражнение для саморефлексии. По двум оценкам нельзя установить, что повлияло на твой выбор, или судить о твоём характере.', 'This exercise is for self-reflection. Two ratings can’t establish what influenced your choice or reveal your personality.')}</small>
+      </div>
+      <div class="hoodie-reading">
+        <h2>${pick('Что остаётся от престижа?', 'What remains of prestige?')}</h2>
+        <p>${pick('Марк Аврелий предлагает мысленно разобрать дорогую вещь на то, из чего она сделана. Взять хотя бы тогу с пурпурной каймой. За знаком высокого положения он видит овечью шерсть и краситель из моллюсков. Так он на время убирает ореол престижа, чтобы разглядеть саму вещь.', 'Marcus Aurelius suggests looking at a prized object in terms of what it’s made of. Take a purple-bordered toga. Behind the sign of high rank he sees sheep’s wool and dye from shellfish. Setting prestige aside for a moment lets him see the object itself.')}</p>
+        <p>${pick('Оба раза ты видел один и тот же снимок худи. Историю про известный бренд и тираж в сто штук мы придумали. Попробуй представить, что никто никогда не узнает, кто его сшил и сколько таких вещей в мире.', 'You saw the same photo twice. We made up the story about a famous brand and a run of a hundred. Imagine nobody will ever know who made the hoodie or how many exist.')}</p>
+        <a class="sl" href="https://ancientrome.ru/antlitr/mark-aur/lib06.htm" target="_blank" rel="noopener">${pick('Марк Аврелий, «Размышления», VI, 13. Перевод А. К. Гаврилова', 'Marcus Aurelius, Meditations, VI, 13. Russian translation by A. K. Gavrilov')} ↗</a>
+        <p class="hoodie-final">${pick('Что именно ты хотел купить?', 'What exactly did you want to buy?')}</p>
+        <button type="button" class="cta">${pick('Пройти ещё раз','Try again')} <span aria-hidden="true">↻</span></button>
+      </div>`;
+    result.querySelector('button').onclick = () => {
+      first = null;
+      showRating();
+      body.querySelector('h1').focus({preventScroll:true});
+      window.scrollTo({top:0,behavior:'instant'});
+      reveal(body);
+    };
+    result.querySelector('h1').focus({preventScroll:true});
+    window.scrollTo({top:0,behavior:'instant'});
+    reveal(result);
+  }
+
+  form.onchange = () => { submit.disabled = !form.elements.desire.value; };
+  form.onsubmit = event => {
+    event.preventDefault();
+    const value = Number(form.elements.desire.value);
+    if (!value || body.hidden) return;
+    if (first !== null) return compare(value);
+    first = value;
+    showRating();
+    description.focus({preventScroll:true});
+    if (body.getBoundingClientRect().top < 0) body.scrollIntoView({block:'start',behavior:'instant'});
+    reveal(description);
+  };
+  $('.hoodie-entry').addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    first = null;
+    showRating();
+  });
+  showRating();
+}
+setupHoodie();
+
 const library = typeof createLibrary === 'function'
   ? createLibrary({pick, authors:THINKERS, articles:A, reduced:RM})
   : null;
@@ -2188,7 +2322,8 @@ function draw(el){if(RM||!el)return;el.querySelectorAll('path,circle,rect').forE
 
 /* ---------- роутер ---------- */
 function route(){stopLessonVideo();const h=location.hash.slice(1)||'home';let v=h==='catalog'?'home':h,tab='';
-if(h.startsWith('book-') && library?.showBook(h.slice(5))){v='book';tab='library'}
+if(h==='hoodie') tab='practice';
+else if(h.startsWith('book-') && library?.showBook(h.slice(5))){v='book';tab='library'}
 else if(h.startsWith('archive-') && Object.hasOwn(archivePages,h.slice(8))){
   v='archive';
   const id=h.slice(8), article=A.find(a=>a.id===id);
@@ -2229,7 +2364,7 @@ for (const link of document.querySelectorAll('header a[href^="#"]')) {
 }
 setMenu(false);
 if (v === 'library' || v === 'glossary') renderPinned();
-const heading = document.querySelector('.view.on h1');
+const heading = document.querySelector('.view.on h1:not([hidden] h1)');
 document.title = v === 'home' ? pick('m1nto — психология и философия','m1nto — psychology and philosophy') : heading.textContent + ' — m1nto';
 if (v === 'library' && library?.restore()) return;
 if (h === 'catalog') focusCatalog();

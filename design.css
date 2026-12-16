@@ -266,3 +266,77 @@ footer {border-top:1px solid var(--line)}
  .talk-start h1 {font-size:clamp(39px,11vw,76px);max-width:14ch}
  .talk-start .cta {padding-inline:18px;gap:12px}
 }
+
+/* Practice — two readings of the same hoodie */
+.hoodie-entry {
+  display:grid; grid-template-columns:clamp(100px,13vw,180px) 1fr auto;
+  gap:clamp(18px,3vw,48px); align-items:center; border-top:1px solid var(--line);
+  padding:22px 0; color:var(--ink);
+}
+.hoodie-entry img {width:100%; height:auto; display:block}
+.hoodie-title {display:block; font:800 clamp(26px,3.3vw,50px)/1.12 Manrope,Arial,sans-serif; letter-spacing:-.05em; margin-top:8px; text-wrap:balance}
+.hoodie-open {display:flex; gap:12px; align-items:center; font-weight:750; color:var(--acc)}
+.hoodie-open span {font:26px/1 Arial,sans-serif}
+.hoodie-entry:is(:hover,:focus-visible) .hoodie-title {color:var(--acc)}
+#v-hoodie {padding-top:clamp(18px,2vw,34px); max-width:1320px; margin-inline:auto}
+.hoodie-top {display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:clamp(18px,2.4vw,38px)}
+.hoodie-body,.hoodie-result {display:grid; grid-template-columns:43% minmax(0,1fr); column-gap:clamp(32px,5.3vw,84px)}
+.hoodie-body {grid-template-rows:auto auto; align-content:center}
+.hoodie-photo {width:100%; height:auto; grid-row:1/3; align-self:center}
+.hoodie-copy {align-self:end}
+#v-hoodie h1,.hoodie-final {font:800 clamp(38px,4.5vw,70px)/1.04 Manrope,Arial,sans-serif; letter-spacing:-.058em; text-wrap:balance; margin:0}
+#hoodie-description {margin:clamp(18px,2vw,32px) 0; font-size:clamp(19px,1.8vw,27px); line-height:1.32; letter-spacing:-.024em; color:var(--mut); text-wrap:pretty}
+.hoodie-form {max-width:none; margin:0; gap:0; justify-items:start; align-self:start; border-top:1px solid var(--line); padding-top:clamp(16px,1.9vw,30px)}
+.hoodie-form fieldset {width:100%; padding:0; border:0; margin:0; min-width:0}
+.hoodie-form legend {padding:0; font-size:clamp(17px,1.35vw,21px); line-height:1.32; font-weight:750; letter-spacing:-.02em}
+.hoodie-scale {display:grid; grid-template-columns:repeat(10,minmax(0,1fr)); gap:5px; margin:18px 0 9px}
+.hoodie-scale label {letter-spacing:0; color:var(--ink); position:relative; cursor:pointer}
+.hoodie-scale input {position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer}
+.hoodie-scale span {display:grid; place-items:center; height:clamp(44px,3.7vw,56px); border:1px solid var(--mut); font-size:18px; font-weight:750; font-variant-numeric:tabular-nums}
+.hoodie-scale input:hover + span {border-color:var(--acc); color:var(--acc); background:var(--surface)}
+.hoodie-scale input:checked + span {background:var(--button); color:var(--button-ink); border-color:var(--button); box-shadow:inset 0 -4px var(--yellow)}
+.hoodie-scale input:focus-visible + span {outline:3px solid var(--acc); outline-offset:2px}
+#hoodie-scale-help {display:flex; gap:12px; justify-content:space-between; color:var(--mut); font-size:14px; line-height:1.3}
+#hoodie-scale-help span:last-child {text-align:right}
+#v-hoodie .cta {margin:clamp(20px,2.1vw,36px) 0 0; cursor:pointer}
+#v-hoodie .cta:disabled {background:transparent; color:var(--mut); box-shadow:inset 0 0 0 1px var(--line); cursor:default; transform:none}
+.hoodie-result {font-size:clamp(17px,1.34vw,20px); line-height:1.53}
+#v-hoodie .hoodie-scores h1 {font-size:clamp(34px,3.65vw,54px); margin-bottom:30px}
+.hoodie-scores h1 span {display:block; color:var(--acc); font-size:1.38em; margin-top:6px}
+.hoodie-score {display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:8px; margin:0 0 22px}
+.hoodie-score strong {font-variant-numeric:tabular-nums}
+.hoodie-score > div {grid-column:1/-1; background:var(--line); height:10px}
+.hoodie-score > div > div {background:var(--ink); height:100%; transform-origin:left}
+.hoodie-score + .hoodie-score > div > div {background:var(--acc)}
+.hoodie-scores small {display:block; color:var(--mut); line-height:1.45}
+.hoodie-reading {border-top:1px solid var(--line); padding-top:20px}
+.hoodie-reading h2 {margin:0; font-size:clamp(24px,2.1vw,32px); line-height:1.14; letter-spacing:-.04em}
+.hoodie-reading .sl {white-space:normal; overflow-wrap:anywhere; font-size:.85em; color:var(--acc); line-height:1.45; display:inline-block}
+.hoodie-final {margin-top:clamp(22px,2.6vw,40px); font-size:clamp(32px,3vw,46px)}
+@media (max-width:990px) {
+  .hoodie-scale {grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px}
+}
+@media (max-width:780px) {
+  .hoodie-body,.hoodie-result {grid-template-columns:minmax(0,1fr)}
+  .hoodie-photo {grid-row:1; width:min(100%,33svh,360px); justify-self:center; margin-bottom:18px}
+  #v-hoodie h1 {font-size:clamp(31px,7.8vw,44px)}
+  .hoodie-body,.hoodie-result {width:min(100%,560px); margin:auto}
+  #hoodie-description {margin:14px 0 18px; font-size:18px}
+  .hoodie-reading {margin-top:28px}
+  .hoodie-entry {grid-template-columns:28% 1fr; gap:10px 16px}
+  .hoodie-entry img {grid-row:1/3}
+  .hoodie-title {font-size:clamp(21px,4.5vw,30px); margin-top:4px}
+  .hoodie-top .kick,.hoodie-entry .kick {font-size:11px; letter-spacing:.08em}
+  .hoodie-open {font-size:15px}
+  #hoodie-scale-help {font-size:13px}
+  #v-hoodie .cta {width:100%}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .hoodie-title,.hoodie-scale span {transition:background-color .16s,color .16s,border-color .16s}
+  .hoodie-score > div > div {animation:hoodie-bar .46s ease-out}
+}
+@keyframes hoodie-bar {from {transform:scaleX(0)}}
+@media (forced-colors:active) {
+  .hoodie-scale input:checked + span {outline:3px solid Highlight; outline-offset:-5px}
+  .hoodie-score > div > div {background:CanvasText!important; forced-color-adjust:none}
+}
